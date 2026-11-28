@@ -119,7 +119,8 @@
       "ncaamb-2169-2448-2026-11-28": "DSU 61 - NCAT 72 (Final)",
       "ncaamb-2272-2643-2026-11-28": "CIT 89 - HPU 95 (Final)",
       "ncaamb-16-2506-2026-11-28": "SAC 72 - PRES 74 (Final)",
-      "ncaamb-2427-290-2026-11-28": "GASO 84 - UNCA 91 (Final)"
+      "ncaamb-2427-290-2026-11-28": "GASO 84 - UNCA 91 (Final)",
+      "ncaamb-2630-3077-2026-11-28": "KCU 65 - UTM 108 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -238,12 +239,14 @@
       "ncaawb-103-252-2026-11-28": "BYU 79 - BC 56 (Final)",
       "ncaawb-2579-2634-2026-11-28": "TNST 38 - SC 119 (Final)",
       "ncaawb-294-53-2026-11-28": "FIT 63 - JAX 94 (Final)",
-      "ncaawb-2168-2599-2026-11-28": "DAY 45 - SJU 75 (Final)"
+      "ncaawb-2168-2599-2026-11-28": "DAY 45 - SJU 75 (Final)",
+      "ncaawb-2856-2900-2026-11-28": "STMN 61 - CBU 60 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
       "mls-4771-9727-2026-11-27": "VAN 1 - RSL 0 (Final)",
-      "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)"
+      "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
+      "mls-191-6077-2026-11-28": "SJ 2 - HOU 3 (Final)"
     },
     "nwsl": {},
     "premier-league": {
@@ -280,7 +283,8 @@
       "ncaaf-2348-290-2026-11-28": "LT 3 - GASO 41 (Final)",
       "ncaaf-8-99-2026-11-28": "LSU 25 - ARK 10 (Final)",
       "ncaaf-2433-276-2026-11-28": "MRSH 27 - ULM 17 (Final)",
-      "ncaaf-2572-295-2026-11-28": "USM 27 - ODU 10 (Final)"
+      "ncaaf-2572-295-2026-11-28": "USM 27 - ODU 10 (Final)",
+      "ncaaf-151-2226-2026-11-28": "FAU 42 - ECU 16 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -325,7 +329,8 @@
     "serie-a": {
       "serie-a-107-17530-2026-11-27": "BOL 0 - VEN 0 (Final)",
       "serie-a-115-4057-2026-11-28": "PAR 0 - FRO 3 (Final)",
-      "serie-a-112-239-2026-11-28": "LAZ 2 - TOR 1 (Final)"
+      "serie-a-112-239-2026-11-28": "LAZ 2 - TOR 1 (Final)",
+      "serie-a-110-3263-2026-11-28": "GEN 0 - INT 4 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
