@@ -187,7 +187,8 @@
       "ncaawb-2244-2507-2026-11-28": "PROV 61 - GMU 71 (Final)",
       "ncaawb-2005-2752-2026-11-28": "AF 62 - XAV 85 (Final)",
       "ncaawb-2010-2428-2026-11-28": "AAMU 62 - NCCU 58 (Final)",
-      "ncaawb-2127-2569-2026-11-28": "SCST 54 - CHSO 68 (Final)"
+      "ncaawb-2127-2569-2026-11-28": "SCST 54 - CHSO 68 (Final)",
+      "ncaawb-131775-159-2026-11-28": "SJBK 44 - DART 101 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -197,7 +198,8 @@
     "premier-league": {
       "premier-league-363-393-2026-11-27": "CHE 2 - NFO 3 (Final)",
       "premier-league-357-388-2026-11-28": "COV 0 - LEE 3 (Final)",
-      "premier-league-337-360-2026-11-28": "BRE 4 - MAN 0 (Final)"
+      "premier-league-337-360-2026-11-28": "BRE 4 - MAN 0 (Final)",
+      "premier-league-362-373-2026-11-28": "AVL 2 - IPS 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
@@ -245,14 +247,16 @@
     "la-liga": {
       "la-liga-1538-87-2026-11-27": "RAC 3 - LEV 1 (Final)",
       "la-liga-101-244-2026-11-28": "RAY 1 - BET 0 (Final)",
-      "la-liga-93-99-2026-11-28": "ATH 4 - MCF 3 (Final)"
+      "la-liga-93-99-2026-11-28": "ATH 4 - MCF 3 (Final)",
+      "la-liga-1068-3751-2026-11-28": "ATM 3 - ELC 2 (Final)"
     },
     "bundesliga": {
       "bundesliga-137-268-2026-11-27": "BMG 3 - SVW 3 (Final)",
       "bundesliga-10388-122-2026-11-28": "ELV 0 - KOE 5 (Final)",
       "bundesliga-127-132-2026-11-28": "MUN 0 - HSV 0 (Final)",
       "bundesliga-2950-598-2026-11-28": "FCU 1 - M05 2 (Final)",
-      "bundesliga-133-3307-2026-11-28": "S04 1 - SCP 8 (Final)"
+      "bundesliga-133-3307-2026-11-28": "S04 1 - SCP 8 (Final)",
+      "bundesliga-125-134-2026-11-28": "SGE 2 - VFB 2 (Final)"
     },
     "serie-a": {
       "serie-a-107-17530-2026-11-27": "BOL 0 - VEN 0 (Final)",
@@ -282,7 +286,8 @@
       "ncaah-155-2815-2026-11-27": "LIN 3 - UND 2 (Final)",
       "ncaah-2144-298-2026-11-27": "AKFB 2 - COLC 1 (Final)",
       "ncaah-1-9-2026-11-27": "UAA 7 - ASU 8 (Final)",
-      "ncaah-134-2142-2026-11-28": "COLG 1 - UMD 7 (Final)"
+      "ncaah-134-2142-2026-11-28": "COLG 1 - UMD 7 (Final)",
+      "ncaah-172-311-2026-11-28": "ME 2 - COR 3 (Final)"
     },
     "ncaawh": {
       "ncaawh-2771-2779-2026-11-27": "MRMK 3 - USL 6 (Final)",
