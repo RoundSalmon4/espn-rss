@@ -120,7 +120,9 @@
       "ncaamb-2272-2643-2026-11-28": "CIT 89 - HPU 95 (Final)",
       "ncaamb-16-2506-2026-11-28": "SAC 72 - PRES 74 (Final)",
       "ncaamb-2427-290-2026-11-28": "GASO 84 - UNCA 91 (Final)",
-      "ncaamb-2630-3077-2026-11-28": "KCU 65 - UTM 108 (Final)"
+      "ncaamb-2630-3077-2026-11-28": "KCU 65 - UTM 108 (Final)",
+      "ncaamb-2439-292-2026-11-28": "RGV 76 - UNLV 99 (Final)",
+      "ncaamb-2197-2459-2026-11-28": "NIU 72 - EIU 68 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -240,7 +242,12 @@
       "ncaawb-2579-2634-2026-11-28": "TNST 38 - SC 119 (Final)",
       "ncaawb-294-53-2026-11-28": "FIT 63 - JAX 94 (Final)",
       "ncaawb-2168-2599-2026-11-28": "DAY 45 - SJU 75 (Final)",
-      "ncaawb-2856-2900-2026-11-28": "STMN 61 - CBU 60 (Final)"
+      "ncaawb-2856-2900-2026-11-28": "STMN 61 - CBU 60 (Final)",
+      "ncaawb-2571-96-2026-11-28": "SDST 60 - UK 92 (Final)",
+      "ncaawb-151-25-2026-11-28": "ECU 49 - CAL 79 (Final)",
+      "ncaawb-2502-2540-2026-11-28": "UCSB 58 - PRST 47 (Final)",
+      "ncaawb-93-94-2026-11-28": "NKU 46 - MUR 96 (Final)",
+      "ncaawb-2174-2181-2026-11-28": "DETM 48 - DRKE 58 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -284,7 +291,8 @@
       "ncaaf-8-99-2026-11-28": "LSU 25 - ARK 10 (Final)",
       "ncaaf-2433-276-2026-11-28": "MRSH 27 - ULM 17 (Final)",
       "ncaaf-2572-295-2026-11-28": "USM 27 - ODU 10 (Final)",
-      "ncaaf-151-2226-2026-11-28": "FAU 42 - ECU 16 (Final)"
+      "ncaaf-151-2226-2026-11-28": "FAU 42 - ECU 16 (Final)",
+      "ncaaf-338-98-2026-11-28": "KENN 35 - WKU 31 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -316,7 +324,8 @@
       "la-liga-1538-87-2026-11-27": "RAC 3 - LEV 1 (Final)",
       "la-liga-101-244-2026-11-28": "RAY 1 - BET 0 (Final)",
       "la-liga-93-99-2026-11-28": "ATH 4 - MCF 3 (Final)",
-      "la-liga-1068-3751-2026-11-28": "ATM 3 - ELC 2 (Final)"
+      "la-liga-1068-3751-2026-11-28": "ATM 3 - ELC 2 (Final)",
+      "la-liga-86-96-2026-11-28": "ALA 2 - RMA 1 (Final)"
     },
     "bundesliga": {
       "bundesliga-137-268-2026-11-27": "BMG 3 - SVW 3 (Final)",
