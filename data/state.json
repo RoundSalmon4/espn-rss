@@ -110,7 +110,15 @@
       "ncaamb-2363-2415-2026-11-28": "MAN 86 - MORG 60 (Final)",
       "ncaamb-128550-56-2026-11-28": "NCF 48 - STET 94 (Final)",
       "ncaamb-236-2653-2026-11-28": "TROY 62 - UTC 80 (Final)",
-      "ncaamb-2294-2504-2026-11-28": "PV 47 - IOWA 88 (Final)"
+      "ncaamb-2294-2504-2026-11-28": "PV 47 - IOWA 88 (Final)",
+      "ncaamb-2330-315-2026-11-28": "LEM 83 - NIA 75 (Final)",
+      "ncaamb-2130-71-2026-11-28": "CHST 57 - BRAD 49 (Final)",
+      "ncaamb-2050-88-2026-11-28": "BALL 62 - USI 60 (Final)",
+      "ncaamb-126954-2737-2026-11-28": "CTON 68 - WIN 107 (Final)",
+      "ncaamb-171-2454-2026-11-28": "UNF 93 - COLU 89 (Final)",
+      "ncaamb-2169-2448-2026-11-28": "DSU 61 - NCAT 72 (Final)",
+      "ncaamb-2272-2643-2026-11-28": "CIT 89 - HPU 95 (Final)",
+      "ncaamb-16-2506-2026-11-28": "SAC 72 - PRES 74 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -222,7 +230,11 @@
       "ncaawb-2382-2560-2026-11-28": "SHOU 45 - MER 81 (Final)",
       "ncaawb-2197-2739-2026-11-28": "EIU 45 - GB 90 (Final)",
       "ncaawb-2427-2511-2026-11-28": "QUC 76 - UNCA 61 (Final)",
-      "ncaawb-154-2514-2026-11-28": "WAKE 100 - QUIN 60 (Final)"
+      "ncaawb-154-2514-2026-11-28": "WAKE 100 - QUIN 60 (Final)",
+      "ncaawb-2349-2441-2026-11-28": "NHVN 78 - UML 82 (Final)",
+      "ncaawb-111196-338-2026-11-28": "MGA 55 - KENN 41 (Final)",
+      "ncaawb-2084-2226-2026-11-28": "BUF 48 - FAU 59 (Final)",
+      "ncaawb-103-252-2026-11-28": "BYU 79 - BC 56 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -261,7 +273,10 @@
       "ncaaf-356-77-2026-11-28": "ILL 17 - NU 31 (Final)",
       "ncaaf-103-2390-2026-11-28": "BC 11 - MIA 45 (Final)",
       "ncaaf-96-97-2026-11-28": "LOU 21 - UK 24 (Final)",
-      "ncaaf-2348-290-2026-11-28": "LT 3 - GASO 41 (Final)"
+      "ncaaf-2348-290-2026-11-28": "LT 3 - GASO 41 (Final)",
+      "ncaaf-8-99-2026-11-28": "LSU 25 - ARK 10 (Final)",
+      "ncaaf-2433-276-2026-11-28": "MRSH 27 - ULM 17 (Final)",
+      "ncaaf-2572-295-2026-11-28": "USM 27 - ODU 10 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -347,7 +362,10 @@
       "ncaawh-107-2900-2026-11-27": "HC 0 - STMN 4 (Final)",
       "ncaawh-132-2815-2026-11-27": "LIN 0 - BST 2 (Final)",
       "ncaawh-2771-2779-2026-11-28": "MRMK 0 - USL 2 (Final)",
-      "ncaawh-178-2385-2026-11-28": "RIT 1 - MERC 2 (Final)"
+      "ncaawh-178-2385-2026-11-28": "RIT 1 - MERC 2 (Final)",
+      "ncaawh-107-2900-2026-11-28": "HC 0 - STMN 1 (Final)",
+      "ncaawh-284-48-2026-11-28": "DEL 5 - STO 2 (Final)",
+      "ncaawh-103-163-2026-11-28": "BC 3 - PRIN 1 (Final)"
     },
     "nbl": {},
     "cfl": {},
