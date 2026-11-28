@@ -135,7 +135,8 @@
       "ncaamb-23-3084-2026-11-28": "SJSU 81 - UVU 66 (Final)",
       "ncaamb-2458-301-2026-11-28": "UNCO 66 - USD 78 (Final)",
       "ncaamb-249-68-2026-11-28": "UNT 71 - BOIS 84 (Final)",
-      "ncaamb-2619-48-2026-11-28": "DEL 69 - STBK 74 (Final)"
+      "ncaamb-2619-48-2026-11-28": "DEL 69 - STBK 74 (Final)",
+      "ncaamb-304-5305-2026-11-28": "APU 59 - IDST 102 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -267,7 +268,8 @@
       "ncaawb-250-278-2026-11-28": "FRES 61 - UTA 57 (Final)",
       "ncaawb-253-301-2026-11-28": "USD 65 - SUU 88 (Final)",
       "ncaawb-134895-2908-2026-11-28": "GEO 59 - UPST 86 (Final)",
-      "ncaawb-2724-6-2026-11-28": "WICH 78 - USA 81 (Final)"
+      "ncaawb-2724-6-2026-11-28": "WICH 78 - USA 81 (Final)",
+      "ncaawb-2329-2335-2026-11-28": "LIB 63 - LEH 73 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -395,7 +397,10 @@
       "ncaah-1-9-2026-11-27": "UAA 7 - ASU 8 (Final)",
       "ncaah-134-2142-2026-11-28": "COLG 1 - UMD 7 (Final)",
       "ncaah-172-311-2026-11-28": "ME 2 - COR 3 (Final)",
-      "ncaah-2507-41-2026-11-28": "CONN 1 - PROV 3 (Final)"
+      "ncaah-2507-41-2026-11-28": "CONN 1 - PROV 3 (Final)",
+      "ncaah-178-2779-2026-11-28": "USL 3 - RIT 2 (Final)",
+      "ncaah-160-225-2026-11-28": "BRWN 2 - UNH 3 (Final)",
+      "ncaah-2528-349-2026-11-28": "RPI 2 - ARMY 6 (Final)"
     },
     "ncaawh": {
       "ncaawh-2771-2779-2026-11-27": "MRMK 3 - USL 6 (Final)",
@@ -419,7 +424,9 @@
       "ncaawh-108-159-2026-11-28": "HARV 4 - DART 1 (Final)",
       "ncaawh-225-2507-2026-11-28": "BRWN 3 - PROV 0 (Final)",
       "ncaawh-2529-43-2026-11-28": "SHU 0 - YALE 5 (Final)",
-      "ncaawh-275-2785-2026-11-28": "UNNY 1 - WIS 6 (Final)"
+      "ncaawh-275-2785-2026-11-28": "UNNY 1 - WIS 6 (Final)",
+      "ncaawh-132-2815-2026-11-28": "LIN 6 - BST 3 (Final)",
+      "ncaawh-111-172-2026-11-28": "NE 2 - COR 3 (Final)"
     },
     "nbl": {},
     "cfl": {},
