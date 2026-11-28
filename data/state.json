@@ -122,7 +122,10 @@
       "ncaamb-2427-290-2026-11-28": "GASO 84 - UNCA 91 (Final)",
       "ncaamb-2630-3077-2026-11-28": "KCU 65 - UTM 108 (Final)",
       "ncaamb-2439-292-2026-11-28": "RGV 76 - UNLV 99 (Final)",
-      "ncaamb-2197-2459-2026-11-28": "NIU 72 - EIU 68 (Final)"
+      "ncaamb-2197-2459-2026-11-28": "NIU 72 - EIU 68 (Final)",
+      "ncaamb-2710-324-2026-11-28": "WIU 57 - CCU 60 (Final)",
+      "ncaamb-2649-2674-2026-11-28": "TOL 64 - VAL 74 (Final)",
+      "ncaamb-166-2172-2026-11-28": "DEN 54 - NMSU 65 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -247,7 +250,8 @@
       "ncaawb-151-25-2026-11-28": "ECU 49 - CAL 79 (Final)",
       "ncaawb-2502-2540-2026-11-28": "UCSB 58 - PRST 47 (Final)",
       "ncaawb-93-94-2026-11-28": "NKU 46 - MUR 96 (Final)",
-      "ncaawb-2174-2181-2026-11-28": "DETM 48 - DRKE 58 (Final)"
+      "ncaawb-2174-2181-2026-11-28": "DETM 48 - DRKE 58 (Final)",
+      "ncaawb-2541-2641-2026-11-28": "TTU 73 - SCU 75 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -292,7 +296,10 @@
       "ncaaf-2433-276-2026-11-28": "MRSH 27 - ULM 17 (Final)",
       "ncaaf-2572-295-2026-11-28": "USM 27 - ODU 10 (Final)",
       "ncaaf-151-2226-2026-11-28": "FAU 42 - ECU 16 (Final)",
-      "ncaaf-338-98-2026-11-28": "KENN 35 - WKU 31 (Final)"
+      "ncaaf-338-98-2026-11-28": "KENN 35 - WKU 31 (Final)",
+      "ncaaf-256-324-2026-11-28": "CCU 10 - JMU 66 (Final)",
+      "ncaaf-2306-66-2026-11-28": "KSU 20 - ISU 38 (Final)",
+      "ncaaf-242-349-2026-11-28": "ARMY 35 - RICE 17 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -385,7 +392,11 @@
       "ncaawh-107-2900-2026-11-28": "HC 0 - STMN 1 (Final)",
       "ncaawh-284-48-2026-11-28": "DEL 5 - STO 2 (Final)",
       "ncaawh-103-163-2026-11-28": "BC 3 - PRIN 1 (Final)",
-      "ncaawh-2594-261-2026-11-28": "SCSU 2 - UVM 3 (Final)"
+      "ncaawh-2594-261-2026-11-28": "SCSU 2 - UVM 3 (Final)",
+      "ncaawh-183-2137-2026-11-28": "SYR 0 - CLAR 5 (Final)",
+      "ncaawh-108-159-2026-11-28": "HARV 4 - DART 1 (Final)",
+      "ncaawh-225-2507-2026-11-28": "BRWN 3 - PROV 0 (Final)",
+      "ncaawh-2529-43-2026-11-28": "SHU 0 - YALE 5 (Final)"
     },
     "nbl": {},
     "cfl": {},
