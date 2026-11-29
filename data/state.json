@@ -24,7 +24,9 @@
       "nhl-25-8-2026-11-28": "ANA 4 - LA 5 (Final)",
       "nhl-124292-6-2026-11-28": "EDM 3 - SEA 2 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-1-16-2026-11-29": "ATL 14 - MIN 28 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2550-2561-2026-11-28": "SIE 89 - HALL 92 (Final)",
       "ncaamb-163-2900-2026-11-28": "STMN 76 - PRIN 77 (Final)",
@@ -109,7 +111,13 @@
       "ncaamb-113-2350-2026-11-29": "LUC 62 - MASS 66 (Final)",
       "ncaamb-2099-82-2026-11-29": "CAN 66 - UIC 83 (Final)",
       "ncaamb-159-2026-2026-11-29": "DART 84 - APP 85 (Final)",
-      "ncaamb-2168-235-2026-11-29": "MEM 70 - DAY 78 (Final)"
+      "ncaamb-2168-235-2026-11-29": "MEM 70 - DAY 78 (Final)",
+      "ncaamb-155-2739-2026-11-29": "UND 75 - GB 67 (Final)",
+      "ncaamb-2115-2217-2026-11-29": "CCSU 46 - FAIR 71 (Final)",
+      "ncaamb-2514-43-2026-11-29": "QUIN 56 - YALE 63 (Final)",
+      "ncaamb-2433-2655-2026-11-29": "ULM 68 - TULN 88 (Final)",
+      "ncaamb-134948-2382-2026-11-29": "GSEG 56 - MER 95 (Final)",
+      "ncaamb-107-160-2026-11-29": "UNH 70 - HC 64 (Final)"
     },
     "ncaawb": {
       "ncaawb-2655-311-2026-11-28": "ME 62 - TULN 70 (Final)",
@@ -216,7 +224,15 @@
       "ncaawb-284-399-2026-11-29": "STO 58 - UALB 83 (Final)",
       "ncaawb-2029-2390-2026-11-29": "UAPB 33 - MIA 75 (Final)",
       "ncaawb-109516-2142-2026-11-29": "MISE 36 - COLG 84 (Final)",
-      "ncaawb-2535-2698-2026-11-29": "SAM 83 - WGA 65 (Final)"
+      "ncaawb-2535-2698-2026-11-29": "SAM 83 - WGA 65 (Final)",
+      "ncaawb-2065-2443-2026-11-29": "BCU 72 - NOLA 56 (Final)",
+      "ncaawb-2450-2515-2026-11-29": "NORF 45 - RAD 60 (Final)",
+      "ncaawb-131726-140-2026-11-29": "PARK 38 - KC 83 (Final)",
+      "ncaawb-2097-324-2026-11-29": "CCU 79 - CAM 55 (Final)",
+      "ncaawb-123358-2198-2026-11-29": "TRNS 34 - EKU 82 (Final)",
+      "ncaawb-2430-259-2026-11-29": "UNCG 47 - VT 84 (Final)",
+      "ncaawb-2184-2699-2026-11-29": "WLU 50 - DUQ 105 (Final)",
+      "ncaawb-2350-2674-2026-11-29": "VAL 62 - LUC 70 (Final)"
     },
     "mls": {
       "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
