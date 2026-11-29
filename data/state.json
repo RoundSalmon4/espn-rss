@@ -106,7 +106,9 @@
       "ncaamb-311-315-2026-11-29": "NIA 89 - ME 80 (Final)",
       "ncaamb-108838-2441-2026-11-29": "MITC 49 - NHVN 84 (Final)",
       "ncaamb-2349-2515-2026-11-29": "RAD 76 - UML 69 (Final)",
-      "ncaamb-113-2350-2026-11-29": "LUC 62 - MASS 66 (Final)"
+      "ncaamb-113-2350-2026-11-29": "LUC 62 - MASS 66 (Final)",
+      "ncaamb-2099-82-2026-11-29": "CAN 66 - UIC 83 (Final)",
+      "ncaamb-159-2026-2026-11-29": "DART 84 - APP 85 (Final)"
     },
     "ncaawb": {
       "ncaawb-2655-311-2026-11-28": "ME 62 - TULN 70 (Final)",
@@ -204,7 +206,11 @@
       "ncaawb-2050-2523-2026-11-29": "RMU 69 - BALL 74 (Final)",
       "ncaawb-161-2405-2026-11-29": "FDU 46 - MONM 54 (Final)",
       "ncaawb-134332-315-2026-11-29": "MONR 57 - NIA 73 (Final)",
-      "ncaawb-160-2115-2026-11-29": "UNH 63 - CCSU 71 (Final)"
+      "ncaawb-160-2115-2026-11-29": "UNH 63 - CCSU 71 (Final)",
+      "ncaawb-231-290-2026-11-29": "GASO 72 - FUR 75 (Final)",
+      "ncaawb-2229-2363-2026-11-29": "MAN 55 - FIU 83 (Final)",
+      "ncaawb-166-302-2026-11-29": "NMSU 60 - UCD 65 (Final)",
+      "ncaawb-30-66-2026-11-29": "ISU 59 - USC 90 (Final)"
     },
     "mls": {
       "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
@@ -325,7 +331,8 @@
       "bundesliga-133-3307-2026-11-28": "S04 1 - SCP 8 (Final)",
       "bundesliga-125-134-2026-11-28": "SGE 2 - VFB 2 (Final)",
       "bundesliga-11420-126-2026-11-29": "RBL 2 - SCF 2 (Final)",
-      "bundesliga-3841-7911-2026-11-29": "FCA 4 - TSG 0 (Final)"
+      "bundesliga-3841-7911-2026-11-29": "FCA 4 - TSG 0 (Final)",
+      "bundesliga-124-131-2026-11-29": "B04 2 - DOR 1 (Final)"
     },
     "serie-a": {
       "serie-a-115-4057-2026-11-28": "PAR 0 - FRO 3 (Final)",
@@ -376,7 +383,8 @@
       "ncaawh-111-172-2026-11-28": "NE 2 - COR 3 (Final)",
       "ncaawh-135-213-2026-11-28": "MINN 3 - PSU 2 (Final)",
       "ncaawh-2514-41-2026-11-28": "CONN 4 - QUIN 0 (Final)",
-      "ncaawh-127962-225-2026-11-29": "ASP 1 - BRWN 5 (Final)"
+      "ncaawh-127962-225-2026-11-29": "ASP 1 - BRWN 5 (Final)",
+      "ncaawh-275-2785-2026-11-29": "UNNY 0 - WIS 10 (Final)"
     },
     "nbl": {},
     "cfl": {},
