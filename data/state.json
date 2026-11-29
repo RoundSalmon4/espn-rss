@@ -131,7 +131,9 @@
       "ncaamb-2529-2885-2026-11-29": "NJIT 103 - SHU 108 (Final)",
       "ncaamb-2275-261-2026-11-29": "UVM 64 - HOF 82 (Final)",
       "ncaamb-167-328-2026-11-29": "USU 71 - UNM 77 (Final)",
-      "ncaamb-2330-322-2026-11-29": "LEM 64 - LAF 75 (Final)"
+      "ncaamb-2330-322-2026-11-29": "LEM 64 - LAF 75 (Final)",
+      "ncaamb-204-270-2026-11-29": "MILW 76 - ORST 85 (Final)",
+      "ncaamb-2429-2717-2026-11-29": "WCU 77 - CLT 84 (Final)"
     },
     "ncaawb": {
       "ncaawb-2655-311-2026-11-28": "ME 62 - TULN 70 (Final)",
@@ -257,7 +259,11 @@
       "ncaawb-2569-6-2026-11-29": "SCST 66 - USA 54 (Final)",
       "ncaawb-154-9-2026-11-29": "WAKE 55 - ASU 82 (Final)",
       "ncaawb-2083-305-2026-11-29": "BUCK 52 - DEP 74 (Final)",
-      "ncaawb-221-2335-2026-11-29": "PITT 47 - LIB 65 (Final)"
+      "ncaawb-221-2335-2026-11-29": "PITT 47 - LIB 65 (Final)",
+      "ncaawb-251-2546-2026-11-29": "TEX 112 - SEMO 40 (Final)",
+      "ncaawb-145-235-2026-11-29": "MEM 65 - MISS 72 (Final)",
+      "ncaawb-2649-270-2026-11-29": "TOL 67 - MILW 53 (Final)",
+      "ncaawb-2400-5-2026-11-29": "MVSU 58 - UAB 86 (Final)"
     },
     "mls": {
       "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
@@ -369,7 +375,8 @@
       "la-liga-86-96-2026-11-28": "ALA 2 - RMA 1 (Final)",
       "la-liga-94-97-2026-11-29": "OSA 1 - VAL 1 (Final)",
       "la-liga-83-90-2026-11-29": "BAR 5 - DEP 1 (Final)",
-      "la-liga-102-85-2026-11-29": "VIL 2 - CEL 1 (Final)"
+      "la-liga-102-85-2026-11-29": "VIL 2 - CEL 1 (Final)",
+      "la-liga-243-89-2026-11-29": "SEV 4 - RSO 2 (Final)"
     },
     "bundesliga": {
       "bundesliga-10388-122-2026-11-28": "ELV 0 - KOE 5 (Final)",
