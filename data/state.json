@@ -139,7 +139,11 @@
       "ncaamb-2344-2379-2026-11-29": "UMES 68 - LONG 86 (Final)",
       "ncaamb-2751-331-2026-11-29": "EWU 45 - WYO 88 (Final)",
       "ncaamb-197-2634-2026-11-29": "TNST 71 - OKST 85 (Final)",
-      "ncaamb-2309-556-2026-11-29": "MLN 51 - KENT 93 (Final)"
+      "ncaamb-2309-556-2026-11-29": "MLN 51 - KENT 93 (Final)",
+      "ncaamb-248-2511-2026-11-29": "QUC 60 - HOU 95 (Final)",
+      "ncaamb-24-2501-2026-11-29": "PORT 60 - STAN 81 (Final)",
+      "ncaamb-2261-44-2026-11-29": "HAMP 61 - AMER 78 (Final)",
+      "ncaamb-2803-314-2026-11-29": "IONA 72 - BRY 83 (Final)"
     },
     "ncaawb": {
       "ncaawb-2655-311-2026-11-28": "ME 62 - TULN 70 (Final)",
@@ -273,7 +277,10 @@
       "ncaawb-2348-8-2026-11-29": "LT 61 - ARK 66 (Final)",
       "ncaawb-153-225-2026-11-29": "BRWN 54 - UNC 88 (Final)",
       "ncaawb-2916-3158-2026-11-29": "OLLU 53 - UIW 83 (Final)",
-      "ncaawb-2057-269-2026-11-29": "BEL 68 - MARQ 51 (Final)"
+      "ncaawb-2057-269-2026-11-29": "BEL 68 - MARQ 51 (Final)",
+      "ncaawb-156-526-2026-11-29": "CREI 86 - FGCU 79 (Final)",
+      "ncaawb-24-62-2026-11-29": "STAN 67 - HAW 56 (Final)",
+      "ncaawb-12-16-2026-11-29": "SAC 48 - ARIZ 60 (Final)"
     },
     "mls": {
       "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
