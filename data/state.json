@@ -34,7 +34,8 @@
       "nhl-16-2-2026-11-27": "PIT 6 - BUF 3 (Final)",
       "nhl-124292-6-2026-11-27": "SEA 4 - EDM 2 (Final)",
       "nhl-10-37-2026-11-28": "MTL 2 - VGK 6 (Final)",
-      "nhl-20-26-2026-11-28": "TB 2 - FLA 1 (Final)"
+      "nhl-20-26-2026-11-28": "TB 2 - FLA 1 (Final)",
+      "nhl-27-5-2026-11-28": "NSH 3 - DET 2 (Final)"
     },
     "nfl": {
       "nfl-23-7-2026-11-27": "DEN 5 - PIT 27 (Final)"
@@ -318,7 +319,8 @@
       "ncaawb-304-3084-2026-11-28": "UVU 52 - IDST 50 (Final)",
       "ncaawb-23-2608-2026-11-28": "SJSU 63 - SMC 51 (Final)",
       "ncaawb-2368-43-2026-11-28": "YALE 64 - MRST 54 (Final)",
-      "ncaawb-222-2306-2026-11-28": "KSU 61 - VILL 69 (Final)"
+      "ncaawb-222-2306-2026-11-28": "KSU 61 - VILL 69 (Final)",
+      "ncaawb-300-328-2026-11-28": "USU 62 - UCI 74 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -473,7 +475,10 @@
       "ncaah-104-2172-2026-11-28": "DEN 2 - BU 3 (Final)",
       "ncaah-2523-315-2026-11-28": "NIA 0 - RMU 5 (Final)",
       "ncaah-130-2222-2026-11-28": "FRST 3 - MICH 8 (Final)",
-      "ncaah-193-284-2026-11-28": "M-OH 3 - STONEHILL 0 (Final)"
+      "ncaah-193-284-2026-11-28": "M-OH 3 - STONEHILL 0 (Final)",
+      "ncaah-2099-275-2026-11-28": "CAN 2 - WISC 7 (Final)",
+      "ncaah-2594-261-2026-11-28": "SCSU 2 - UVM 1 (Final)",
+      "ncaah-135-2364-2026-11-28": "MINN 5 - MNST 3 (Final)"
     },
     "ncaawh": {
       "ncaawh-2771-2779-2026-11-27": "MRMK 3 - USL 6 (Final)",
