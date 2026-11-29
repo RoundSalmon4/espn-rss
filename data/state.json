@@ -25,7 +25,10 @@
       "nhl-124292-6-2026-11-28": "EDM 3 - SEA 2 (Final)"
     },
     "nfl": {
-      "nfl-1-16-2026-11-29": "ATL 14 - MIN 28 (Final)"
+      "nfl-1-16-2026-11-29": "ATL 14 - MIN 28 (Final)",
+      "nfl-18-4-2026-11-29": "NO 9 - CIN 19 (Final)",
+      "nfl-11-19-2026-11-29": "NYG 34 - IND 30 (Final)",
+      "nfl-10-30-2026-11-29": "TEN 20 - JAX 37 (Final)"
     },
     "ncaamb": {
       "ncaamb-2550-2561-2026-11-28": "SIE 89 - HALL 92 (Final)",
@@ -117,7 +120,12 @@
       "ncaamb-2514-43-2026-11-29": "QUIN 56 - YALE 63 (Final)",
       "ncaamb-2433-2655-2026-11-29": "ULM 68 - TULN 88 (Final)",
       "ncaamb-134948-2382-2026-11-29": "GSEG 56 - MER 95 (Final)",
-      "ncaamb-107-160-2026-11-29": "UNH 70 - HC 64 (Final)"
+      "ncaamb-107-160-2026-11-29": "UNH 70 - HC 64 (Final)",
+      "ncaamb-2698-2908-2026-11-29": "WGA 72 - UPST 82 (Final)",
+      "ncaamb-232-47-2026-11-29": "HOW 78 - COFC 86 (Final)",
+      "ncaamb-202-85-2026-11-29": "IUIN 62 - TLSA 93 (Final)",
+      "ncaamb-2166-2226-2026-11-29": "DAV 78 - FAU 72 (Final)",
+      "ncaamb-2529-2885-2026-11-29": "NJIT 103 - SHU 108 (Final)"
     },
     "ncaawb": {
       "ncaawb-2655-311-2026-11-28": "ME 62 - TULN 70 (Final)",
@@ -232,7 +240,13 @@
       "ncaawb-123358-2198-2026-11-29": "TRNS 34 - EKU 82 (Final)",
       "ncaawb-2430-259-2026-11-29": "UNCG 47 - VT 84 (Final)",
       "ncaawb-2184-2699-2026-11-29": "WLU 50 - DUQ 105 (Final)",
-      "ncaawb-2350-2674-2026-11-29": "VAL 62 - LUC 70 (Final)"
+      "ncaawb-2350-2674-2026-11-29": "VAL 62 - LUC 70 (Final)",
+      "ncaawb-127-2199-2026-11-29": "EMU 60 - MSU 84 (Final)",
+      "ncaawb-2855-91-2026-11-29": "BRES 58 - BELL 62 (Final)",
+      "ncaawb-2277-3195-2026-11-29": "STTX 57 - HCU 75 (Final)",
+      "ncaawb-2272-349-2026-11-29": "ARMY 70 - HPU 63 (Final)",
+      "ncaawb-2130-282-2026-11-29": "CHST 66 - INST 88 (Final)",
+      "ncaawb-2210-228-2026-11-29": "ELON 55 - CLEM 75 (Final)"
     },
     "mls": {
       "mls-182-21300-2026-11-28": "CHI 1 - CLT 2 (Final)",
@@ -406,7 +420,8 @@
       "ncaawh-135-213-2026-11-28": "MINN 3 - PSU 2 (Final)",
       "ncaawh-2514-41-2026-11-28": "CONN 4 - QUIN 0 (Final)",
       "ncaawh-127962-225-2026-11-29": "ASP 1 - BRWN 5 (Final)",
-      "ncaawh-275-2785-2026-11-29": "UNNY 0 - WIS 10 (Final)"
+      "ncaawh-275-2785-2026-11-29": "UNNY 0 - WIS 10 (Final)",
+      "ncaawh-111-172-2026-11-29": "NE 3 - COR 2 (Final)"
     },
     "nbl": {},
     "cfl": {},
