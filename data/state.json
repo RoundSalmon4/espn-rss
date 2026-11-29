@@ -145,7 +145,9 @@
       "ncaamb-124946-27-2026-11-28": "LNCA 45 - UCR 95 (Final)",
       "ncaamb-2046-231-2026-11-28": "APSU 86 - FUR 90 (Final)",
       "ncaamb-311-322-2026-11-28": "ME 82 - LAF 73 (Final)",
-      "ncaamb-2239-2692-2026-11-28": "WEB 92 - CSUF 102 (Final)"
+      "ncaamb-2239-2692-2026-11-28": "WEB 92 - CSUF 102 (Final)",
+      "ncaamb-2464-2934-2026-11-28": "NAU 67 - CSUB 61 (Final)",
+      "ncaamb-2440-6183-2026-11-28": "CAPH 51 - NEV 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-56-68-2026-11-27": "STET 62 - BOIS 73 (Final)",
@@ -285,7 +287,8 @@
       "ncaawb-2026-2717-2026-11-28": "WCU 55 - APP 59 (Final)",
       "ncaawb-2751-55-2026-11-28": "WYO 64 - JXST 60 (Final)",
       "ncaawb-2154-257-2026-11-28": "RICH 94 - COPP 48 (Final)",
-      "ncaawb-2638-326-2026-11-28": "UTEP 48 - TXST 70 (Final)"
+      "ncaawb-2638-326-2026-11-28": "UTEP 48 - TXST 70 (Final)",
+      "ncaawb-171-62-2026-11-28": "COLU 65 - HAW 53 (Final)"
     },
     "mls": {
       "mls-183-20232-2026-11-27": "MIA 0 - CLB 1 (Final)",
@@ -351,7 +354,8 @@
       "ncaaf-2655-58-2026-11-28": "TULN 24 - USF 34 (Final)",
       "ncaaf-2459-2638-2026-11-28": "UTEP 24 - NIU 31 (Final)",
       "ncaaf-113-189-2026-11-28": "MASS 16 - BGSU 13 (Final)",
-      "ncaaf-48-55-2026-11-28": "JXST 28 - DEL 14 (Final)"
+      "ncaaf-48-55-2026-11-28": "JXST 28 - DEL 14 (Final)",
+      "ncaaf-24-2567-2026-11-28": "SMU 34 - STAN 35 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -455,7 +459,8 @@
       "ncaawh-2529-43-2026-11-28": "SHU 0 - YALE 5 (Final)",
       "ncaawh-275-2785-2026-11-28": "UNNY 1 - WIS 6 (Final)",
       "ncaawh-132-2815-2026-11-28": "LIN 6 - BST 3 (Final)",
-      "ncaawh-111-172-2026-11-28": "NE 2 - COR 3 (Final)"
+      "ncaawh-111-172-2026-11-28": "NE 2 - COR 3 (Final)",
+      "ncaawh-135-213-2026-11-28": "MINN 3 - PSU 2 (Final)"
     },
     "nbl": {},
     "cfl": {},
