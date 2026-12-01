@@ -19,7 +19,8 @@
     "nhl": {
       "nhl-30-4-2026-11-29": "MIN 2 - CHI 3 (Final)",
       "nhl-1-22-2026-11-29": "VAN 3 - BOS 4 (Final)",
-      "nhl-14-27-2026-11-30": "OTT 3 - NSH 2 (Final)"
+      "nhl-14-27-2026-11-30": "OTT 3 - NSH 2 (Final)",
+      "nhl-16-29-2026-11-30": "CBJ 5 - PIT 3 (Final)"
     },
     "nfl": {
       "nfl-1-16-2026-11-29": "ATL 14 - MIN 28 (Final)",
@@ -91,7 +92,8 @@
       "ncaamb-338-50-2026-11-30": "FAMU 54 - KENN 70 (Final)",
       "ncaamb-161-2066-2026-11-30": "BING 70 - FDU 76 (Final)",
       "ncaamb-2377-3134-2026-11-30": "CHCC 64 - MCN 86 (Final)",
-      "ncaamb-2546-2724-2026-11-30": "SEMO 70 - WICH 97 (Final)"
+      "ncaamb-2546-2724-2026-11-30": "SEMO 70 - WICH 97 (Final)",
+      "ncaamb-140-596-2026-11-30": "PSC 57 - KC 102 (Final)"
     },
     "ncaawb": {
       "ncaawb-155-2459-2026-11-29": "NIU 71 - UND 78 (Final)",
@@ -182,7 +184,9 @@
       "ncaawb-2253-2539-2026-11-30": "GCU 73 - SF 87 (Final)",
       "ncaawb-130-88-2026-11-30": "USI 48 - MICH 96 (Final)",
       "ncaawb-107-2529-2026-11-30": "HC 61 - SHU 55 (Final)",
-      "ncaawb-2393-288-2026-11-30": "LIP 45 - MTSU 84 (Final)"
+      "ncaawb-2393-288-2026-11-30": "LIP 45 - MTSU 84 (Final)",
+      "ncaawb-2534-292-2026-11-30": "RGV 65 - SHSU 73 (Final)",
+      "ncaawb-2627-2837-2026-11-30": "ETAM 57 - TAR 45 (Final)"
     },
     "mls": {},
     "nwsl": {},
