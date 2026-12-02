@@ -59,7 +59,20 @@
       "ncaamb-2729-2736-2026-12-01": "WSSU 69 - W&M 91 (Final)",
       "ncaamb-2-228-2026-12-01": "AUB 76 - CLEM 51 (Final)",
       "ncaamb-151-257-2026-12-01": "RICH 87 - ECU 79 (Final)",
-      "ncaamb-2545-45-2026-12-01": "SELA 61 - GW 78 (Final)"
+      "ncaamb-2545-45-2026-12-01": "SELA 61 - GW 78 (Final)",
+      "ncaamb-2247-2382-2026-12-01": "MER 87 - GAST 86 (Final)",
+      "ncaamb-2182-295-2026-12-01": "DREX 55 - ODU 65 (Final)",
+      "ncaamb-2031-55-2026-12-01": "LR 59 - JXST 73 (Final)",
+      "ncaamb-231-2653-2026-12-01": "FUR 70 - TROY 76 (Final)",
+      "ncaamb-2325-2747-2026-12-01": "WOF 86 - LAS 93 (Final)",
+      "ncaamb-2385-277-2026-12-01": "MERC 46 - WVU 87 (Final)",
+      "ncaamb-152-2579-2026-12-01": "SC 72 - NCSU 68 (Final)",
+      "ncaamb-213-399-2026-12-01": "UALB 64 - PSU 97 (Final)",
+      "ncaamb-225-227-2026-12-01": "BRWN 63 - URI 78 (Final)",
+      "ncaamb-104-2230-2026-12-01": "BU 55 - FOR 65 (Final)",
+      "ncaamb-2507-284-2026-12-01": "STO 52 - PROV 61 (Final)",
+      "ncaamb-2428-2648-2026-12-01": "TOCC 39 - NCCU 85 (Final)",
+      "ncaamb-2466-3120-2026-12-01": "ECCL 54 - NWST 126 (Final)"
     },
     "ncaawb": {
       "ncaawb-2843-43-2026-11-30": "WCSU 34 - YALE 85 (Final)",
@@ -99,7 +112,10 @@
       "ncaawb-2016-2892-2026-12-01": "RUST 38 - ALCN 67 (Final)",
       "ncaawb-2453-339-2026-12-01": "UNA 55 - EVAN 47 (Final)",
       "ncaawb-2815-533-2026-12-01": "HLGU 30 - LIN 83 (Final)",
-      "ncaawb-2029-58-2026-12-01": "UAPB 55 - USF 86 (Final)"
+      "ncaawb-2029-58-2026-12-01": "UAPB 55 - USF 86 (Final)",
+      "ncaawb-2640-2641-2026-12-01": "TXSO 51 - TTU 94 (Final)",
+      "ncaawb-189-2448-2026-12-01": "BGSU 59 - NCAT 68 (Final)",
+      "ncaawb-50-56-2026-12-01": "FAMU 57 - STET 61 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -132,7 +148,9 @@
       "serie-a-103-2925-2026-11-30": "MIL 1 - CAG 0 (Final)"
     },
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-225-2529-2026-12-01": "SHU 3 - BRWN 1 (Final)"
+    },
     "ncaawh": {
       "ncaawh-2528-2785-2026-12-01": "RPI 2 - UNNY 3 (Final)"
     },
