@@ -130,7 +130,8 @@
       "ncaawb-202-319-2026-12-02": "OKBU 46 - TLSA 90 (Final)",
       "ncaawb-2309-71-2026-12-02": "KENT 57 - BRAD 63 (Final)",
       "ncaawb-2518-2751-2026-12-02": "REGU 34 - WYO 73 (Final)",
-      "ncaawb-279-302-2026-12-02": "UCD 53 - PAC 59 (Final)"
+      "ncaawb-279-302-2026-12-02": "UCD 53 - PAC 59 (Final)",
+      "ncaawb-2066-349-2026-12-02": "BING 53 - ARMY 62 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -139,7 +140,11 @@
       "premier-league-363-384-2026-12-02": "CRY 1 - CHE 2 (Final)",
       "premier-league-364-366-2026-12-02": "SUN 1 - LIV 2 (Final)",
       "premier-league-357-382-2026-12-02": "LEE 0 - MNC 2 (Final)",
-      "premier-league-306-393-2026-12-02": "NFO 1 - HUL 1 (Final)"
+      "premier-league-306-393-2026-12-02": "NFO 1 - HUL 1 (Final)",
+      "premier-league-331-349-2026-12-02": "BHA 0 - BOU 0 (Final)",
+      "premier-league-362-368-2026-12-02": "EVE 1 - AVL 2 (Final)",
+      "premier-league-337-359-2026-12-02": "ARS 1 - BRE 1 (Final)",
+      "premier-league-360-361-2026-12-02": "MAN 1 - NEW 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
