@@ -89,7 +89,9 @@
       "ncaamb-183-201-2026-12-01": "SYR 66 - OU 62 (Final)",
       "ncaamb-301-62-2026-12-01": "HAW 68 - USD 69 (Final)",
       "ncaamb-2450-2547-2026-12-01": "NORF 38 - SEA 89 (Final)",
-      "ncaamb-2483-26-2026-12-01": "ORE 73 - UCLA 88 (Final)"
+      "ncaamb-2483-26-2026-12-01": "ORE 73 - UCLA 88 (Final)",
+      "ncaamb-2378-349-2026-12-02": "UMBC 72 - ARMY 58 (Final)",
+      "ncaamb-2241-3243-2026-12-02": "BOBJ 68 - GWEB 100 (Final)"
     },
     "ncaawb": {
       "ncaawb-2169-408-2026-12-01": "WAU 51 - DSU 95 (Final)",
@@ -114,7 +116,14 @@
       "ncaawb-109616-233-2026-12-01": "WLDF 22 - SDAK 93 (Final)",
       "ncaawb-158-2437-2026-12-01": "OMA 38 - NEB 81 (Final)",
       "ncaawb-254-328-2026-12-01": "USU 53 - UTAH 76 (Final)",
-      "ncaawb-2440-265-2026-12-01": "WSU 56 - NEV 57 (Final)"
+      "ncaawb-2440-265-2026-12-01": "WSU 56 - NEV 57 (Final)",
+      "ncaawb-2382-55-2026-12-02": "JXST 46 - MER 54 (Final)",
+      "ncaawb-232-548-2026-12-02": "LGC 33 - COFC 95 (Final)",
+      "ncaawb-2565-282-2026-12-02": "SIUE 65 - INST 80 (Final)",
+      "ncaawb-2198-2506-2026-12-02": "PRES 51 - EKU 63 (Final)",
+      "ncaawb-2132-91-2026-12-02": "BELL 42 - CIN 75 (Final)",
+      "ncaawb-2330-2363-2026-12-02": "LEM 75 - MAN 54 (Final)",
+      "ncaawb-2697-2698-2026-12-02": "UWF 67 - WGA 79 (Final)"
     },
     "mls": {},
     "nwsl": {},
