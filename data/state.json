@@ -9,7 +9,8 @@
       "nba-2-6-2026-11-30": "BOS 125 - DAL 101 (Final)",
       "nba-23-3-2026-11-30": "NO 113 - SAC 105 (Final)",
       "nba-11-5-2026-12-01": "IND 124 - CLE 107 (Final)",
-      "nba-20-29-2026-12-01": "MEM 97 - PHI 103 (Final)"
+      "nba-20-29-2026-12-01": "MEM 97 - PHI 103 (Final)",
+      "nba-1-14-2026-12-01": "ATL 100 - MIA 105 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -22,7 +23,8 @@
       "nhl-10-129764-2026-11-30": "MTL 0 - UTA 1 (Final)",
       "nhl-3-5-2026-12-01": "CGY 3 - DET 1 (Final)",
       "nhl-12-26-2026-12-01": "FLA 6 - NYI 3 (Final)",
-      "nhl-22-23-2026-12-01": "VAN 0 - WSH 3 (Final)"
+      "nhl-22-23-2026-12-01": "VAN 0 - WSH 3 (Final)",
+      "nhl-11-18-2026-12-01": "SJ 2 - NJ 5 (Final)"
     },
     "nfl": {
       "nfl-27-29-2026-11-30": "CAR 38 - TB 20 (Final)"
@@ -87,7 +89,11 @@
       "ncaamb-2169-2441-2026-12-01": "NHVN 68 - DSU 72 (Final)",
       "ncaamb-155-3080-2026-12-01": "WLDF 73 - UND 106 (Final)",
       "ncaamb-2437-573-2026-12-01": "MMU 50 - OMA 87 (Final)",
-      "ncaamb-263-71-2026-12-01": "LOR 40 - BRAD 90 (Final)"
+      "ncaamb-263-71-2026-12-01": "LOR 40 - BRAD 90 (Final)",
+      "ncaamb-2305-2460-2026-12-01": "UNI 57 - KU 80 (Final)",
+      "ncaamb-2016-66-2026-12-01": "ALCN 50 - ISU 96 (Final)",
+      "ncaamb-2000-2492-2026-12-01": "PEPP 62 - ACU 71 (Final)",
+      "ncaamb-2453-305-2026-12-01": "UNA 75 - DEP 102 (Final)"
     },
     "ncaawb": {
       "ncaawb-2843-43-2026-11-30": "WCSU 34 - YALE 85 (Final)",
