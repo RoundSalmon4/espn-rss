@@ -112,7 +112,25 @@
       "ncaamb-112706-119-2026-12-02": "PSUY 65 - TOW 93 (Final)",
       "ncaamb-2168-2352-2026-12-02": "L-MD 43 - DAY 87 (Final)",
       "ncaamb-107-111-2026-12-02": "HC 54 - NE 89 (Final)",
-      "ncaamb-2244-2272-2026-12-02": "GMU 49 - HPU 72 (Final)"
+      "ncaamb-2244-2272-2026-12-02": "GMU 49 - HPU 72 (Final)",
+      "ncaamb-238-87-2026-12-02": "VAN 82 - ND 67 (Final)",
+      "ncaamb-2226-2229-2026-12-02": "FAU 97 - FIU 83 (Final)",
+      "ncaamb-290-2908-2026-12-02": "GASO 81 - UPST 88 (Final)",
+      "ncaamb-276-350-2026-12-02": "UNCW 86 - MRSH 75 (Final)",
+      "ncaamb-120-44-2026-12-02": "AMER 81 - MD 89 (Final)",
+      "ncaamb-189-2309-2026-12-02": "BGSU 74 - KENT 82 (Final)",
+      "ncaamb-2086-2506-2026-12-02": "PRES 70 - BTLR 74 (Final)",
+      "ncaamb-2569-2737-2026-12-02": "WIN 81 - SCST 80 (Final)",
+      "ncaamb-2674-82-2026-12-02": "VAL 70 - UIC 79 (Final)",
+      "ncaamb-3174-56-2026-12-02": "TCJ 53 - STET 105 (Final)",
+      "ncaamb-2132-2405-2026-12-02": "MONM 53 - CIN 75 (Final)",
+      "ncaamb-2426-2885-2026-12-02": "NAVY 58 - NJIT 74 (Final)",
+      "ncaamb-159-2166-2026-12-02": "DART 59 - DAV 74 (Final)",
+      "ncaamb-2174-2870-2026-12-02": "DETM 65 - PFW 58 (Final)",
+      "ncaamb-2320-2433-2026-12-02": "ULM 78 - LAM 95 (Final)",
+      "ncaamb-195-2649-2026-12-02": "TOL 85 - OHIO 82 (Final)",
+      "ncaamb-2084-2711-2026-12-02": "BUF 64 - WMU 75 (Final)",
+      "ncaamb-2006-2050-2026-12-02": "BALL 53 - AKR 71 (Final)"
     },
     "ncaawb": {
       "ncaawb-2169-408-2026-12-01": "WAU 51 - DSU 95 (Final)",
@@ -187,9 +205,16 @@
       "ncaawb-2674-2710-2026-12-02": "WIU 66 - VAL 71 (Final)",
       "ncaawb-2415-46-2026-12-02": "MORG 66 - GTWN 98 (Final)",
       "ncaawb-2681-314-2026-12-02": "IONA 66 - WAG 48 (Final)",
-      "ncaawb-164-2612-2026-12-02": "SPU 31 - RUTG 82 (Final)"
+      "ncaawb-164-2612-2026-12-02": "SPU 31 - RUTG 82 (Final)",
+      "ncaawb-153-99-2026-12-02": "LSU 84 - UNC 66 (Final)",
+      "ncaawb-2344-2430-2026-12-02": "LONG 56 - UNCG 52 (Final)",
+      "ncaawb-2026-2210-2026-12-02": "APP 69 - ELON 79 (Final)",
+      "ncaawb-2193-2515-2026-12-02": "ETSU 49 - RAD 54 (Final)",
+      "ncaawb-2-24-2026-12-02": "STAN 62 - AUB 69 (Final)"
     },
-    "mls": {},
+    "mls": {
+      "mls-10739-189-2026-12-02": "PHI 1 - NE 2 (Final)"
+    },
     "nwsl": {},
     "premier-league": {
       "premier-league-373-388-2026-12-01": "IPS 0 - COV 2 (Final)",
