@@ -13,7 +13,11 @@
       "nba-29-8-2026-12-02": "MEM 89 - DET 97 (Final)",
       "nba-2-30-2026-12-02": "CHA 99 - BOS 105 (Final)",
       "nba-15-18-2026-12-02": "NY 103 - MIL 114 (Final)",
-      "nba-1-11-2026-12-02": "IND 127 - ATL 119 (Final)"
+      "nba-1-11-2026-12-02": "IND 127 - ATL 119 (Final)",
+      "nba-19-6-2026-12-02": "ORL 104 - DAL 96 (Final)",
+      "nba-13-3-2026-12-02": "LAL 129 - NO 123 (Final)",
+      "nba-17-25-2026-12-02": "BKN 119 - OKC 111 (Final)",
+      "nba-24-28-2026-12-02": "TOR 109 - SA 120 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -27,7 +31,8 @@
       "nhl-124292-9-2026-12-01": "DAL 4 - SEA 2 (Final)",
       "nhl-25-30-2026-12-01": "MIN 5 - ANA 4 (Final)",
       "nhl-37-8-2026-12-01": "VGK 3 - LA 4 (Final)",
-      "nhl-10-20-2026-12-02": "TB 2 - MTL 1 (Final)"
+      "nhl-10-20-2026-12-02": "TB 2 - MTL 1 (Final)",
+      "nhl-16-19-2026-12-02": "PIT 3 - STL 2 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -249,7 +254,8 @@
       "ncaawb-2031-2032-2026-12-02": "ARST 66 - LR 76 (Final)"
     },
     "mls": {
-      "mls-10739-189-2026-12-02": "PHI 1 - NE 2 (Final)"
+      "mls-10739-189-2026-12-02": "PHI 1 - NE 2 (Final)",
+      "mls-18966-21812-2026-12-02": "LAFC 0 - STL 1 (Final)"
     },
     "nwsl": {},
     "premier-league": {
