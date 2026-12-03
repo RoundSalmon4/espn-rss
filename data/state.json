@@ -94,7 +94,9 @@
       "ncaamb-2241-3243-2026-12-02": "BOBJ 68 - GWEB 100 (Final)",
       "ncaamb-2296-235-2026-12-02": "JKST 57 - MEM 83 (Final)",
       "ncaamb-2496-2717-2026-12-02": "PDMT 49 - WCU 117 (Final)",
-      "ncaamb-108-160-2026-12-02": "HARV 48 - UNH 55 (Final)"
+      "ncaamb-108-160-2026-12-02": "HARV 48 - UNH 55 (Final)",
+      "ncaamb-2379-2619-2026-12-02": "UMES 47 - STBK 62 (Final)",
+      "ncaamb-2349-46-2026-12-02": "UML 82 - GTWN 93 (Final)"
     },
     "ncaawb": {
       "ncaawb-2169-408-2026-12-01": "WAU 51 - DSU 95 (Final)",
@@ -153,7 +155,13 @@
       "ncaawb-151-324-2026-12-02": "ECU 59 - CCU 73 (Final)",
       "ncaawb-194-2006-2026-12-02": "AKR 46 - OSU 94 (Final)",
       "ncaawb-2168-2670-2026-12-02": "DAY 65 - VCU 71 (Final)",
-      "ncaawb-112358-2520-2026-12-02": "LIU 67 - RID 53 (Final)"
+      "ncaawb-112358-2520-2026-12-02": "LIU 67 - RID 53 (Final)",
+      "ncaawb-2097-98-2026-12-02": "WKU 79 - CAM 82 (Final)",
+      "ncaawb-2272-231-2026-12-02": "HPU 57 - FUR 79 (Final)",
+      "ncaawb-159-2561-2026-12-02": "SIE 76 - DART 65 (Final)",
+      "ncaawb-2184-45-2026-12-02": "DUQ 95 - GW 92 (Final)",
+      "ncaawb-2084-2099-2026-12-02": "BUF 65 - CAN 76 (Final)",
+      "ncaawb-2116-2655-2026-12-02": "TULN 63 - UCF 54 (Final)"
     },
     "mls": {},
     "nwsl": {},
