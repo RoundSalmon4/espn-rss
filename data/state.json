@@ -12,7 +12,7 @@
       "nba-24-28-2026-12-02": "TOR 109 - SA 120 (Final)",
       "nba-21-23-2026-12-02": "SAC 101 - PHX 116 (Final)",
       "nba-12-16-2026-12-02": "MIN 124 - LAC 122 (Final)",
-      "nba-14-27-2026-12-03": "WSH 121 - MIA 123 (Final)"
+      "nba-14-27-2026-12-03": "WSH 121 - MIA 125 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -116,7 +116,9 @@
       "ncaamb-270-2750-2026-12-03": "WRST 86 - MILW 67 (Final)",
       "ncaamb-2032-2623-2026-12-03": "MOST 69 - ARST 89 (Final)",
       "ncaamb-2458-70-2026-12-03": "IDHO 74 - UNCO 76 (Final)",
-      "ncaamb-2449-302-2026-12-03": "UCD 98 - NDSU 95 (Final)"
+      "ncaamb-2449-302-2026-12-03": "UCD 98 - NDSU 95 (Final)",
+      "ncaamb-2755-47-2026-12-03": "GRAM 71 - HOW 81 (Final)",
+      "ncaamb-149-2464-2026-12-03": "MONT 80 - NAU 62 (Final)"
     },
     "ncaawb": {
       "ncaawb-2382-55-2026-12-02": "JXST 46 - MER 54 (Final)",
@@ -285,7 +287,9 @@
     "bundesliga": {},
     "serie-a": {},
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-127-194-2026-12-03": "MSU 4 - OSU 3 (Final)"
+    },
     "ncaawh": {
       "ncaawh-2341-2830-2026-12-02": "STA 1 - LIU 6 (Final)",
       "ncaawh-2341-2830-2026-12-03": "STA 0 - LIU 3 (Final)",
