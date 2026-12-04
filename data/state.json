@@ -31,7 +31,9 @@
       "nhl-2-3-2026-12-03": "BUF 4 - CGY 0 (Final)",
       "nhl-23-6-2026-12-03": "WSH 2 - EDM 4 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-12-14-2026-12-03": "KC 17 - LAR 10 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2378-349-2026-12-02": "UMBC 72 - ARMY 58 (Final)",
       "ncaamb-2241-3243-2026-12-02": "BOBJ 68 - GWEB 100 (Final)",
@@ -256,7 +258,12 @@
       "ncaawb-238-87-2026-12-03": "ND 82 - VAN 67 (Final)",
       "ncaawb-2540-2934-2026-12-03": "CSUB 41 - UCSB 70 (Final)",
       "ncaawb-149-2464-2026-12-03": "NAU 54 - MONT 82 (Final)",
-      "ncaawb-2502-331-2026-12-03": "PRST 51 - EWU 79 (Final)"
+      "ncaawb-2502-331-2026-12-03": "PRST 51 - EWU 79 (Final)",
+      "ncaawb-253-304-2026-12-03": "SUU 63 - IDST 70 (Final)",
+      "ncaawb-245-25-2026-12-03": "TA&M 70 - CAL 77 (Final)",
+      "ncaawb-258-344-2026-12-03": "UVA 76 - MSST 81 (Final)",
+      "ncaawb-2458-70-2026-12-03": "UNCO 60 - IDHO 74 (Final)",
+      "ncaawb-154-8-2026-12-03": "WAKE 84 - ARK 74 (Final)"
     },
     "mls": {
       "mls-10739-189-2026-12-02": "PHI 1 - NE 2 (Final)",
