@@ -124,7 +124,8 @@
       "ncaamb-2755-47-2026-12-03": "GRAM 71 - HOW 81 (Final)",
       "ncaamb-149-2464-2026-12-03": "MONT 80 - NAU 62 (Final)",
       "ncaamb-2447-292-2026-12-03": "RGV 77 - NICH 72 (Final)",
-      "ncaamb-253-304-2026-12-03": "IDST 86 - SUU 70 (Final)"
+      "ncaamb-253-304-2026-12-03": "IDST 86 - SUU 70 (Final)",
+      "ncaamb-2692-3101-2026-12-03": "WEB 77 - UTU 82 (Final)"
     },
     "ncaawb": {
       "ncaawb-2382-55-2026-12-02": "JXST 46 - MER 54 (Final)",
@@ -251,7 +252,11 @@
       "ncaawb-28-2856-2026-12-03": "CBU 53 - UCSD 75 (Final)",
       "ncaawb-2692-3101-2026-12-03": "UTU 54 - WEB 76 (Final)",
       "ncaawb-2172-38-2026-12-03": "COLO 66 - DEN 62 (Final)",
-      "ncaawb-13-2463-2026-12-03": "CSUN 66 - CP 42 (Final)"
+      "ncaawb-13-2463-2026-12-03": "CSUN 66 - CP 42 (Final)",
+      "ncaawb-238-87-2026-12-03": "ND 82 - VAN 67 (Final)",
+      "ncaawb-2540-2934-2026-12-03": "CSUB 41 - UCSB 70 (Final)",
+      "ncaawb-149-2464-2026-12-03": "NAU 54 - MONT 82 (Final)",
+      "ncaawb-2502-331-2026-12-03": "PRST 51 - EWU 79 (Final)"
     },
     "mls": {
       "mls-10739-189-2026-12-02": "PHI 1 - NE 2 (Final)",
