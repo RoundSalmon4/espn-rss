@@ -64,7 +64,10 @@
       "ncaamb-2272-2681-2026-12-04": "WAG 46 - HPU 79 (Final)",
       "ncaamb-2561-2771-2026-12-04": "MRMK 75 - SIE 78 (Final)",
       "ncaamb-2368-2529-2026-12-04": "SHU 63 - MRST 54 (Final)",
-      "ncaamb-2306-2550-2026-12-04": "KSU 57 - HALL 72 (Final)"
+      "ncaamb-2306-2550-2026-12-04": "KSU 57 - HALL 72 (Final)",
+      "ncaamb-2217-2363-2026-12-04": "MAN 70 - FAIR 81 (Final)",
+      "ncaamb-356-41-2026-12-04": "CONN 68 - ILL 90 (Final)",
+      "ncaamb-161-322-2026-12-04": "LAF 74 - FDU 78 (Final)"
     },
     "ncaawb": {
       "ncaawb-189-350-2026-12-03": "BGSU 33 - UNCW 49 (Final)",
@@ -150,7 +153,9 @@
     },
     "champions-league": {},
     "europa-league": {},
-    "ncaaf": {},
+    "ncaaf": {
+      "ncaaf-2335-55-2026-12-04": "JXST 20 - LIB 17 (Final)"
+    },
     "ncaab": {},
     "ncaasoftball": {},
     "lacrosse": {},
@@ -182,7 +187,13 @@
     "ncaah": {
       "ncaah-127-194-2026-12-03": "MSU 4 - OSU 3 (Final)",
       "ncaah-127-194-2026-12-04": "MSU 5 - OSU 4 (Final)",
-      "ncaah-103-2349-2026-12-04": "UML 1 - BC 5 (Final)"
+      "ncaah-103-2349-2026-12-04": "UML 1 - BC 5 (Final)",
+      "ncaah-2060-349-2026-12-04": "BENT 5 - ARMY 3 (Final)",
+      "ncaah-178-2142-2026-12-04": "RIT 4 - COLG 2 (Final)",
+      "ncaah-111-113-2026-12-04": "NE 3 - MASS 4 (Final)",
+      "ncaah-2514-2779-2026-12-04": "USL 2 - QUIN 9 (Final)",
+      "ncaah-159-2785-2026-12-04": "DART 8 - UNNY 2 (Final)",
+      "ncaah-135-87-2026-12-04": "MINN 2 - ND 4 (Final)"
     },
     "ncaawh": {
       "ncaawh-2341-2830-2026-12-03": "STA 0 - LIU 3 (Final)",
@@ -206,7 +217,8 @@
       "ncaawh-160-311-2026-12-04": "UNH 7 - ME 0 (Final)",
       "ncaawh-132-2900-2026-12-04": "STMN 2 - BST 3 (Final)",
       "ncaawh-135-275-2026-12-04": "WIS 6 - MINN 1 (Final)",
-      "ncaawh-127962-2523-2026-12-04": "RMU 6 - ASP 0 (Final)"
+      "ncaawh-127962-2523-2026-12-04": "RMU 6 - ASP 0 (Final)",
+      "ncaawh-134-2594-2026-12-04": "SCSU 1 - UMD 3 (Final)"
     },
     "nbl": {
       "nbl-2-7-2026-12-03": "PER 101 - BRI 85 (Final)",
