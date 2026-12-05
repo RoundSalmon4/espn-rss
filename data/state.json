@@ -41,7 +41,11 @@
       "ncaamb-235-239-2026-12-05": "MEM 76 - BAY 90 (Final)",
       "ncaamb-2168-52-2026-12-05": "DAY 81 - FSU 95 (Final)",
       "ncaamb-201-9-2026-12-05": "ASU 59 - OU 54 (Final)",
-      "ncaamb-111180-2335-2026-12-05": "CTDM 49 - LIB 91 (Final)"
+      "ncaamb-111180-2335-2026-12-05": "CTDM 49 - LIB 91 (Final)",
+      "ncaamb-156-158-2026-12-05": "NEB 78 - CREI 73 (Final)",
+      "ncaamb-179-2226-2026-12-05": "FAU 72 - SBU 77 (Final)",
+      "ncaamb-2619-311-2026-12-05": "STBK 65 - ME 50 (Final)",
+      "ncaamb-2026-96-2026-12-05": "APP 65 - UK 76 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -61,7 +65,8 @@
       "ncaawb-159-314-2026-12-05": "IONA 69 - DART 60 (Final)",
       "ncaawb-2545-2916-2026-12-05": "UIW 53 - SELA 42 (Final)",
       "ncaawb-164-194-2026-12-05": "OSU 54 - RUTG 49 (Final)",
-      "ncaawb-104-2439-2026-12-05": "UNLV 90 - BU 53 (Final)"
+      "ncaawb-104-2439-2026-12-05": "UNLV 90 - BU 53 (Final)",
+      "ncaawb-195-2515-2026-12-05": "RAD 61 - OHIO 58 (Final)"
     },
     "mls": {},
     "nwsl": {},
