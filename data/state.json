@@ -14,7 +14,8 @@
       "nhl-1-5-2026-12-05": "DET 3 - BOS 6 (Final)",
       "nhl-10-26-2026-12-05": "FLA 2 - MTL 4 (Final)",
       "nhl-27-29-2026-12-05": "CBJ 2 - NSH 1 (Final)",
-      "nhl-11-16-2026-12-05": "NJ 7 - PIT 4 (Final)"
+      "nhl-11-16-2026-12-05": "NJ 7 - PIT 4 (Final)",
+      "nhl-23-3-2026-12-05": "WSH 10 - CGY 3 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -103,7 +104,12 @@
       "ncaamb-254-264-2026-12-05": "WASH 67 - UTAH 76 (Final)",
       "ncaamb-252-77-2026-12-05": "NU 57 - BYU 91 (Final)",
       "ncaamb-108820-2066-2026-12-05": "AFST 76 - BING 81 (Final)",
-      "ncaamb-2172-2565-2026-12-05": "DEN 56 - SIUE 58 (Final)"
+      "ncaamb-2172-2565-2026-12-05": "DEN 56 - SIUE 58 (Final)",
+      "ncaamb-2483-30-2026-12-05": "USC 81 - ORE 75 (Final)",
+      "ncaamb-2751-301-2026-12-05": "USD 62 - WYO 65 (Final)",
+      "ncaamb-198-8-2026-12-05": "ORU 69 - ARK 80 (Final)",
+      "ncaamb-2458-331-2026-12-05": "EWU 73 - UNCO 82 (Final)",
+      "ncaamb-2382-2747-2026-12-05": "WOF 70 - MER 74 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -160,7 +166,9 @@
       "ncaawb-2115-2230-2026-12-05": "CCSU 51 - FOR 67 (Final)",
       "ncaawb-304-3101-2026-12-05": "UTU 61 - IDST 83 (Final)",
       "ncaawb-163-242-2026-12-05": "PRIN 70 - RICE 56 (Final)",
-      "ncaawb-2349-284-2026-12-05": "UML 62 - STO 43 (Final)"
+      "ncaawb-2349-284-2026-12-05": "UML 62 - STO 43 (Final)",
+      "ncaawb-2427-2569-2026-12-05": "UNCA 54 - SCST 65 (Final)",
+      "ncaawb-2244-2335-2026-12-05": "GMU 64 - LIB 55 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -294,7 +302,10 @@
       "ncaawh-194-24059-2026-12-05": "MNST 1 - OSU 5 (Final)",
       "ncaawh-104-41-2026-12-05": "BU 1 - CONN 4 (Final)",
       "ncaawh-159-163-2026-12-05": "PRIN 1 - DART 3 (Final)",
-      "ncaawh-2785-43-2026-12-05": "UNNY 0 - YALE 6 (Final)"
+      "ncaawh-2785-43-2026-12-05": "UNNY 0 - YALE 6 (Final)",
+      "ncaawh-2137-2142-2026-12-05": "COLG 2 - CLAR 4 (Final)",
+      "ncaawh-225-2528-2026-12-05": "RPI 2 - BRWN 2 (Final)",
+      "ncaawh-132-2900-2026-12-05": "STMN 5 - BST 1 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
