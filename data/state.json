@@ -34,7 +34,13 @@
       "ncaamb-249-71-2026-12-04": "BRAD 49 - UNT 76 (Final)",
       "ncaamb-242-2534-2026-12-04": "SHSU 71 - RICE 79 (Final)",
       "ncaamb-2450-50-2026-12-04": "FAMU 59 - NORF 70 (Final)",
-      "ncaamb-2351-62-2026-12-04": "HAW 61 - LMU 56 (Final)"
+      "ncaamb-2351-62-2026-12-04": "HAW 61 - LMU 56 (Final)",
+      "ncaamb-227-2507-2026-12-05": "PROV 71 - URI 75 (Final)",
+      "ncaamb-12-2599-2026-12-05": "ARIZ 62 - SJU 64 (Final)",
+      "ncaamb-130-97-2026-12-05": "LOU 74 - MICH 91 (Final)",
+      "ncaamb-235-239-2026-12-05": "MEM 76 - BAY 90 (Final)",
+      "ncaamb-2168-52-2026-12-05": "DAY 81 - FSU 95 (Final)",
+      "ncaamb-201-9-2026-12-05": "ASU 59 - OU 54 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -62,7 +68,8 @@
       "premier-league-306-349-2026-12-05": "HUL 2 - BOU 0 (Final)",
       "premier-league-362-384-2026-12-05": "CRY 3 - AVL 3 (Final)",
       "premier-league-357-373-2026-12-05": "IPS 1 - LEE 2 (Final)",
-      "premier-league-360-388-2026-12-05": "COV 1 - MAN 3 (Final)"
+      "premier-league-360-388-2026-12-05": "COV 1 - MAN 3 (Final)",
+      "premier-league-331-393-2026-12-05": "BHA 0 - NFO 0 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
@@ -104,7 +111,8 @@
     "la-liga": {
       "la-liga-88-96-2026-12-04": "ESP 2 - ALA 2 (Final)",
       "la-liga-87-90-2026-12-05": "DEP 2 - RAC 1 (Final)",
-      "la-liga-101-1538-2026-12-05": "LEV 1 - RAY 2 (Final)"
+      "la-liga-101-1538-2026-12-05": "LEV 1 - RAY 2 (Final)",
+      "la-liga-102-89-2026-12-05": "RSO 1 - VIL 3 (Final)"
     },
     "bundesliga": {
       "bundesliga-132-3307-2026-12-04": "SCP 0 - MUN 1 (Final)",
@@ -112,7 +120,8 @@
       "bundesliga-131-268-2026-12-05": "BMG 1 - B04 3 (Final)",
       "bundesliga-122-3841-2026-12-05": "KOE 0 - FCA 2 (Final)",
       "bundesliga-11420-2950-2026-12-05": "M05 3 - RBL 1 (Final)",
-      "bundesliga-126-7911-2026-12-05": "TSG 1 - SCF 1 (Final)"
+      "bundesliga-126-7911-2026-12-05": "TSG 1 - SCF 1 (Final)",
+      "bundesliga-125-137-2026-12-05": "SVW 1 - SGE 2 (Final)"
     },
     "serie-a": {
       "serie-a-104-107-2026-12-04": "ROMA 0 - BOL 1 (Final)",
