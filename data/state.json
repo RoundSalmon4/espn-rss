@@ -81,7 +81,17 @@
       "ncaamb-2247-2433-2026-12-05": "GAST 80 - ULM 75 (Final)",
       "ncaamb-231-2430-2026-12-05": "FUR 78 - UNCG 73 (Final)",
       "ncaamb-257-295-2026-12-05": "RICH 59 - ODU 66 (Final)",
-      "ncaamb-269-275-2026-12-05": "WIS 52 - MARQ 85 (Final)"
+      "ncaamb-269-275-2026-12-05": "WIS 52 - MARQ 85 (Final)",
+      "ncaamb-2329-2405-2026-12-05": "MONM 71 - LEH 74 (Final)",
+      "ncaamb-127-2181-2026-12-05": "DRKE 67 - MSU 77 (Final)",
+      "ncaamb-2050-2199-2026-12-05": "EMU 83 - BALL 87 (Final)",
+      "ncaamb-2545-2916-2026-12-05": "UIW 63 - SELA 68 (Final)",
+      "ncaamb-2130-2287-2026-12-05": "ILST 54 - CHST 63 (Final)",
+      "ncaamb-2473-85-2026-12-05": "OAK 101 - IUIN 104 (Final)",
+      "ncaamb-151-2515-2026-12-05": "RAD 79 - ECU 85 (Final)",
+      "ncaamb-189-2711-2026-12-05": "WMU 64 - BGSU 84 (Final)",
+      "ncaamb-166-167-2026-12-05": "NMSU 64 - UNM 72 (Final)",
+      "ncaamb-2582-278-2026-12-05": "SOU 69 - FRES 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -119,7 +129,11 @@
       "ncaawb-2083-256-2026-12-05": "BUCK 46 - JMU 51 (Final)",
       "ncaawb-2561-399-2026-12-05": "UALB 66 - SIE 64 (Final)",
       "ncaawb-2363-2885-2026-12-05": "NJIT 62 - MAN 47 (Final)",
-      "ncaawb-2737-2747-2026-12-05": "WOF 61 - WIN 50 (Final)"
+      "ncaawb-2737-2747-2026-12-05": "WOF 61 - WIN 50 (Final)",
+      "ncaawb-2582-36-2026-12-05": "SOU 43 - CSU 52 (Final)",
+      "ncaawb-2535-2908-2026-12-05": "SAM 77 - UPST 83 (Final)",
+      "ncaawb-2127-236-2026-12-05": "UTC 92 - CHSO 44 (Final)",
+      "ncaawb-139-2029-2026-12-05": "UAPB 49 - SLU 85 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -188,7 +202,8 @@
     "serie-a": {
       "serie-a-104-107-2026-12-04": "ROMA 0 - BOL 1 (Final)",
       "serie-a-2572-4007-2026-12-05": "COMO 0 - MON 2 (Final)",
-      "serie-a-110-4057-2026-12-05": "INT 4 - FRO 4 (Final)"
+      "serie-a-110-4057-2026-12-05": "INT 4 - FRO 4 (Final)",
+      "serie-a-113-114-2026-12-05": "LEC 1 - NAP 0 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
@@ -241,7 +256,11 @@
       "ncaawh-127962-2523-2026-12-04": "RMU 6 - ASP 0 (Final)",
       "ncaawh-134-2594-2026-12-04": "SCSU 1 - UMD 3 (Final)",
       "ncaawh-2529-430-2026-12-05": "PU 1 - SHU 3 (Final)",
-      "ncaawh-2385-2815-2026-12-05": "LIN 1 - MERC 2 (Final)"
+      "ncaawh-2385-2815-2026-12-05": "LIN 1 - MERC 2 (Final)",
+      "ncaawh-178-48-2026-12-05": "RIT 2 - DEL 1 (Final)",
+      "ncaawh-183-213-2026-12-05": "SYR 2 - PSU 3 (Final)",
+      "ncaawh-107-261-2026-12-05": "UVM 1 - HC 0 (Final)",
+      "ncaawh-2507-2771-2026-12-05": "MRMK 0 - PROV 2 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
