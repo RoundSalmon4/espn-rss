@@ -13,7 +13,8 @@
       "nhl-124292-25-2026-12-04": "SEA 4 - ANA 7 (Final)",
       "nhl-1-5-2026-12-05": "DET 3 - BOS 6 (Final)",
       "nhl-10-26-2026-12-05": "FLA 2 - MTL 4 (Final)",
-      "nhl-27-29-2026-12-05": "CBJ 2 - NSH 1 (Final)"
+      "nhl-27-29-2026-12-05": "CBJ 2 - NSH 1 (Final)",
+      "nhl-11-16-2026-12-05": "NJ 7 - PIT 4 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -99,7 +100,10 @@
       "ncaamb-2229-294-2026-12-05": "FIU 79 - JAX 77 (Final)",
       "ncaamb-2459-270-2026-12-05": "MILW 66 - NIU 84 (Final)",
       "ncaamb-195-2117-2026-12-05": "OHIO 91 - CMU 77 (Final)",
-      "ncaamb-254-264-2026-12-05": "WASH 67 - UTAH 76 (Final)"
+      "ncaamb-254-264-2026-12-05": "WASH 67 - UTAH 76 (Final)",
+      "ncaamb-252-77-2026-12-05": "NU 57 - BYU 91 (Final)",
+      "ncaamb-108820-2066-2026-12-05": "AFST 76 - BING 81 (Final)",
+      "ncaamb-2172-2565-2026-12-05": "DEN 56 - SIUE 58 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -153,7 +157,10 @@
       "ncaawb-198-202-2026-12-05": "ORU 60 - TLSA 78 (Final)",
       "ncaawb-2011-2653-2026-12-05": "ALST 66 - TROY 83 (Final)",
       "ncaawb-2046-82-2026-12-05": "UIC 52 - APSU 49 (Final)",
-      "ncaawb-2115-2230-2026-12-05": "CCSU 51 - FOR 67 (Final)"
+      "ncaawb-2115-2230-2026-12-05": "CCSU 51 - FOR 67 (Final)",
+      "ncaawb-304-3101-2026-12-05": "UTU 61 - IDST 83 (Final)",
+      "ncaawb-163-242-2026-12-05": "PRIN 70 - RICE 56 (Final)",
+      "ncaawb-2349-284-2026-12-05": "UML 62 - STO 43 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -283,7 +290,11 @@
       "ncaawh-183-213-2026-12-05": "SYR 2 - PSU 3 (Final)",
       "ncaawh-107-261-2026-12-05": "UVM 1 - HC 0 (Final)",
       "ncaawh-2507-2771-2026-12-05": "MRMK 0 - PROV 2 (Final)",
-      "ncaawh-172-2779-2026-12-05": "COR 1 - USL 1 (Final)"
+      "ncaawh-172-2779-2026-12-05": "COR 1 - USL 1 (Final)",
+      "ncaawh-194-24059-2026-12-05": "MNST 1 - OSU 5 (Final)",
+      "ncaawh-104-41-2026-12-05": "BU 1 - CONN 4 (Final)",
+      "ncaawh-159-163-2026-12-05": "PRIN 1 - DART 3 (Final)",
+      "ncaawh-2785-43-2026-12-05": "UNNY 0 - YALE 6 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
