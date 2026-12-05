@@ -58,7 +58,10 @@
       "ncaamb-225-2803-2026-12-04": "BRWN 67 - BRY 64 (Final)",
       "ncaamb-171-2441-2026-12-04": "COLU 79 - NHVN 64 (Final)",
       "ncaamb-2634-2755-2026-12-04": "GRAM 56 - TNST 64 (Final)",
-      "ncaamb-116-315-2026-12-04": "MSM 64 - NIA 71 (Final)"
+      "ncaamb-116-315-2026-12-04": "MSM 64 - NIA 71 (Final)",
+      "ncaamb-108-150-2026-12-04": "HARV 46 - DUKE 78 (Final)",
+      "ncaamb-2099-2520-2026-12-04": "RID 70 - CAN 59 (Final)",
+      "ncaamb-2272-2681-2026-12-04": "WAG 46 - HPU 79 (Final)"
     },
     "ncaawb": {
       "ncaawb-189-350-2026-12-03": "BGSU 33 - UNCW 49 (Final)",
@@ -129,7 +132,10 @@
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
       "ncaawb-2507-2599-2026-12-04": "PROV 47 - SJU 66 (Final)",
       "ncaawb-2050-2132-2026-12-04": "BALL 71 - CIN 76 (Final)",
-      "ncaawb-2415-58-2026-12-04": "MORG 60 - USF 70 (Final)"
+      "ncaawb-2415-58-2026-12-04": "MORG 60 - USF 70 (Final)",
+      "ncaawb-108-277-2026-12-04": "HARV 60 - WVU 81 (Final)",
+      "ncaawb-2261-47-2026-12-04": "HAMP 48 - HOW 58 (Final)",
+      "ncaawb-2086-2550-2026-12-04": "HALL 50 - BTLR 59 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -189,7 +195,8 @@
       "ncaawh-2528-43-2026-12-04": "RPI 1 - YALE 4 (Final)",
       "ncaawh-225-2785-2026-12-04": "UNNY 1 - BRWN 2 (Final)",
       "ncaawh-107-261-2026-12-04": "UVM 1 - HC 2 (Final)",
-      "ncaawh-104-41-2026-12-04": "CONN 3 - BU 2 (Final)"
+      "ncaawh-104-41-2026-12-04": "CONN 3 - BU 2 (Final)",
+      "ncaawh-160-311-2026-12-04": "UNH 7 - ME 0 (Final)"
     },
     "nbl": {
       "nbl-2-7-2026-12-03": "PER 101 - BRI 85 (Final)",
