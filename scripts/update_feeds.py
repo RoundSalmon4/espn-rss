@@ -20,7 +20,7 @@ RELAY_MARKER = "Markdown Content:"
 RELAY_MIN_INTERVAL = 4  # seconds between relay requests (r.jina.ai free tier rate limit)
 RELAY_MAX_ATTEMPTS = 3
 TIMEZONE = timezone(timedelta(hours=-5))
-HEADERS = {"User-Agent": "espn-rss/2.0"}
+HEADERS = {"User-Agent": "espn-rss/2.0", "Accept-Language": "en-US,en;q=0.9"}
 
 _relay_lock = threading.Lock()
 _last_relay_time = [0.0]
@@ -132,7 +132,7 @@ def discover_teams(league_path):
     page = 1
     max_pages = 30
     while page <= max_pages:
-        url = f"{BASE_URL}/sports/{league_path}/teams?page={page}"
+        url = f"{BASE_URL}/sports/{league_path}/teams?page={page}&lang=en&region=us"
         try:
             data = espn_fetch_json(url, timeout=15)
             found_teams = False
@@ -240,6 +240,7 @@ def fetch_espn(league_info, date_str):
         if match in path:
             url += f"&groups={group}"
             break
+    url += "&lang=en&region=us"
     print(f"Fetching: {url}")
     return espn_fetch_json(url)
 
