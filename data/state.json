@@ -10,7 +10,9 @@
       "nhl-12-18-2026-12-04": "SJ 3 - NYI 2 (Final)",
       "nhl-19-4-2026-12-04": "CHI 0 - STL 3 (Final)",
       "nhl-2-22-2026-12-04": "BUF 6 - VAN 4 (Final)",
-      "nhl-124292-25-2026-12-04": "SEA 4 - ANA 7 (Final)"
+      "nhl-124292-25-2026-12-04": "SEA 4 - ANA 7 (Final)",
+      "nhl-1-5-2026-12-05": "DET 3 - BOS 6 (Final)",
+      "nhl-10-26-2026-12-05": "FLA 2 - MTL 4 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -51,7 +53,9 @@
       "ncaamb-2523-2754-2026-12-05": "YSU 69 - RMU 59 (Final)",
       "ncaamb-2174-94-2026-12-05": "NKU 69 - DETM 63 (Final)",
       "ncaamb-2193-2678-2026-12-05": "ETSU 70 - VMI 68 (Final)",
-      "ncaamb-2643-2717-2026-12-05": "CIT 48 - WCU 69 (Final)"
+      "ncaamb-2643-2717-2026-12-05": "CIT 48 - WCU 69 (Final)",
+      "ncaamb-107-284-2026-12-05": "HC 68 - STO 70 (Final)",
+      "ncaamb-123410-2110-2026-12-05": "KCC 52 - CARK 117 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -94,7 +98,8 @@
       "ncaaf-2348-290-2026-12-04": "LT 17 - GASO 41 (Final)",
       "ncaaf-21-68-2026-12-04": "SDSU 17 - BOIS 28 (Final)",
       "ncaaf-254-2641-2026-12-04": "TTU 33 - UTAH 34 (Final)",
-      "ncaaf-167-2449-2026-12-04": "NDSU 27 - UNM 30 (Final)"
+      "ncaaf-167-2449-2026-12-04": "NDSU 27 - UNM 30 (Final)",
+      "ncaaf-154-2390-2026-12-05": "WAKE 34 - MIA 31 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -193,7 +198,9 @@
       "ncaawh-132-2900-2026-12-04": "STMN 2 - BST 3 (Final)",
       "ncaawh-135-275-2026-12-04": "WIS 6 - MINN 1 (Final)",
       "ncaawh-127962-2523-2026-12-04": "RMU 6 - ASP 0 (Final)",
-      "ncaawh-134-2594-2026-12-04": "SCSU 1 - UMD 3 (Final)"
+      "ncaawh-134-2594-2026-12-04": "SCSU 1 - UMD 3 (Final)",
+      "ncaawh-2529-430-2026-12-05": "PU 1 - SHU 3 (Final)",
+      "ncaawh-2385-2815-2026-12-05": "LIN 1 - MERC 2 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
