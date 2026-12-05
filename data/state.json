@@ -61,7 +61,10 @@
       "ncaamb-116-315-2026-12-04": "MSM 64 - NIA 71 (Final)",
       "ncaamb-108-150-2026-12-04": "HARV 46 - DUKE 78 (Final)",
       "ncaamb-2099-2520-2026-12-04": "RID 70 - CAN 59 (Final)",
-      "ncaamb-2272-2681-2026-12-04": "WAG 46 - HPU 79 (Final)"
+      "ncaamb-2272-2681-2026-12-04": "WAG 46 - HPU 79 (Final)",
+      "ncaamb-2561-2771-2026-12-04": "MRMK 75 - SIE 78 (Final)",
+      "ncaamb-2368-2529-2026-12-04": "SHU 63 - MRST 54 (Final)",
+      "ncaamb-2306-2550-2026-12-04": "KSU 57 - HALL 72 (Final)"
     },
     "ncaawb": {
       "ncaawb-189-350-2026-12-03": "BGSU 33 - UNCW 49 (Final)",
@@ -135,7 +138,10 @@
       "ncaawb-2415-58-2026-12-04": "MORG 60 - USF 70 (Final)",
       "ncaawb-108-277-2026-12-04": "HARV 60 - WVU 81 (Final)",
       "ncaawb-2261-47-2026-12-04": "HAMP 48 - HOW 58 (Final)",
-      "ncaawb-2086-2550-2026-12-04": "HALL 50 - BTLR 59 (Final)"
+      "ncaawb-2086-2550-2026-12-04": "HALL 50 - BTLR 59 (Final)",
+      "ncaawb-2275-2504-2026-12-04": "HOF 58 - PV 51 (Final)",
+      "ncaawb-2454-6-2026-12-04": "USA 56 - UNF 51 (Final)",
+      "ncaawb-233-2815-2026-12-04": "SDAK 57 - LIN 47 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -175,7 +181,8 @@
     "ligue-1": {},
     "ncaah": {
       "ncaah-127-194-2026-12-03": "MSU 4 - OSU 3 (Final)",
-      "ncaah-127-194-2026-12-04": "MSU 5 - OSU 4 (Final)"
+      "ncaah-127-194-2026-12-04": "MSU 5 - OSU 4 (Final)",
+      "ncaah-103-2349-2026-12-04": "UML 1 - BC 5 (Final)"
     },
     "ncaawh": {
       "ncaawh-2341-2830-2026-12-03": "STA 0 - LIU 3 (Final)",
@@ -196,7 +203,10 @@
       "ncaawh-225-2785-2026-12-04": "UNNY 1 - BRWN 2 (Final)",
       "ncaawh-107-261-2026-12-04": "UVM 1 - HC 2 (Final)",
       "ncaawh-104-41-2026-12-04": "CONN 3 - BU 2 (Final)",
-      "ncaawh-160-311-2026-12-04": "UNH 7 - ME 0 (Final)"
+      "ncaawh-160-311-2026-12-04": "UNH 7 - ME 0 (Final)",
+      "ncaawh-132-2900-2026-12-04": "STMN 2 - BST 3 (Final)",
+      "ncaawh-135-275-2026-12-04": "WIS 6 - MINN 1 (Final)",
+      "ncaawh-127962-2523-2026-12-04": "RMU 6 - ASP 0 (Final)"
     },
     "nbl": {
       "nbl-2-7-2026-12-03": "PER 101 - BRI 85 (Final)",
