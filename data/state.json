@@ -2,7 +2,8 @@
   "published": {
     "nba": {
       "nba-1-20-2026-12-04": "PHI 98 - ATL 107 (Final)",
-      "nba-24-6-2026-12-04": "SA 129 - DAL 122 (Final)"
+      "nba-24-6-2026-12-04": "SA 129 - DAL 122 (Final)",
+      "nba-2-8-2026-12-05": "BOS 117 - DET 103 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -150,7 +151,9 @@
       "ncaamb-222-2603-2026-12-05": "VILL 74 - JOES 68 (Final)",
       "ncaamb-2057-2393-2026-12-05": "MTSU 65 - BEL 71 (Final)",
       "ncaamb-147-2464-2026-12-05": "MTST 61 - NAU 80 (Final)",
-      "ncaamb-2509-66-2026-12-05": "PUR 43 - ISU 69 (Final)"
+      "ncaamb-2509-66-2026-12-05": "PUR 43 - ISU 69 (Final)",
+      "ncaamb-2617-2837-2026-12-05": "ETAM 66 - SFA 73 (Final)",
+      "ncaamb-2132-2752-2026-12-05": "XAV 81 - CIN 95 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -355,7 +358,8 @@
       "ncaah-2437-2900-2026-12-05": "OMA 3 - STMN 2 (Final)",
       "ncaah-2137-2514-2026-12-05": "CLAR 2 - QUIN 8 (Final)",
       "ncaah-163-2779-2026-12-05": "USL 2 - PRIN 0 (Final)",
-      "ncaah-189-2364-2026-12-05": "BGSU 3 - MNST 6 (Final)"
+      "ncaah-189-2364-2026-12-05": "BGSU 3 - MNST 6 (Final)",
+      "ncaah-160-311-2026-12-05": "ME 2 - UNH 1 (Final)"
     },
     "ncaawh": {
       "ncaawh-2529-430-2026-12-04": "SHU 2 - PU 0 (Final)",
@@ -396,7 +400,8 @@
       "ncaawh-134-2594-2026-12-05": "SCSU 0 - UMD 5 (Final)",
       "ncaawh-127962-2523-2026-12-05": "RMU 4 - ASP 2 (Final)",
       "ncaawh-108-2514-2026-12-05": "QUIN 6 - HARV 2 (Final)",
-      "ncaawh-160-311-2026-12-05": "UNH 6 - ME 4 (Final)"
+      "ncaawh-160-311-2026-12-05": "UNH 6 - ME 4 (Final)",
+      "ncaawh-121934-284-2026-12-05": "STO 4 - FRANK 3 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
