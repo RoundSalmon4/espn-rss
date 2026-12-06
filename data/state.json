@@ -174,7 +174,9 @@
       "ncaamb-2005-2426-2026-12-06": "NAVY 74 - AF 88 (Final)",
       "ncaamb-139-2546-2026-12-06": "SEMO 73 - SLU 98 (Final)",
       "ncaamb-2520-315-2026-12-06": "RID 75 - NIA 80 (Final)",
-      "ncaamb-502-82-2026-12-06": "CSJ 47 - UIC 131 (Final)"
+      "ncaamb-502-82-2026-12-06": "CSJ 47 - UIC 131 (Final)",
+      "ncaamb-2031-2032-2026-12-06": "LR 77 - ARST 88 (Final)",
+      "ncaamb-153-2086-2026-12-06": "BTLR 80 - UNC 84 (Final)"
     },
     "ncaawb": {
       "ncaawb-159-314-2026-12-05": "IONA 69 - DART 60 (Final)",
@@ -289,7 +291,7 @@
       "ncaawb-2429-2670-2026-12-06": "CLT 68 - VCU 71 (Final)",
       "ncaawb-151-2379-2026-12-06": "UMES 70 - ECU 66 (Final)",
       "ncaawb-150-259-2026-12-06": "VT 69 - DUKE 64 (Final)",
-      "ncaawb-183-2567-2026-12-06": "SMU 55 - SYR 71 (Final)",
+      "ncaawb-183-2567-2026-12-06": "SMU 55 - SYR 73 (Final)",
       "ncaawb-50-526-2026-12-06": "FGCU 70 - FAMU 68 (Final)",
       "ncaawb-2473-85-2026-12-06": "IUIN 70 - OAK 71 (Final)",
       "ncaawb-222-2603-2026-12-06": "VILL 74 - JOES 65 (Final)",
@@ -304,7 +306,11 @@
       "ncaawb-2454-57-2026-12-06": "UNF 51 - FLA 73 (Final)",
       "ncaawb-142-2197-2026-12-06": "EIU 63 - MIZ 89 (Final)",
       "ncaawb-2751-38-2026-12-06": "WYO 47 - COLO 71 (Final)",
-      "ncaawb-2634-333-2026-12-06": "TNST 43 - ALA 109 (Final)"
+      "ncaawb-2634-333-2026-12-06": "TNST 43 - ALA 109 (Final)",
+      "ncaawb-2350-66-2026-12-06": "LUC 50 - ISU 85 (Final)",
+      "ncaawb-2572-5-2026-12-06": "USM 87 - UAB 59 (Final)",
+      "ncaawb-339-98-2026-12-06": "WKU 72 - EVAN 58 (Final)",
+      "ncaawb-2032-8-2026-12-06": "ARST 76 - ARK 89 (Final)"
     },
     "mls": {
       "mls-183-189-2026-12-05": "CLB 1 - NE 2 (Final)",
