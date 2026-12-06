@@ -173,7 +173,8 @@
       "ncaamb-2655-309-2026-12-06": "UL 78 - TULN 73 (Final)",
       "ncaamb-2005-2426-2026-12-06": "NAVY 74 - AF 88 (Final)",
       "ncaamb-139-2546-2026-12-06": "SEMO 73 - SLU 98 (Final)",
-      "ncaamb-2520-315-2026-12-06": "RID 75 - NIA 80 (Final)"
+      "ncaamb-2520-315-2026-12-06": "RID 75 - NIA 80 (Final)",
+      "ncaamb-502-82-2026-12-06": "CSJ 47 - UIC 131 (Final)"
     },
     "ncaawb": {
       "ncaawb-159-314-2026-12-05": "IONA 69 - DART 60 (Final)",
@@ -288,10 +289,22 @@
       "ncaawb-2429-2670-2026-12-06": "CLT 68 - VCU 71 (Final)",
       "ncaawb-151-2379-2026-12-06": "UMES 70 - ECU 66 (Final)",
       "ncaawb-150-259-2026-12-06": "VT 69 - DUKE 64 (Final)",
-      "ncaawb-183-2567-2026-12-06": "SMU 55 - SYR 71 (Final)",
+      "ncaawb-183-2567-2026-12-06": "SMU 55 - SYR 73 (Final)",
       "ncaawb-50-526-2026-12-06": "FGCU 70 - FAMU 68 (Final)",
       "ncaawb-2473-85-2026-12-06": "IUIN 70 - OAK 71 (Final)",
-      "ncaawb-222-2603-2026-12-06": "VILL 74 - JOES 65 (Final)"
+      "ncaawb-222-2603-2026-12-06": "VILL 74 - JOES 65 (Final)",
+      "ncaawb-2466-99-2026-12-06": "LSU 106 - NWST 37 (Final)",
+      "ncaawb-145-2433-2026-12-06": "ULM 32 - MISS 95 (Final)",
+      "ncaawb-239-2636-2026-12-06": "UTSA 51 - BAY 77 (Final)",
+      "ncaawb-2635-338-2026-12-06": "KENN 66 - TNTC 73 (Final)",
+      "ncaawb-2086-269-2026-12-06": "BTLR 75 - MARQ 68 (Final)",
+      "ncaawb-2440-326-2026-12-06": "NEV 62 - TXST 67 (Final)",
+      "ncaawb-2287-2571-2026-12-06": "SDST 81 - ILST 78 (Final)",
+      "ncaawb-2110-2623-2026-12-06": "CARK 54 - MOST 58 (Final)",
+      "ncaawb-2454-57-2026-12-06": "UNF 51 - FLA 73 (Final)",
+      "ncaawb-142-2197-2026-12-06": "EIU 63 - MIZ 89 (Final)",
+      "ncaawb-2751-38-2026-12-06": "WYO 47 - COLO 71 (Final)",
+      "ncaawb-2634-333-2026-12-06": "TNST 43 - ALA 109 (Final)"
     },
     "mls": {
       "mls-183-189-2026-12-05": "CLB 1 - NE 2 (Final)",
@@ -370,7 +383,8 @@
       "serie-a-113-114-2026-12-05": "LEC 1 - NAP 0 (Final)",
       "serie-a-239-3263-2026-12-06": "TOR 2 - GEN 2 (Final)",
       "serie-a-105-112-2026-12-06": "ATA 2 - LAZ 2 (Final)",
-      "serie-a-111-118-2026-12-06": "UDI 0 - JUV 4 (Final)"
+      "serie-a-111-118-2026-12-06": "UDI 0 - JUV 4 (Final)",
+      "serie-a-103-115-2026-12-06": "PAR 0 - MIL 1 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
