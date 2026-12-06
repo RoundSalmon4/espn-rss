@@ -18,7 +18,8 @@
       "nhl-23-3-2026-12-05": "WSH 10 - CGY 3 (Final)",
       "nhl-14-20-2026-12-05": "TB 0 - OTT 4 (Final)",
       "nhl-13-17-2026-12-05": "COL 4 - NYR 3 (Final)",
-      "nhl-28-37-2026-12-05": "WPG 2 - VGK 3 (Final)"
+      "nhl-28-37-2026-12-05": "WPG 2 - VGK 3 (Final)",
+      "nhl-21-7-2026-12-05": "TOR 3 - CAR 4 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -144,7 +145,12 @@
       "ncaamb-2320-2466-2026-12-05": "NWST 70 - LAM 69 (Final)",
       "ncaamb-233-2539-2026-12-05": "SDAK 58 - SF 79 (Final)",
       "ncaamb-2127-2569-2026-12-05": "CHSO 54 - SCST 59 (Final)",
-      "ncaamb-2674-350-2026-12-05": "VAL 77 - UNCW 87 (Final)"
+      "ncaamb-2674-350-2026-12-05": "VAL 77 - UNCW 87 (Final)",
+      "ncaamb-349-399-2026-12-05": "ARMY 93 - UALB 86 (Final)",
+      "ncaamb-222-2603-2026-12-05": "VILL 74 - JOES 68 (Final)",
+      "ncaamb-2057-2393-2026-12-05": "MTSU 65 - BEL 71 (Final)",
+      "ncaamb-147-2464-2026-12-05": "MTST 61 - NAU 80 (Final)",
+      "ncaamb-2509-66-2026-12-05": "PUR 43 - ISU 69 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -345,7 +351,11 @@
       "ncaah-2144-9-2026-12-05": "COLC 5 - ASU 2 (Final)",
       "ncaah-284-43-2026-12-05": "YALE 4 - STONEHILL 5 (Final)",
       "ncaah-130-275-2026-12-05": "WISC 5 - MICH 4 (Final)",
-      "ncaah-2005-315-2026-12-05": "NIA 2 - AFA 3 (Final)"
+      "ncaah-2005-315-2026-12-05": "NIA 2 - AFA 3 (Final)",
+      "ncaah-2437-2900-2026-12-05": "OMA 3 - STMN 2 (Final)",
+      "ncaah-2137-2514-2026-12-05": "CLAR 2 - QUIN 8 (Final)",
+      "ncaah-163-2779-2026-12-05": "USL 2 - PRIN 0 (Final)",
+      "ncaah-189-2364-2026-12-05": "BGSU 3 - MNST 6 (Final)"
     },
     "ncaawh": {
       "ncaawh-2529-430-2026-12-04": "SHU 2 - PU 0 (Final)",
