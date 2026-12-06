@@ -126,7 +126,11 @@
       "ncaamb-2463-2934-2026-12-05": "CSUN 90 - CSUB 84 (Final)",
       "ncaamb-2535-2635-2026-12-05": "SAM 101 - TNTC 108 (Final)",
       "ncaamb-2567-305-2026-12-05": "SMU 61 - DEP 57 (Final)",
-      "ncaamb-2653-5-2026-12-05": "UAB 84 - TROY 75 (Final)"
+      "ncaamb-2653-5-2026-12-05": "UAB 84 - TROY 75 (Final)",
+      "ncaamb-2046-338-2026-12-05": "KENN 84 - APSU 66 (Final)",
+      "ncaamb-2443-292-2026-12-05": "RGV 78 - NOLA 73 (Final)",
+      "ncaamb-2634-50-2026-12-05": "TNST 93 - FAMU 56 (Final)",
+      "ncaamb-2309-2649-2026-12-05": "KENT 72 - TOL 56 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -204,7 +208,8 @@
       "ncaawb-2458-331-2026-12-05": "UNCO 71 - EWU 59 (Final)",
       "ncaawb-2501-265-2026-12-05": "PORT 64 - WSU 68 (Final)",
       "ncaawb-2608-278-2026-12-05": "SMC 47 - FRES 87 (Final)",
-      "ncaawb-264-30-2026-12-05": "USC 82 - WASH 63 (Final)"
+      "ncaawb-264-30-2026-12-05": "USC 82 - WASH 63 (Final)",
+      "ncaawb-158-2294-2026-12-05": "NEB 51 - IOWA 77 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -226,7 +231,8 @@
       "ncaaf-254-2641-2026-12-04": "TTU 33 - UTAH 34 (Final)",
       "ncaaf-167-2449-2026-12-04": "NDSU 27 - UNM 30 (Final)",
       "ncaaf-154-2390-2026-12-05": "WAKE 34 - MIA 31 (Final)",
-      "ncaaf-2084-2649-2026-12-05": "TOL 17 - BUFF 16 (Final)"
+      "ncaaf-2084-2649-2026-12-05": "TOL 17 - BUFF 16 (Final)",
+      "ncaaf-251-61-2026-12-05": "TEX 17 - UGA 34 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
