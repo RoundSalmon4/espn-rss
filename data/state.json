@@ -118,7 +118,10 @@
       "ncaamb-21-2439-2026-12-05": "UNLV 62 - SDSU 87 (Final)",
       "ncaamb-259-277-2026-12-05": "VT 59 - WVU 64 (Final)",
       "ncaamb-2519-288-2026-12-05": "RHDS 63 - LIP 85 (Final)",
-      "ncaamb-2502-70-2026-12-05": "IDHO 71 - PRST 78 (Final)"
+      "ncaamb-2502-70-2026-12-05": "IDHO 71 - PRST 78 (Final)",
+      "ncaamb-218-219-2026-12-05": "TEM 88 - PENN 94 (Final)",
+      "ncaamb-2277-2377-2026-12-05": "HCU 72 - MCN 92 (Final)",
+      "ncaamb-193-2084-2026-12-05": "M-OH 72 - BUF 75 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -188,7 +191,13 @@
       "ncaawb-27-2856-2026-12-05": "CBU 55 - UCR 44 (Final)",
       "ncaawb-2463-2934-2026-12-05": "CSUB 56 - CSUN 67 (Final)",
       "ncaawb-2502-70-2026-12-05": "PRST 48 - IDHO 88 (Final)",
-      "ncaawb-179-2368-2026-12-05": "SBU 48 - MRST 41 (Final)"
+      "ncaawb-179-2368-2026-12-05": "SBU 48 - MRST 41 (Final)",
+      "ncaawb-2739-2754-2026-12-05": "GB 76 - YSU 72 (Final)",
+      "ncaawb-28-300-2026-12-05": "UCI 64 - UCSD 69 (Final)",
+      "ncaawb-13-2540-2026-12-05": "UCSB 72 - CP 55 (Final)",
+      "ncaawb-2755-301-2026-12-05": "GRAM 58 - USD 78 (Final)",
+      "ncaawb-2458-331-2026-12-05": "UNCO 71 - EWU 59 (Final)",
+      "ncaawb-2501-265-2026-12-05": "PORT 64 - WSU 68 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -289,7 +298,8 @@
       "ncaah-2144-9-2026-12-04": "COLC 5 - ASU 3 (Final)",
       "ncaah-155-2172-2026-12-04": "UND 3 - DEN 2 (Final)",
       "ncaah-1-298-2026-12-04": "AKFB 2 - UAA 4 (Final)",
-      "ncaah-159-2528-2026-12-05": "DART 1 - RPI 4 (Final)"
+      "ncaah-159-2528-2026-12-05": "DART 1 - RPI 4 (Final)",
+      "ncaah-2060-349-2026-12-05": "BENT 2 - ARMY 3 (Final)"
     },
     "ncaawh": {
       "ncaawh-2529-430-2026-12-04": "SHU 2 - PU 0 (Final)",
@@ -328,7 +338,8 @@
       "ncaawh-225-2528-2026-12-05": "RPI 2 - BRWN 2 (Final)",
       "ncaawh-132-2900-2026-12-05": "STMN 5 - BST 1 (Final)",
       "ncaawh-134-2594-2026-12-05": "SCSU 0 - UMD 5 (Final)",
-      "ncaawh-127962-2523-2026-12-05": "RMU 4 - ASP 2 (Final)"
+      "ncaawh-127962-2523-2026-12-05": "RMU 4 - ASP 2 (Final)",
+      "ncaawh-108-2514-2026-12-05": "QUIN 6 - HARV 2 (Final)"
     },
     "nbl": {
       "nbl-5-6-2026-12-04": "MEL 107 - NZL 99 (Final)",
