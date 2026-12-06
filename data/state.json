@@ -15,7 +15,10 @@
       "nhl-10-26-2026-12-05": "FLA 2 - MTL 4 (Final)",
       "nhl-27-29-2026-12-05": "CBJ 2 - NSH 1 (Final)",
       "nhl-11-16-2026-12-05": "NJ 7 - PIT 4 (Final)",
-      "nhl-23-3-2026-12-05": "WSH 10 - CGY 3 (Final)"
+      "nhl-23-3-2026-12-05": "WSH 10 - CGY 3 (Final)",
+      "nhl-14-20-2026-12-05": "TB 0 - OTT 4 (Final)",
+      "nhl-13-17-2026-12-05": "COL 4 - NYR 3 (Final)",
+      "nhl-28-37-2026-12-05": "WPG 2 - VGK 3 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -140,7 +143,8 @@
       "ncaamb-103-2349-2026-12-05": "UML 59 - BC 75 (Final)",
       "ncaamb-2320-2466-2026-12-05": "NWST 70 - LAM 69 (Final)",
       "ncaamb-233-2539-2026-12-05": "SDAK 58 - SF 79 (Final)",
-      "ncaamb-2127-2569-2026-12-05": "CHSO 54 - SCST 59 (Final)"
+      "ncaamb-2127-2569-2026-12-05": "CHSO 54 - SCST 59 (Final)",
+      "ncaamb-2674-350-2026-12-05": "VAL 77 - UNCW 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-269-2752-2026-12-04": "MARQ 59 - XAV 66 (Final)",
@@ -221,7 +225,9 @@
       "ncaawb-264-30-2026-12-05": "USC 82 - WASH 63 (Final)",
       "ncaawb-158-2294-2026-12-05": "NEB 51 - IOWA 77 (Final)"
     },
-    "mls": {},
+    "mls": {
+      "mls-183-189-2026-12-05": "CLB 1 - NE 2 (Final)"
+    },
     "nwsl": {},
     "premier-league": {
       "premier-league-363-364-2026-12-05": "LIV 0 - CHE 3 (Final)",
@@ -335,7 +341,11 @@
       "ncaah-193-2711-2026-12-05": "M-OH 1 - WMU 3 (Final)",
       "ncaah-128-2392-2026-12-05": "NMI 1 - MTU 3 (Final)",
       "ncaah-172-178-2026-12-05": "RIT 1 - COR 4 (Final)",
-      "ncaah-132-2043-2026-12-05": "BST 1 - AUSD 3 (Final)"
+      "ncaah-132-2043-2026-12-05": "BST 1 - AUSD 3 (Final)",
+      "ncaah-2144-9-2026-12-05": "COLC 5 - ASU 2 (Final)",
+      "ncaah-284-43-2026-12-05": "YALE 4 - STONEHILL 5 (Final)",
+      "ncaah-130-275-2026-12-05": "WISC 5 - MICH 4 (Final)",
+      "ncaah-2005-315-2026-12-05": "NIA 2 - AFA 3 (Final)"
     },
     "ncaawh": {
       "ncaawh-2529-430-2026-12-04": "SHU 2 - PU 0 (Final)",
