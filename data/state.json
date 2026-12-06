@@ -22,7 +22,11 @@
     },
     "nfl": {
       "nfl-10-28-2026-12-06": "WSH 20 - TEN 27 (Final)",
-      "nfl-24-27-2026-12-06": "LAC 12 - TB 20 (Final)"
+      "nfl-24-27-2026-12-06": "LAC 12 - TB 20 (Final)",
+      "nfl-1-8-2026-12-06": "DET 20 - ATL 12 (Final)",
+      "nfl-3-30-2026-12-06": "JAX 9 - CHI 27 (Final)",
+      "nfl-18-9-2026-12-06": "GB 33 - NO 20 (Final)",
+      "nfl-19-25-2026-12-06": "SF 33 - NYG 23 (Final)"
     },
     "ncaamb": {
       "ncaamb-227-2507-2026-12-05": "PROV 71 - URI 75 (Final)",
@@ -162,7 +166,12 @@
       "ncaamb-2427-484-2026-12-06": "AL 59 - UNCA 109 (Final)",
       "ncaamb-2210-286-2026-12-06": "NCW 68 - ELON 102 (Final)",
       "ncaamb-108807-2272-2026-12-06": "WPEA 61 - HPU 127 (Final)",
-      "ncaamb-159-274-2026-12-06": "UMMA 61 - DART 98 (Final)"
+      "ncaamb-159-274-2026-12-06": "UMMA 61 - DART 98 (Final)",
+      "ncaamb-2429-2453-2026-12-06": "UNA 78 - CLT 89 (Final)",
+      "ncaamb-2529-2612-2026-12-06": "SHU 64 - SPU 79 (Final)",
+      "ncaamb-2655-309-2026-12-06": "UL 78 - TULN 73 (Final)",
+      "ncaamb-2005-2426-2026-12-06": "NAVY 74 - AF 88 (Final)",
+      "ncaamb-139-2546-2026-12-06": "SEMO 73 - SLU 98 (Final)"
     },
     "ncaawb": {
       "ncaawb-159-314-2026-12-05": "IONA 69 - DART 60 (Final)",
@@ -269,7 +278,15 @@
       "ncaawb-2855-88-2026-12-06": "BRES 44 - USI 88 (Final)",
       "ncaawb-161-2169-2026-12-06": "FDU 63 - DSU 43 (Final)",
       "ncaawb-288-59-2026-12-06": "LIP 55 - GT 78 (Final)",
-      "ncaawb-2247-2633-2026-12-06": "GAST 54 - TENN 111 (Final)"
+      "ncaawb-2247-2633-2026-12-06": "GAST 54 - TENN 111 (Final)",
+      "ncaawb-2193-2413-2026-12-06": "MORE 62 - ETSU 70 (Final)",
+      "ncaawb-305-46-2026-12-06": "DEP 83 - GTWN 96 (Final)",
+      "ncaawb-2459-325-2026-12-06": "NIU 70 - CLE 79 (Final)",
+      "ncaawb-2132-2649-2026-12-06": "CIN 68 - TOL 61 (Final)",
+      "ncaawb-2429-2670-2026-12-06": "CLT 68 - VCU 71 (Final)",
+      "ncaawb-151-2379-2026-12-06": "UMES 70 - ECU 66 (Final)",
+      "ncaawb-150-259-2026-12-06": "VT 69 - DUKE 64 (Final)",
+      "ncaawb-183-2567-2026-12-06": "SMU 55 - SYR 71 (Final)"
     },
     "mls": {
       "mls-183-189-2026-12-05": "CLB 1 - NE 2 (Final)",
