@@ -86,7 +86,14 @@
     "nascar": {},
     "pga": {},
     "lpga": {},
-    "efl-championship": {},
+    "efl-championship": {
+      "efl-championship-365-381-2026-12-08": "NOR 2 - BLK 2 (Final)",
+      "efl-championship-391-398-2026-12-08": "SHU 2 - MIL 2 (Final)",
+      "efl-championship-334-380-2026-12-08": "WOL 1 - QPR 0 (Final)",
+      "efl-championship-318-358-2026-12-08": "BOL 2 - SWA 1 (Final)",
+      "efl-championship-347-383-2026-12-08": "CAR 1 - WBA 1 (Final)",
+      "efl-championship-352-372-2026-12-08": "CHA 0 - WXM 2 (Final)"
+    },
     "la-liga": {
       "la-liga-243-99-2026-12-07": "MCF 1 - SEV 6 (Final)"
     },
