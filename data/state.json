@@ -1,7 +1,8 @@
 {
   "published": {
     "nba": {
-      "nba-1-2-2026-12-08": "BOS 111 - ATL 97 (Final)"
+      "nba-1-2-2026-12-08": "BOS 111 - ATL 97 (Final)",
+      "nba-24-29-2026-12-08": "SA 109 - MEM 91 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -71,7 +72,9 @@
       "ncaamb-2382-9-2026-12-08": "MER 63 - ASU 88 (Final)",
       "ncaamb-30-301-2026-12-08": "USC 66 - USD 59 (Final)",
       "ncaamb-134743-2539-2026-12-08": "GRCU 50 - SF 111 (Final)",
-      "ncaamb-2502-2866-2026-12-08": "ESC 48 - PRST 102 (Final)"
+      "ncaamb-2502-2866-2026-12-08": "ESC 48 - PRST 102 (Final)",
+      "ncaamb-23-299-2026-12-08": "LBSU 71 - SJSU 80 (Final)",
+      "ncaamb-253-264-2026-12-08": "SUU 63 - WASH 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-2083-216-2026-12-08": "SUSQ 24 - BUCK 79 (Final)",
@@ -97,7 +100,8 @@
       "ncaawb-155-158-2026-12-08": "UND 37 - NEB 81 (Final)",
       "ncaawb-233-71-2026-12-08": "BRAD 65 - SDAK 58 (Final)",
       "ncaawb-265-331-2026-12-08": "EWU 81 - WSU 69 (Final)",
-      "ncaawb-16-2539-2026-12-08": "SF 64 - SAC 53 (Final)"
+      "ncaawb-16-2539-2026-12-08": "SF 64 - SAC 53 (Final)",
+      "ncaawb-2755-30-2026-12-08": "GRAM 55 - USC 120 (Final)"
     },
     "mls": {},
     "nwsl": {},
