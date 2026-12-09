@@ -15,7 +15,10 @@
       "nhl-20-29-2026-12-07": "CBJ 3 - TB 2 (Final)",
       "nhl-22-23-2026-12-07": "WSH 4 - VAN 2 (Final)",
       "nhl-14-25-2026-12-08": "ANA 1 - OTT 6 (Final)",
-      "nhl-15-28-2026-12-08": "PHI 3 - WPG 4 (Final)"
+      "nhl-15-28-2026-12-08": "PHI 3 - WPG 4 (Final)",
+      "nhl-10-37-2026-12-08": "VGK 5 - MTL 3 (Final)",
+      "nhl-1-26-2026-12-08": "BOS 3 - FLA 7 (Final)",
+      "nhl-13-7-2026-12-08": "NYR 0 - CAR 6 (Final)"
     },
     "nfl": {
       "nfl-26-6-2026-12-07": "DAL 10 - SEA 36 (Final)"
@@ -71,7 +74,11 @@
       "ncaamb-2437-2641-2026-12-08": "OMA 38 - TTU 79 (Final)",
       "ncaamb-2193-2506-2026-12-08": "PRES 82 - ETSU 88 (Final)",
       "ncaamb-2803-96-2026-12-08": "BRY 42 - UK 75 (Final)",
-      "ncaamb-2066-2169-2026-12-08": "BING 57 - DSU 74 (Final)"
+      "ncaamb-2066-2169-2026-12-08": "BING 57 - DSU 74 (Final)",
+      "ncaamb-126794-2627-2026-12-08": "UNTD 64 - TAR 81 (Final)",
+      "ncaamb-2739-71-2026-12-08": "GB 70 - BRAD 60 (Final)",
+      "ncaamb-2567-2636-2026-12-08": "UTSA 46 - SMU 103 (Final)",
+      "ncaamb-2615-2674-2026-12-08": "STX 53 - VAL 96 (Final)"
     },
     "ncaawb": {
       "ncaawb-2127-290-2026-12-07": "CHSO 44 - GASO 88 (Final)",
@@ -161,7 +168,9 @@
       "serie-a-109-2925-2026-12-07": "CAG 1 - FIO 3 (Final)"
     },
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-107-172-2026-12-08": "HC 1 - COR 6 (Final)"
+    },
     "ncaawh": {},
     "nbl": {},
     "cfl": {},
