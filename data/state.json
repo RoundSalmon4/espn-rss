@@ -1,6 +1,9 @@
 {
   "published": {
-    "nba": {},
+    "nba": {
+      "nba-11-27-2026-12-10": "IND 105 - WSH 106 (Final)",
+      "nba-20-8-2026-12-10": "DET 110 - PHI 93 (Final)"
+    },
     "wnba": {},
     "mlb": {},
     "nhl": {
@@ -132,7 +135,10 @@
       "ncaawb-116-2415-2026-12-10": "MSM 74 - MORG 67 (Final)",
       "ncaawb-2561-2681-2026-12-10": "WAG 51 - SIE 83 (Final)",
       "ncaawb-2752-387-2026-12-10": "IUS 49 - XAV 103 (Final)",
-      "ncaawb-2711-552-2026-12-10": "MDNN 21 - WMU 78 (Final)"
+      "ncaawb-2711-552-2026-12-10": "MDNN 21 - WMU 78 (Final)",
+      "ncaawb-2599-46-2026-12-10": "GTWN 61 - SJU 71 (Final)",
+      "ncaawb-2086-305-2026-12-10": "BTLR 86 - DEP 65 (Final)",
+      "ncaawb-2674-275-2026-12-10": "WIS 77 - VAL 46 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -194,7 +200,9 @@
     "bundesliga": {},
     "serie-a": {},
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-159-284-2026-12-10": "STONEHILL 1 - DART 6 (Final)"
+    },
     "ncaawh": {
       "ncaawh-104-225-2026-12-09": "BRWN 3 - BU 2 (Final)",
       "ncaawh-163-213-2026-12-09": "PSU 5 - PRIN 3 (Final)"
