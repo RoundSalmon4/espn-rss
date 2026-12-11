@@ -2,14 +2,21 @@
   "published": {
     "nba": {
       "nba-11-27-2026-12-10": "IND 105 - WSH 106 (Final)",
-      "nba-20-8-2026-12-10": "DET 110 - PHI 93 (Final)"
+      "nba-20-8-2026-12-10": "DET 110 - PHI 93 (Final)",
+      "nba-18-30-2026-12-10": "NY 114 - CHA 103 (Final)",
+      "nba-19-4-2026-12-10": "CHI 106 - ORL 101 (Final)"
     },
     "wnba": {},
     "mlb": {},
     "nhl": {
       "nhl-11-5-2026-12-09": "DET 1 - NJ 7 (Final)",
       "nhl-21-9-2026-12-09": "TOR 0 - DAL 3 (Final)",
-      "nhl-18-8-2026-12-09": "SJ 3 - LA 6 (Final)"
+      "nhl-18-8-2026-12-09": "SJ 3 - LA 6 (Final)",
+      "nhl-2-6-2026-12-10": "EDM 3 - BUF 1 (Final)",
+      "nhl-10-25-2026-12-10": "ANA 4 - MTL 3 (Final)",
+      "nhl-14-37-2026-12-10": "VGK 2 - OTT 5 (Final)",
+      "nhl-29-30-2026-12-10": "MIN 4 - CBJ 7 (Final)",
+      "nhl-28-4-2026-12-10": "CHI 2 - WPG 5 (Final)"
     },
     "nfl": {},
     "ncaamb": {
