@@ -8,7 +8,8 @@
       "nba-14-5-2026-12-10": "CLE 89 - MIA 139 (Final)",
       "nba-17-3-2026-12-10": "NO 116 - BKN 121 (Final)",
       "nba-15-28-2026-12-10": "TOR 130 - MIL 119 (Final)",
-      "nba-22-6-2026-12-10": "POR 95 - DAL 129 (Final)"
+      "nba-22-6-2026-12-10": "POR 95 - DAL 129 (Final)",
+      "nba-21-25-2026-12-10": "OKC 123 - PHX 104 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -25,7 +26,9 @@
       "nhl-16-26-2026-12-10": "PIT 0 - FLA 2 (Final)",
       "nhl-12-3-2026-12-10": "CGY 3 - NYI 2 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-16-17-2026-12-10": "MIN 10 - NE 9 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2349-2529-2026-12-09": "UML 63 - SHU 62 (Final)",
       "ncaamb-265-2692-2026-12-09": "WSU 75 - WEB 76 (Final)",
@@ -96,7 +99,9 @@
       "ncaamb-242-2447-2026-12-10": "NICH 59 - RICE 88 (Final)",
       "ncaamb-2427-2900-2026-12-10": "UNCA 75 - STMN 82 (Final)",
       "ncaamb-2005-2046-2026-12-10": "AF 68 - APSU 76 (Final)",
-      "ncaamb-2350-47-2026-12-10": "LUC 71 - HOW 61 (Final)"
+      "ncaamb-2350-47-2026-12-10": "LUC 71 - HOW 61 (Final)",
+      "ncaamb-130183-3101-2026-12-10": "JUS 79 - UTU 110 (Final)",
+      "ncaamb-2239-304-2026-12-10": "CSUF 81 - IDST 51 (Final)"
     },
     "ncaawb": {
       "ncaawb-153-2737-2026-12-09": "WIN 53 - UNC 88 (Final)",
@@ -166,7 +171,11 @@
       "ncaawb-2032-251-2026-12-10": "ARST 42 - TEX 104 (Final)",
       "ncaawb-142-356-2026-12-10": "MIZ 68 - ILL 86 (Final)",
       "ncaawb-2630-339-2026-12-10": "UTM 64 - EVAN 56 (Final)",
-      "ncaawb-111961-2463-2026-12-10": "WCLF 59 - CSUN 111 (Final)"
+      "ncaawb-111961-2463-2026-12-10": "WCLF 59 - CSUN 111 (Final)",
+      "ncaawb-28-3182-2026-12-10": "CSSM 35 - UCSD 68 (Final)",
+      "ncaawb-147-2407-2026-12-10": "MSUB 53 - MTST 90 (Final)",
+      "ncaawb-222-269-2026-12-10": "VILL 72 - MARQ 67 (Final)",
+      "ncaawb-2250-2351-2026-12-10": "LMU 50 - GONZ 74 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -232,7 +241,7 @@
       "ncaah-159-284-2026-12-10": "STONEHILL 1 - DART 6 (Final)",
       "ncaah-261-2779-2026-12-10": "UVM 5 - USL 2 (Final)",
       "ncaah-213-349-2026-12-10": "PSU 2 - ARMY 1 (Final)",
-      "ncaah-2437-275-2026-12-10": "OMA 2 - WISC 4 (Final)"
+      "ncaah-2437-275-2026-12-10": "OMA 2 - WISC 2 (Final)"
     },
     "ncaawh": {
       "ncaawh-104-225-2026-12-09": "BRWN 3 - BU 2 (Final)",
