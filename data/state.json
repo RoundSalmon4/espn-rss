@@ -127,12 +127,18 @@
     "nascar": {},
     "pga": {},
     "lpga": {},
-    "efl-championship": {},
-    "la-liga": {},
+    "efl-championship": {
+      "efl-championship-352-358-2026-12-11": "WXM 0 - BOL 1 (Final)"
+    },
+    "la-liga": {
+      "la-liga-243-3751-2026-12-11": "SEV 0 - ELC 0 (Final)"
+    },
     "bundesliga": {
       "bundesliga-127-133-2026-12-11": "S04 3 - HSV 1 (Final)"
     },
-    "serie-a": {},
+    "serie-a": {
+      "serie-a-118-4057-2026-12-11": "FRO 3 - UDI 2 (Final)"
+    },
     "ligue-1": {},
     "ncaah": {
       "ncaah-159-284-2026-12-10": "STONEHILL 1 - DART 6 (Final)",
