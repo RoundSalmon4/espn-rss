@@ -4,7 +4,8 @@
       "nba-11-27-2026-12-10": "IND 105 - WSH 106 (Final)",
       "nba-20-8-2026-12-10": "DET 110 - PHI 93 (Final)",
       "nba-18-30-2026-12-10": "NY 114 - CHA 103 (Final)",
-      "nba-19-4-2026-12-10": "CHI 106 - ORL 101 (Final)"
+      "nba-19-4-2026-12-10": "CHI 106 - ORL 101 (Final)",
+      "nba-14-5-2026-12-10": "CLE 89 - MIA 139 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -16,7 +17,10 @@
       "nhl-10-25-2026-12-10": "ANA 4 - MTL 3 (Final)",
       "nhl-14-37-2026-12-10": "VGK 2 - OTT 5 (Final)",
       "nhl-29-30-2026-12-10": "MIN 4 - CBJ 7 (Final)",
-      "nhl-28-4-2026-12-10": "CHI 2 - WPG 5 (Final)"
+      "nhl-28-4-2026-12-10": "CHI 2 - WPG 5 (Final)",
+      "nhl-1-20-2026-12-10": "BOS 5 - TB 1 (Final)",
+      "nhl-16-26-2026-12-10": "PIT 0 - FLA 2 (Final)",
+      "nhl-12-3-2026-12-10": "CGY 3 - NYI 2 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -83,7 +87,8 @@
       "ncaamb-261-2771-2026-12-10": "UVM 84 - MRMK 74 (Final)",
       "ncaamb-2379-259-2026-12-10": "UMES 51 - VT 83 (Final)",
       "ncaamb-2729-48-2026-12-10": "W&M 69 - DEL 84 (Final)",
-      "ncaamb-2230-2803-2026-12-10": "BRY 60 - FOR 77 (Final)"
+      "ncaamb-2230-2803-2026-12-10": "BRY 60 - FOR 77 (Final)",
+      "ncaamb-2377-2572-2026-12-10": "USM 68 - MCN 83 (Final)"
     },
     "ncaawb": {
       "ncaawb-153-2737-2026-12-09": "WIN 53 - UNC 88 (Final)",
@@ -145,7 +150,11 @@
       "ncaawb-2711-552-2026-12-10": "MDNN 21 - WMU 78 (Final)",
       "ncaawb-2599-46-2026-12-10": "GTWN 61 - SJU 71 (Final)",
       "ncaawb-2086-305-2026-12-10": "BTLR 86 - DEP 65 (Final)",
-      "ncaawb-2674-275-2026-12-10": "WIS 77 - VAL 46 (Final)"
+      "ncaawb-2674-275-2026-12-10": "WIS 77 - VAL 46 (Final)",
+      "ncaawb-2628-2636-2026-12-10": "UTSA 48 - TCU 65 (Final)",
+      "ncaawb-2453-2634-2026-12-10": "TNST 54 - UNA 50 (Final)",
+      "ncaawb-2348-2617-2026-12-10": "LT 74 - SFA 57 (Final)",
+      "ncaawb-2305-2449-2026-12-10": "NDSU 56 - KU 70 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -208,7 +217,8 @@
     "serie-a": {},
     "ligue-1": {},
     "ncaah": {
-      "ncaah-159-284-2026-12-10": "STONEHILL 1 - DART 6 (Final)"
+      "ncaah-159-284-2026-12-10": "STONEHILL 1 - DART 6 (Final)",
+      "ncaah-261-2779-2026-12-10": "UVM 5 - USL 2 (Final)"
     },
     "ncaawh": {
       "ncaawh-104-225-2026-12-09": "BRWN 3 - BU 2 (Final)",
