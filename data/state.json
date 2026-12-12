@@ -29,7 +29,10 @@
       "ncaamb-2504-301-2026-12-11": "PV 66 - USD 87 (Final)",
       "ncaamb-204-2320-2026-12-11": "LAM 90 - ORST 117 (Final)",
       "ncaamb-2460-300-2026-12-11": "UNI 79 - UCI 89 (Final)",
-      "ncaamb-147-21-2026-12-11": "MTST 60 - SDSU 81 (Final)"
+      "ncaamb-147-21-2026-12-11": "MTST 60 - SDSU 81 (Final)",
+      "ncaamb-2116-84-2026-12-12": "UCF 80 - IU 82 (Final)",
+      "ncaamb-222-275-2026-12-12": "WIS 52 - VILL 60 (Final)",
+      "ncaamb-153-46-2026-12-12": "UNC 79 - GTWN 71 (Final)"
     },
     "ncaawb": {
       "ncaawb-242-248-2026-12-11": "HOU 44 - RICE 75 (Final)",
@@ -48,7 +51,8 @@
       "ncaawb-26-2934-2026-12-11": "CSUB 40 - UCLA 85 (Final)",
       "ncaawb-2579-2747-2026-12-12": "WOF 49 - SC 116 (Final)",
       "ncaawb-158-245-2026-12-12": "TA&M 52 - NEB 88 (Final)",
-      "ncaawb-104-2368-2026-12-12": "MRST 59 - BU 56 (Final)"
+      "ncaawb-104-2368-2026-12-12": "MRST 59 - BU 56 (Final)",
+      "ncaawb-197-201-2026-12-12": "OKST 90 - OU 92 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -89,14 +93,16 @@
     "la-liga": {
       "la-liga-243-3751-2026-12-11": "SEV 0 - ELC 0 (Final)",
       "la-liga-1538-96-2026-12-12": "ALA 3 - LEV 3 (Final)",
-      "la-liga-101-102-2026-12-12": "RAY 0 - VIL 2 (Final)"
+      "la-liga-101-102-2026-12-12": "RAY 0 - VIL 2 (Final)",
+      "la-liga-83-99-2026-12-12": "BAR 6 - MCF 0 (Final)"
     },
     "bundesliga": {
       "bundesliga-127-133-2026-12-11": "S04 3 - HSV 1 (Final)",
       "bundesliga-124-3841-2026-12-12": "FCA 2 - DOR 4 (Final)",
       "bundesliga-11420-122-2026-12-12": "RBL 1 - KOE 4 (Final)",
       "bundesliga-10388-3307-2026-12-12": "ELV 4 - SCP 1 (Final)",
-      "bundesliga-134-598-2026-12-12": "FCU 1 - VFB 2 (Final)"
+      "bundesliga-134-598-2026-12-12": "FCU 1 - VFB 2 (Final)",
+      "bundesliga-125-268-2026-12-12": "SGE 2 - BMG 2 (Final)"
     },
     "serie-a": {
       "serie-a-118-4057-2026-12-11": "FRO 3 - UDI 2 (Final)",
