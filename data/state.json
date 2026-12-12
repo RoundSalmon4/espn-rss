@@ -55,7 +55,13 @@
       "ncaamb-2169-2344-2026-12-12": "LONG 80 - DSU 91 (Final)",
       "ncaamb-2349-284-2026-12-12": "STO 72 - UML 66 (Final)",
       "ncaamb-2117-2199-2026-12-12": "CMU 44 - EMU 67 (Final)",
-      "ncaamb-2084-2870-2026-12-12": "PFW 45 - BUF 73 (Final)"
+      "ncaamb-2084-2870-2026-12-12": "PFW 45 - BUF 73 (Final)",
+      "ncaamb-213-356-2026-12-12": "PSU 63 - ILL 115 (Final)",
+      "ncaamb-145-2433-2026-12-12": "ULM 58 - MISS 85 (Final)",
+      "ncaamb-179-218-2026-12-12": "SBU 68 - TEM 72 (Final)",
+      "ncaamb-2086-2507-2026-12-12": "BTLR 67 - PROV 97 (Final)",
+      "ncaamb-227-2655-2026-12-12": "URI 65 - TULN 79 (Final)",
+      "ncaamb-2649-2711-2026-12-12": "TOL 66 - WMU 75 (Final)"
     },
     "ncaawb": {
       "ncaawb-242-248-2026-12-11": "HOU 44 - RICE 75 (Final)",
@@ -92,7 +98,12 @@
       "ncaawb-198-301-2026-12-12": "ORU 70 - USD 75 (Final)",
       "ncaawb-109716-2378-2026-12-12": "NDMD 38 - UMBC 89 (Final)",
       "ncaawb-2275-399-2026-12-12": "UALB 50 - HOF 56 (Final)",
-      "ncaawb-2142-2230-2026-12-12": "COLG 43 - FOR 83 (Final)"
+      "ncaawb-2142-2230-2026-12-12": "COLG 43 - FOR 83 (Final)",
+      "ncaawb-2692-328-2026-12-12": "WEB 81 - USU 76 (Final)",
+      "ncaawb-2449-2623-2026-12-12": "NDSU 71 - MOST 67 (Final)",
+      "ncaawb-232-324-2026-12-12": "CCU 69 - COFC 65 (Final)",
+      "ncaawb-2325-314-2026-12-12": "LAS 54 - IONA 65 (Final)",
+      "ncaawb-151-2427-2026-12-12": "UNCA 63 - ECU 57 (Final)"
     },
     "mls": {},
     "nwsl": {},
