@@ -49,7 +49,11 @@
     },
     "mls": {},
     "nwsl": {},
-    "premier-league": {},
+    "premier-league": {
+      "premier-league-337-370-2026-12-12": "BRE 2 - FUL 0 (Final)",
+      "premier-league-361-373-2026-12-12": "NEW 3 - IPS 0 (Final)",
+      "premier-league-357-364-2026-12-12": "LEE 0 - LIV 0 (Final)"
+    },
     "champions-league": {},
     "europa-league": {},
     "ncaaf": {},
@@ -70,7 +74,14 @@
       "efl-championship-352-358-2026-12-11": "WXM 0 - BOL 1 (Final)",
       "efl-championship-369-394-2026-12-12": "MID 3 - PNE 1 (Final)",
       "efl-championship-334-395-2026-12-12": "WAT 2 - QPR 3 (Final)",
-      "efl-championship-336-383-2026-12-12": "WBA 0 - STK 1 (Final)"
+      "efl-championship-336-383-2026-12-12": "WBA 0 - STK 1 (Final)",
+      "efl-championship-365-374-2026-12-12": "DER 1 - BLK 0 (Final)",
+      "efl-championship-347-376-2026-12-12": "SOU 1 - CAR 4 (Final)",
+      "efl-championship-318-372-2026-12-12": "SWA 1 - CHA 1 (Final)",
+      "efl-championship-385-392-2026-12-12": "BIR 1 - POR 0 (Final)",
+      "efl-championship-379-398-2026-12-12": "BUR 0 - SHU 3 (Final)",
+      "efl-championship-333-371-2026-12-12": "BRC 0 - WHU 2 (Final)",
+      "efl-championship-380-391-2026-12-12": "MIL 1 - WOL 1 (Final)"
     },
     "la-liga": {
       "la-liga-243-3751-2026-12-11": "SEV 0 - ELC 0 (Final)",
