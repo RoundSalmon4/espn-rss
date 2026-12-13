@@ -1,7 +1,8 @@
 {
   "published": {
     "nba": {
-      "nba-2-24-2026-12-11": "SA 84 - BOS 94 (Final)"
+      "nba-2-24-2026-12-11": "SA 84 - BOS 94 (Final)",
+      "nba-15-29-2026-12-12": "MIL 103 - MEM 136 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -95,7 +96,13 @@
       "ncaamb-228-2628-2026-12-12": "CLEM 53 - TCU 69 (Final)",
       "ncaamb-96-97-2026-12-12": "LOU 66 - UK 68 (Final)",
       "ncaamb-2261-2450-2026-12-12": "NORF 73 - HAMP 86 (Final)",
-      "ncaamb-126826-2653-2026-12-12": "MUW 74 - TROY 84 (Final)"
+      "ncaamb-126826-2653-2026-12-12": "MUW 74 - TROY 84 (Final)",
+      "ncaamb-164-2550-2026-12-12": "HALL 67 - RUTG 64 (Final)",
+      "ncaamb-2193-55-2026-12-12": "ETSU 72 - JXST 75 (Final)",
+      "ncaamb-2502-415-2026-12-12": "GFU 53 - PRST 104 (Final)",
+      "ncaamb-290-350-2026-12-12": "UNCW 78 - GASO 68 (Final)",
+      "ncaamb-279-3084-2026-12-12": "UVU 57 - PAC 77 (Final)",
+      "ncaamb-183-2385-2026-12-12": "MERC 51 - SYR 91 (Final)"
     },
     "ncaawb": {
       "ncaawb-242-248-2026-12-11": "HOU 44 - RICE 75 (Final)",
@@ -152,7 +159,10 @@
       "ncaawb-254-2739-2026-12-12": "GB 70 - UTAH 63 (Final)",
       "ncaawb-2440-2608-2026-12-12": "SMC 45 - NEV 63 (Final)",
       "ncaawb-2333-2547-2026-12-12": "LC 26 - SEA 110 (Final)",
-      "ncaawb-2653-36-2026-12-12": "CSU 81 - TROY 54 (Final)"
+      "ncaawb-2653-36-2026-12-12": "CSU 81 - TROY 54 (Final)",
+      "ncaawb-2458-264-2026-12-12": "UNCO 58 - WASH 75 (Final)",
+      "ncaawb-2492-3084-2026-12-12": "UVU 43 - PEPP 79 (Final)",
+      "ncaawb-2638-300-2026-12-12": "UTEP 37 - UCI 64 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -232,7 +242,10 @@
       "ncaah-2144-2900-2026-12-11": "STMN 0 - COLC 4 (Final)",
       "ncaah-2711-9-2026-12-11": "WMU 1 - ASU 4 (Final)",
       "ncaah-1-110133-2026-12-11": "LIU 4 - UAA 1 (Final)",
-      "ncaah-2785-298-2026-12-11": "UNNY 2 - AKFB 6 (Final)"
+      "ncaah-2785-298-2026-12-11": "UNNY 2 - AKFB 6 (Final)",
+      "ncaah-213-349-2026-12-12": "ARMY 0 - PSU 4 (Final)",
+      "ncaah-261-2779-2026-12-12": "USL 4 - UVM 2 (Final)",
+      "ncaah-194-41-2026-12-12": "CONN 1 - OSU 4 (Final)"
     },
     "ncaawh": {
       "ncaawh-135-24059-2026-12-11": "MNST 1 - MINN 5 (Final)",
