@@ -193,7 +193,10 @@
       "premier-league-337-370-2026-12-12": "BRE 2 - FUL 0 (Final)",
       "premier-league-361-373-2026-12-12": "NEW 3 - IPS 0 (Final)",
       "premier-league-357-364-2026-12-12": "LEE 0 - LIV 0 (Final)",
-      "premier-league-363-382-2026-12-12": "CHE 3 - MNC 3 (Final)"
+      "premier-league-363-382-2026-12-12": "CHE 3 - MNC 3 (Final)",
+      "premier-league-349-359-2026-12-13": "BOU 1 - ARS 4 (Final)",
+      "premier-league-331-368-2026-12-13": "EVE 1 - BHA 2 (Final)",
+      "premier-league-366-393-2026-12-13": "NFO 2 - SUN 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
@@ -223,7 +226,8 @@
       "efl-championship-385-392-2026-12-12": "BIR 1 - POR 0 (Final)",
       "efl-championship-379-398-2026-12-12": "BUR 0 - SHU 3 (Final)",
       "efl-championship-333-371-2026-12-12": "BRC 0 - WHU 2 (Final)",
-      "efl-championship-380-391-2026-12-12": "MIL 1 - WOL 1 (Final)"
+      "efl-championship-380-391-2026-12-12": "MIL 1 - WOL 1 (Final)",
+      "efl-championship-314-381-2026-12-13": "NOR 2 - LCN 2 (Final)"
     },
     "la-liga": {
       "la-liga-1538-96-2026-12-12": "ALA 3 - LEV 3 (Final)",
@@ -243,7 +247,8 @@
       "serie-a-17530-2925-2026-12-12": "VEN 0 - CAG 0 (Final)",
       "serie-a-113-3997-2026-12-12": "SAS 1 - LEC 0 (Final)",
       "serie-a-107-2572-2026-12-12": "BOL 1 - COMO 2 (Final)",
-      "serie-a-104-112-2026-12-13": "ROMA 1 - LAZ 2 (Final)"
+      "serie-a-104-112-2026-12-13": "ROMA 1 - LAZ 2 (Final)",
+      "serie-a-110-239-2026-12-13": "TOR 3 - INT 3 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
