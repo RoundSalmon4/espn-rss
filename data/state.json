@@ -28,7 +28,9 @@
       "nhl-124292-27-2026-12-12": "NSH 3 - SEA 2 (Final)",
       "nhl-1-7-2026-12-13": "BOS 1 - CAR 4 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-11-21-2026-12-13": "IND 27 - PHI 0 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2116-84-2026-12-12": "UCF 80 - IU 82 (Final)",
       "ncaamb-222-275-2026-12-12": "WIS 52 - VILL 60 (Final)",
@@ -207,7 +209,9 @@
       "ncaawb-248-99-2026-12-13": "LSU 94 - HOU 49 (Final)",
       "ncaawb-163-2501-2026-12-13": "PORT 68 - PRIN 79 (Final)",
       "ncaawb-2529-2885-2026-12-13": "SHU 47 - NJIT 54 (Final)",
-      "ncaawb-171-2550-2026-12-13": "HALL 55 - COLU 73 (Final)"
+      "ncaawb-171-2550-2026-12-13": "HALL 55 - COLU 73 (Final)",
+      "ncaawb-2382-91-2026-12-13": "MER 67 - BELL 63 (Final)",
+      "ncaawb-2199-2674-2026-12-13": "VAL 68 - EMU 74 (Final)"
     },
     "mls": {
       "mls-189-21300-2026-12-12": "CLT 0 - NE 2 (Final)",
@@ -222,7 +226,8 @@
       "premier-league-349-359-2026-12-13": "BOU 1 - ARS 4 (Final)",
       "premier-league-331-368-2026-12-13": "EVE 1 - BHA 2 (Final)",
       "premier-league-366-393-2026-12-13": "NFO 2 - SUN 2 (Final)",
-      "premier-league-362-388-2026-12-13": "AVL 6 - COV 0 (Final)"
+      "premier-league-362-388-2026-12-13": "AVL 6 - COV 0 (Final)",
+      "premier-league-360-384-2026-12-13": "MAN 1 - CRY 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
