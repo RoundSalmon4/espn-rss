@@ -153,7 +153,11 @@
       "ncaamb-2379-44-2026-12-13": "AMER 75 - UMES 42 (Final)",
       "ncaamb-2006-341-2026-12-13": "FSTU 54 - AKR 124 (Final)",
       "ncaamb-2641-30-2026-12-13": "USC 69 - TTU 63 (Final)",
-      "ncaamb-2010-61-2026-12-13": "AAMU 56 - UGA 92 (Final)"
+      "ncaamb-2010-61-2026-12-13": "AAMU 56 - UGA 92 (Final)",
+      "ncaamb-108942-324-2026-12-13": "CU 49 - CCU 91 (Final)",
+      "ncaamb-2304-2429-2026-12-13": "JCSU 51 - CLT 102 (Final)",
+      "ncaamb-2443-2755-2026-12-13": "NOLA 80 - GRAM 81 (Final)",
+      "ncaamb-2154-277-2026-12-13": "COPP 47 - WVU 89 (Final)"
     },
     "ncaawb": {
       "ncaawb-2579-2747-2026-12-12": "WOF 49 - SC 116 (Final)",
@@ -250,7 +254,21 @@
       "ncaawb-2511-350-2026-12-13": "UNCW 66 - QUC 58 (Final)",
       "ncaawb-127-305-2026-12-13": "DEP 74 - MSU 94 (Final)",
       "ncaawb-202-2630-2026-12-13": "UTM 48 - TLSA 92 (Final)",
-      "ncaawb-2681-269-2026-12-13": "WAG 30 - MARQ 76 (Final)"
+      "ncaawb-2681-269-2026-12-13": "WAG 30 - MARQ 76 (Final)",
+      "ncaawb-251-292-2026-12-13": "RGV 51 - TEX 102 (Final)",
+      "ncaawb-213-2628-2026-12-13": "PSU 43 - TCU 66 (Final)",
+      "ncaawb-339-356-2026-12-13": "EVAN 40 - ILL 91 (Final)",
+      "ncaawb-2634-2635-2026-12-13": "TNST 65 - TNTC 57 (Final)",
+      "ncaawb-193-98-2026-12-13": "M-OH 64 - WKU 59 (Final)",
+      "ncaawb-2348-2837-2026-12-13": "ETAM 48 - LT 64 (Final)",
+      "ncaawb-2504-326-2026-12-13": "PV 42 - TXST 71 (Final)",
+      "ncaawb-236-5-2026-12-13": "UTC 70 - UAB 64 (Final)",
+      "ncaawb-235-71-2026-12-13": "MEM 67 - BRAD 56 (Final)",
+      "ncaawb-2057-2393-2026-12-13": "MTSU 45 - BEL 68 (Final)",
+      "ncaawb-2641-344-2026-12-13": "TTU 62 - MSST 76 (Final)",
+      "ncaawb-2198-270-2026-12-13": "EKU 70 - MILW 63 (Final)",
+      "ncaawb-2655-309-2026-12-13": "UL 60 - TULN 71 (Final)",
+      "ncaawb-2305-77-2026-12-13": "NU 75 - KU 73 (Final)"
     },
     "mls": {
       "mls-189-21300-2026-12-12": "CLT 0 - NE 2 (Final)",
