@@ -29,7 +29,13 @@
       "nhl-1-7-2026-12-13": "BOS 1 - CAR 4 (Final)"
     },
     "nfl": {
-      "nfl-11-21-2026-12-13": "IND 27 - PHI 0 (Final)"
+      "nfl-11-21-2026-12-13": "IND 27 - PHI 0 (Final)",
+      "nfl-12-4-2026-12-13": "KC 20 - CIN 30 (Final)",
+      "nfl-15-3-2026-12-13": "CHI 29 - MIA 23 (Final)",
+      "nfl-18-29-2026-12-13": "NO 35 - CAR 52 (Final)",
+      "nfl-1-5-2026-12-13": "ATL 13 - CLE 27 (Final)",
+      "nfl-10-8-2026-12-13": "TEN 24 - DET 31 (Final)",
+      "nfl-28-34-2026-12-13": "HOU 19 - WSH 22 (Final)"
     },
     "ncaamb": {
       "ncaamb-2116-84-2026-12-12": "UCF 80 - IU 82 (Final)",
@@ -211,7 +217,8 @@
       "ncaawb-2529-2885-2026-12-13": "SHU 47 - NJIT 54 (Final)",
       "ncaawb-171-2550-2026-12-13": "HALL 55 - COLU 73 (Final)",
       "ncaawb-2382-91-2026-12-13": "MER 67 - BELL 63 (Final)",
-      "ncaawb-2199-2674-2026-12-13": "VAL 68 - EMU 74 (Final)"
+      "ncaawb-2199-2674-2026-12-13": "VAL 68 - EMU 74 (Final)",
+      "ncaawb-103-2514-2026-12-13": "BC 87 - QUIN 60 (Final)"
     },
     "mls": {
       "mls-189-21300-2026-12-12": "CLT 0 - NE 2 (Final)",
