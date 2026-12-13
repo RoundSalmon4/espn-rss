@@ -173,7 +173,9 @@
       "ncaawb-156-2306-2026-12-12": "KSU 64 - CREI 63 (Final)",
       "ncaawb-2539-38-2026-12-12": "SF 73 - COLO 79 (Final)"
     },
-    "mls": {},
+    "mls": {
+      "mls-189-21300-2026-12-12": "CLT 0 - NE 2 (Final)"
+    },
     "nwsl": {},
     "premier-league": {
       "premier-league-337-370-2026-12-12": "BRE 2 - FUL 0 (Final)",
@@ -255,7 +257,8 @@
       "ncaah-213-349-2026-12-12": "ARMY 0 - PSU 4 (Final)",
       "ncaah-261-2779-2026-12-12": "USL 4 - UVM 2 (Final)",
       "ncaah-194-41-2026-12-12": "CONN 1 - OSU 4 (Final)",
-      "ncaah-178-315-2026-12-12": "NIA 2 - RIT 5 (Final)"
+      "ncaah-178-315-2026-12-12": "NIA 2 - RIT 5 (Final)",
+      "ncaah-128-2043-2026-12-12": "AUSD 2 - NMI 0 (Final)"
     },
     "ncaawh": {
       "ncaawh-135-24059-2026-12-11": "MNST 1 - MINN 5 (Final)",
