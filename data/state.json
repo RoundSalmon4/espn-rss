@@ -35,7 +35,9 @@
       "nfl-18-29-2026-12-13": "NO 35 - CAR 52 (Final)",
       "nfl-1-5-2026-12-13": "ATL 13 - CLE 27 (Final)",
       "nfl-10-8-2026-12-13": "TEN 24 - DET 31 (Final)",
-      "nfl-28-34-2026-12-13": "HOU 19 - WSH 22 (Final)"
+      "nfl-28-34-2026-12-13": "HOU 19 - WSH 22 (Final)",
+      "nfl-20-7-2026-12-13": "DEN 24 - NYJ 22 (Final)",
+      "nfl-27-33-2026-12-13": "TB 33 - BAL 32 (Final)"
     },
     "ncaamb": {
       "ncaamb-2116-84-2026-12-12": "UCF 80 - IU 82 (Final)",
@@ -144,7 +146,12 @@
       "ncaamb-2016-526-2026-12-13": "ALCN 76 - FGCU 87 (Final)",
       "ncaamb-151-2026-2026-12-13": "ECU 62 - APP 89 (Final)",
       "ncaamb-2426-2697-2026-12-13": "NAVY 76 - UWF 73 (Final)",
-      "ncaamb-2515-259-2026-12-13": "RAD 48 - VT 86 (Final)"
+      "ncaamb-2515-259-2026-12-13": "RAD 48 - VT 86 (Final)",
+      "ncaamb-2405-2523-2026-12-13": "MONM 57 - RMU 76 (Final)",
+      "ncaamb-2365-315-2026-12-13": "MNFD 70 - NIA 96 (Final)",
+      "ncaamb-325-478-2026-12-13": "PSAL 56 - CLE 89 (Final)",
+      "ncaamb-2379-44-2026-12-13": "AMER 75 - UMES 42 (Final)",
+      "ncaamb-2006-341-2026-12-13": "FSTU 54 - AKR 124 (Final)"
     },
     "ncaawb": {
       "ncaawb-2579-2747-2026-12-12": "WOF 49 - SC 116 (Final)",
@@ -218,7 +225,19 @@
       "ncaawb-171-2550-2026-12-13": "HALL 55 - COLU 73 (Final)",
       "ncaawb-2382-91-2026-12-13": "MER 67 - BELL 63 (Final)",
       "ncaawb-2199-2674-2026-12-13": "VAL 68 - EMU 74 (Final)",
-      "ncaawb-103-2514-2026-12-13": "BC 87 - QUIN 60 (Final)"
+      "ncaawb-103-2514-2026-12-13": "BC 87 - QUIN 60 (Final)",
+      "ncaawb-2733-2750-2026-12-13": "WCOH 46 - WRST 90 (Final)",
+      "ncaawb-2612-7994-2026-12-13": "WUDE 59 - SPU 78 (Final)",
+      "ncaawb-2287-84-2026-12-13": "ILST 54 - IU 71 (Final)",
+      "ncaawb-198-2653-2026-12-13": "TROY 74 - ORU 70 (Final)",
+      "ncaawb-2272-256-2026-12-13": "HPU 52 - JMU 100 (Final)",
+      "ncaawb-154-228-2026-12-13": "CLEM 77 - WAKE 61 (Final)",
+      "ncaawb-2184-2711-2026-12-13": "WMU 48 - DUQ 66 (Final)",
+      "ncaawb-160-2670-2026-12-13": "UNH 65 - VCU 64 (Final)",
+      "ncaawb-52-6-2026-12-13": "USA 32 - FSU 86 (Final)",
+      "ncaawb-164-2154-2026-12-13": "COPP 45 - RUTG 76 (Final)",
+      "ncaawb-2335-257-2026-12-13": "LIB 58 - RICH 76 (Final)",
+      "ncaawb-2350-82-2026-12-13": "UIC 64 - LUC 67 (Final)"
     },
     "mls": {
       "mls-189-21300-2026-12-12": "CLT 0 - NE 2 (Final)",
