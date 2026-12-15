@@ -7,7 +7,9 @@
       "nba-10-4-2026-12-13": "HOU 107 - CHI 115 (Final)",
       "nba-12-24-2026-12-13": "LAC 106 - SA 111 (Final)",
       "nba-23-3-2026-12-13": "NO 122 - SAC 110 (Final)",
-      "nba-19-20-2026-12-14": "PHI 101 - ORL 133 (Final)"
+      "nba-19-20-2026-12-14": "PHI 101 - ORL 133 (Final)",
+      "nba-28-30-2026-12-14": "TOR 99 - CHA 110 (Final)",
+      "nba-17-8-2026-12-14": "BKN 108 - DET 106 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -72,7 +74,10 @@
       "ncaamb-26-264-2026-12-13": "UCLA 91 - WASH 78 (Final)",
       "ncaamb-2511-2529-2026-12-14": "QUC 89 - SHU 85 (Final)",
       "ncaamb-130183-2464-2026-12-14": "JUS 65 - NAU 93 (Final)",
-      "ncaamb-111943-2385-2026-12-14": "MTAL 51 - MERC 87 (Final)"
+      "ncaamb-111943-2385-2026-12-14": "MTAL 51 - MERC 87 (Final)",
+      "ncaamb-119-47-2026-12-14": "TOW 78 - HOW 49 (Final)",
+      "ncaamb-2466-2630-2026-12-14": "NWST 72 - UTM 65 (Final)",
+      "ncaamb-2132-56-2026-12-14": "STET 64 - CIN 89 (Final)"
     },
     "ncaawb": {
       "ncaawb-189-87-2026-12-13": "BGSU 58 - ND 103 (Final)",
@@ -168,7 +173,8 @@
       "ncaawb-2261-2598-2026-12-14": "SFPA 16 - HAMP 112 (Final)",
       "ncaawb-2011-2545-2026-12-14": "ALST 64 - SELA 60 (Final)",
       "ncaawb-2000-56-2026-12-14": "STET 53 - ACU 80 (Final)",
-      "ncaawb-2535-288-2026-12-14": "SAM 64 - LIP 60 (Final)"
+      "ncaawb-2535-288-2026-12-14": "SAM 64 - LIP 60 (Final)",
+      "ncaawb-123546-2837-2026-12-14": "UNTD 44 - ETAM 72 (Final)"
     },
     "mls": {},
     "nwsl": {},
