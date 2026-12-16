@@ -49,7 +49,9 @@
       "ncaamb-2504-2637-2026-12-15": "TXCL 51 - PV 103 (Final)",
       "ncaamb-2413-2453-2026-12-15": "UNA 69 - MORE 80 (Final)",
       "ncaamb-2405-2561-2026-12-15": "SIE 78 - MONM 77 (Final)",
-      "ncaamb-194-2619-2026-12-15": "STBK 76 - OSU 99 (Final)"
+      "ncaamb-194-2619-2026-12-15": "STBK 76 - OSU 99 (Final)",
+      "ncaamb-2515-495-2026-12-15": "BLU 43 - RAD 93 (Final)",
+      "ncaamb-107-477-2026-12-15": "LESL 42 - HC 90 (Final)"
     },
     "ncaawb": {
       "ncaawb-2569-61-2026-12-14": "SCST 46 - UGA 92 (Final)",
@@ -79,7 +81,10 @@
       "ncaawb-232-290-2026-12-15": "COFC 66 - GASO 79 (Final)",
       "ncaawb-2676-295-2026-12-15": "VUU 36 - ODU 88 (Final)",
       "ncaawb-91-93-2026-12-15": "MUR 87 - BELL 66 (Final)",
-      "ncaawb-2437-2458-2026-12-15": "UNCO 74 - OMA 47 (Final)"
+      "ncaawb-2437-2458-2026-12-15": "UNCO 74 - OMA 47 (Final)",
+      "ncaawb-2116-2226-2026-12-15": "FAU 76 - UCF 88 (Final)",
+      "ncaawb-2132-2752-2026-12-15": "CIN 85 - XAV 62 (Final)",
+      "ncaawb-2029-5-2026-12-15": "UAPB 70 - UAB 74 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -114,7 +119,9 @@
       "serie-a-111-4007-2026-12-14": "MON 2 - JUV 1 (Final)"
     },
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-107-159-2026-12-15": "HC 1 - DART 5 (Final)"
+    },
     "ncaawh": {},
     "nbl": {},
     "cfl": {},
