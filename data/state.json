@@ -2,7 +2,8 @@
   "published": {
     "nba": {
       "nba-24-5-2026-12-15": "SA 117 - CLE 113 (Final)",
-      "nba-22-7-2026-12-15": "DEN 120 - POR 111 (Final)"
+      "nba-22-7-2026-12-15": "DEN 120 - POR 111 (Final)",
+      "nba-12-30-2026-12-16": "LAC 86 - CHA 109 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -73,7 +74,18 @@
       "ncaamb-171-2450-2026-12-16": "NORF 77 - COLU 89 (Final)",
       "ncaamb-2698-61-2026-12-16": "WGA 71 - UGA 90 (Final)",
       "ncaamb-231-2632-2026-12-16": "TWU 67 - FUR 106 (Final)",
-      "ncaamb-213-2630-2026-12-16": "UTM 67 - PSU 85 (Final)"
+      "ncaamb-213-2630-2026-12-16": "UTM 67 - PSU 85 (Final)",
+      "ncaamb-164-2612-2026-12-16": "SPU 67 - RUTG 85 (Final)",
+      "ncaamb-159-218-2026-12-16": "DART 66 - TEM 81 (Final)",
+      "ncaamb-2006-2084-2026-12-16": "AKR 85 - BUF 73 (Final)",
+      "ncaamb-2529-46-2026-12-16": "SHU 79 - GTWN 97 (Final)",
+      "ncaamb-2473-2649-2026-12-16": "OAK 83 - TOL 84 (Final)",
+      "ncaamb-108806-2261-2026-12-16": "MATC 59 - HAMP 122 (Final)",
+      "ncaamb-2643-2648-2026-12-16": "TOCC 57 - CIT 96 (Final)",
+      "ncaamb-2379-2603-2026-12-16": "UMES 41 - JOES 77 (Final)",
+      "ncaamb-2247-256-2026-12-16": "GAST 66 - JMU 71 (Final)",
+      "ncaamb-183-2099-2026-12-16": "CAN 47 - SYR 104 (Final)",
+      "ncaamb-2086-2908-2026-12-16": "UPST 48 - BTLR 88 (Final)"
     },
     "ncaawb": {
       "ncaawb-228-2717-2026-12-15": "WCU 43 - CLEM 72 (Final)",
@@ -129,7 +141,18 @@
       "ncaawb-193-194-2026-12-16": "M-OH 68 - OSU 79 (Final)",
       "ncaawb-2636-326-2026-12-16": "UTSA 53 - TXST 58 (Final)",
       "ncaawb-2247-324-2026-12-16": "GAST 63 - CCU 62 (Final)",
-      "ncaawb-2433-2653-2026-12-16": "ULM 77 - TROY 64 (Final)"
+      "ncaawb-2433-2653-2026-12-16": "ULM 77 - TROY 64 (Final)",
+      "ncaawb-2579-399-2026-12-16": "UALB 50 - SC 111 (Final)",
+      "ncaawb-156-41-2026-12-16": "CREI 52 - CONN 85 (Final)",
+      "ncaawb-126756-2430-2026-12-16": "CU 39 - UNCG 94 (Final)",
+      "ncaawb-2127-2193-2026-12-16": "CHSO 35 - ETSU 53 (Final)",
+      "ncaawb-235-2400-2026-12-16": "MVSU 53 - MEM 72 (Final)",
+      "ncaawb-2244-526-2026-12-16": "GMU 87 - FGCU 76 (Final)",
+      "ncaawb-2272-2382-2026-12-16": "MER 45 - HPU 74 (Final)",
+      "ncaawb-2000-3154-2026-12-16": "USW 33 - ACU 129 (Final)",
+      "ncaawb-2016-333-2026-12-16": "ALCN 36 - ALA 110 (Final)",
+      "ncaawb-2312-2335-2026-12-16": "KNG 23 - LIB 75 (Final)",
+      "ncaawb-2572-6-2026-12-16": "USA 49 - USM 67 (Final)"
     },
     "mls": {},
     "nwsl": {},
