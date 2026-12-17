@@ -13,7 +13,8 @@
       "nba-26-4-2026-12-16": "UTAH 96 - CHI 131 (Final)",
       "nba-23-25-2026-12-16": "SAC 102 - OKC 113 (Final)",
       "nba-14-29-2026-12-16": "MIA 106 - MEM 113 (Final)",
-      "nba-18-3-2026-12-16": "NY 114 - NO 113 (Final)"
+      "nba-18-3-2026-12-16": "NY 114 - NO 113 (Final)",
+      "nba-10-15-2026-12-16": "MIL 111 - HOU 122 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -123,7 +124,8 @@
       "ncaamb-249-2737-2026-12-16": "WIN 67 - UNT 74 (Final)",
       "ncaamb-2539-326-2026-12-16": "SF 64 - TXST 52 (Final)",
       "ncaamb-135-2640-2026-12-16": "TXSO 55 - MINN 72 (Final)",
-      "ncaamb-2172-2862-2026-12-16": "COCU 40 - DEN 71 (Final)"
+      "ncaamb-2172-2862-2026-12-16": "COCU 40 - DEN 71 (Final)",
+      "ncaamb-3084-68-2026-12-16": "UVU 53 - BOIS 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-228-2717-2026-12-15": "WCU 43 - CLEM 72 (Final)",
@@ -201,7 +203,9 @@
       "ncaawb-2348-309-2026-12-16": "UL 51 - LT 80 (Final)",
       "ncaawb-116420-2464-2026-12-16": "PUGB 46 - NAU 92 (Final)",
       "ncaawb-139-195-2026-12-16": "OHIO 83 - SLU 74 (Final)",
-      "ncaawb-12-2473-2026-12-16": "OAK 52 - ARIZ 77 (Final)"
+      "ncaawb-12-2473-2026-12-16": "OAK 52 - ARIZ 77 (Final)",
+      "ncaawb-328-70-2026-12-16": "USU 64 - IDHO 78 (Final)",
+      "ncaawb-2439-265-2026-12-16": "UNLV 72 - WSU 70 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -233,7 +237,7 @@
     "ligue-1": {},
     "ncaah": {
       "ncaah-107-159-2026-12-15": "HC 1 - DART 5 (Final)",
-      "ncaah-132-2594-2026-12-16": "BST 2 - SCSU 4 (Final)"
+      "ncaah-132-2594-2026-12-16": "BST 2 - SCSU 2 (Final)"
     },
     "ncaawh": {},
     "nbl": {
