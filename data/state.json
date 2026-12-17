@@ -12,7 +12,8 @@
       "nba-17-6-2026-12-16": "DAL 124 - BKN 118 (Final)",
       "nba-26-4-2026-12-16": "UTAH 96 - CHI 131 (Final)",
       "nba-23-25-2026-12-16": "SAC 102 - OKC 113 (Final)",
-      "nba-14-29-2026-12-16": "MIA 106 - MEM 113 (Final)"
+      "nba-14-29-2026-12-16": "MIA 106 - MEM 113 (Final)",
+      "nba-18-3-2026-12-16": "NY 114 - NO 113 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -120,7 +121,9 @@
       "ncaamb-2433-309-2026-12-16": "ULM 58 - UL 56 (Final)",
       "ncaamb-2032-6-2026-12-16": "USA 53 - ARST 83 (Final)",
       "ncaamb-249-2737-2026-12-16": "WIN 67 - UNT 74 (Final)",
-      "ncaamb-2539-326-2026-12-16": "SF 64 - TXST 52 (Final)"
+      "ncaamb-2539-326-2026-12-16": "SF 64 - TXST 52 (Final)",
+      "ncaamb-135-2640-2026-12-16": "TXSO 55 - MINN 72 (Final)",
+      "ncaamb-2172-2862-2026-12-16": "COCU 40 - DEN 71 (Final)"
     },
     "ncaawb": {
       "ncaawb-228-2717-2026-12-15": "WCU 43 - CLEM 72 (Final)",
@@ -207,7 +210,8 @@
     "europa-league": {},
     "ncaaf": {
       "ncaaf-202-338-2026-12-15": "KENN 23 - TLSA 29 (Final)",
-      "ncaaf-2084-249-2026-12-15": "BUFF 35 - UNT 44 (Final)"
+      "ncaaf-2084-249-2026-12-15": "BUFF 35 - UNT 44 (Final)",
+      "ncaaf-278-6-2026-12-16": "USA 7 - FRES 38 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -228,7 +232,8 @@
     "serie-a": {},
     "ligue-1": {},
     "ncaah": {
-      "ncaah-107-159-2026-12-15": "HC 1 - DART 5 (Final)"
+      "ncaah-107-159-2026-12-15": "HC 1 - DART 5 (Final)",
+      "ncaah-132-2594-2026-12-16": "BST 2 - SCSU 4 (Final)"
     },
     "ncaawh": {},
     "nbl": {
