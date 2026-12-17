@@ -9,7 +9,9 @@
       "nba-19-5-2026-12-16": "CLE 130 - ORL 112 (Final)",
       "nba-2-27-2026-12-16": "WSH 114 - BOS 119 (Final)",
       "nba-24-28-2026-12-16": "SA 106 - TOR 93 (Final)",
-      "nba-17-6-2026-12-16": "DAL 124 - BKN 118 (Final)"
+      "nba-17-6-2026-12-16": "DAL 124 - BKN 118 (Final)",
+      "nba-26-4-2026-12-16": "UTAH 96 - CHI 131 (Final)",
+      "nba-23-25-2026-12-16": "SAC 102 - OKC 113 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -24,7 +26,8 @@
       "nhl-124292-27-2026-12-15": "SEA 8 - NSH 2 (Final)",
       "nhl-21-30-2026-12-15": "TOR 2 - MIN 3 (Final)",
       "nhl-12-129764-2026-12-15": "NYI 3 - UTA 2 (Final)",
-      "nhl-23-9-2026-12-15": "WSH 3 - DAL 1 (Final)"
+      "nhl-23-9-2026-12-15": "WSH 3 - DAL 1 (Final)",
+      "nhl-13-15-2026-12-16": "NYR 2 - PHI 4 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -107,7 +110,14 @@
       "ncaamb-189-193-2026-12-16": "M-OH 86 - BGSU 83 (Final)",
       "ncaamb-195-2050-2026-12-16": "OHIO 83 - BALL 78 (Final)",
       "ncaamb-294-52-2026-12-16": "JAX 71 - FSU 84 (Final)",
-      "ncaamb-333-58-2026-12-16": "ALA 102 - USF 91 (Final)"
+      "ncaamb-333-58-2026-12-16": "ALA 102 - USF 91 (Final)",
+      "ncaamb-2413-2633-2026-12-16": "MORE 41 - TENN 82 (Final)",
+      "ncaamb-236-2569-2026-12-16": "SCST 63 - UTC 74 (Final)",
+      "ncaamb-88-91-2026-12-16": "BELL 67 - USI 74 (Final)",
+      "ncaamb-2385-77-2026-12-16": "MERC 67 - NU 75 (Final)",
+      "ncaamb-197-198-2026-12-16": "ORU 64 - OKST 79 (Final)",
+      "ncaamb-2433-309-2026-12-16": "ULM 58 - UL 56 (Final)",
+      "ncaamb-2032-6-2026-12-16": "USA 53 - ARST 83 (Final)"
     },
     "ncaawb": {
       "ncaawb-228-2717-2026-12-15": "WCU 43 - CLEM 72 (Final)",
@@ -182,7 +192,10 @@
       "ncaawb-2305-2815-2026-12-16": "LIN 49 - KU 79 (Final)",
       "ncaawb-171-2217-2026-12-16": "COLU 85 - FAIR 84 (Final)",
       "ncaawb-250-2623-2026-12-16": "UTA 57 - MOST 79 (Final)",
-      "ncaawb-2348-309-2026-12-16": "UL 51 - LT 80 (Final)"
+      "ncaawb-2348-309-2026-12-16": "UL 51 - LT 80 (Final)",
+      "ncaawb-116420-2464-2026-12-16": "PUGB 46 - NAU 92 (Final)",
+      "ncaawb-139-195-2026-12-16": "OHIO 83 - SLU 74 (Final)",
+      "ncaawb-12-2473-2026-12-16": "OAK 52 - ARIZ 77 (Final)"
     },
     "mls": {},
     "nwsl": {},
