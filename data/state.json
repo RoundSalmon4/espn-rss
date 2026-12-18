@@ -114,7 +114,9 @@
     "lpga": {},
     "efl-championship": {},
     "la-liga": {},
-    "bundesliga": {},
+    "bundesliga": {
+      "bundesliga-132-137-2026-12-18": "SVW 0 - MUN 2 (Final)"
+    },
     "serie-a": {
       "serie-a-112-4057-2026-12-18": "LAZ 6 - FRO 2 (Final)"
     },
