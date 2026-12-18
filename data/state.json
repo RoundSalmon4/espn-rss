@@ -15,7 +15,8 @@
       "nba-10-15-2026-12-16": "MIL 111 - HOU 122 (Final)",
       "nba-13-16-2026-12-16": "LAL 121 - MIN 118 (Final)",
       "nba-20-6-2026-12-17": "DAL 108 - PHI 111 (Final)",
-      "nba-11-22-2026-12-17": "POR 108 - IND 100 (Final)"
+      "nba-11-22-2026-12-17": "POR 108 - IND 100 (Final)",
+      "nba-1-7-2026-12-17": "ATL 122 - DEN 115 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -32,7 +33,9 @@
       "nhl-11-21-2026-12-17": "TOR 1 - NJ 2 (Final)",
       "nhl-6-9-2026-12-17": "DAL 1 - EDM 5 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-24-25-2026-12-17": "SF 31 - LAC 21 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2890-55-2026-12-16": "RHDT 50 - JXST 93 (Final)",
       "ncaamb-128256-242-2026-12-16": "CBS 64 - RICE 74 (Final)",
