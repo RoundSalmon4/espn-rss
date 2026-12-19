@@ -12,7 +12,10 @@
       "nba-5-8-2026-12-18": "CLE 109 - DET 118 (Final)",
       "nba-10-29-2026-12-18": "HOU 131 - MEM 104 (Final)",
       "nba-15-21-2026-12-18": "PHX 119 - MIL 113 (Final)",
-      "nba-23-3-2026-12-18": "SAC 123 - NO 112 (Final)"
+      "nba-23-3-2026-12-18": "SAC 123 - NO 112 (Final)",
+      "nba-12-14-2026-12-18": "LAC 106 - MIA 117 (Final)",
+      "nba-13-16-2026-12-18": "LAL 131 - MIN 116 (Final)",
+      "nba-24-4-2026-12-18": "CHI 111 - SA 107 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -29,7 +32,8 @@
       "nhl-13-27-2026-12-18": "NSH 5 - NYR 1 (Final)",
       "nhl-15-5-2026-12-18": "DET 2 - PHI 5 (Final)",
       "nhl-124292-16-2026-12-18": "SEA 4 - PIT 5 (Final)",
-      "nhl-10-2-2026-12-18": "MTL 3 - BUF 4 (Final)"
+      "nhl-10-2-2026-12-18": "MTL 3 - BUF 4 (Final)",
+      "nhl-25-30-2026-12-18": "ANA 2 - MIN 3 (Final)"
     },
     "nfl": {
       "nfl-24-25-2026-12-17": "SF 31 - LAC 21 (Final)"
@@ -79,7 +83,12 @@
       "ncaamb-257-2729-2026-12-18": "W&M 96 - RICH 87 (Final)",
       "ncaamb-2569-2724-2026-12-18": "SCST 65 - WICH 91 (Final)",
       "ncaamb-2330-2612-2026-12-18": "LEM 77 - SPU 67 (Final)",
-      "ncaamb-2400-2655-2026-12-18": "MVSU 60 - TULN 69 (Final)"
+      "ncaamb-2400-2655-2026-12-18": "MVSU 60 - TULN 69 (Final)",
+      "ncaamb-2272-99-2026-12-18": "HPU 74 - LSU 113 (Final)",
+      "ncaamb-27-3101-2026-12-18": "UTU 97 - UCR 93 (Final)",
+      "ncaamb-2460-79-2026-12-18": "UNI 63 - SIU 66 (Final)",
+      "ncaamb-2057-71-2026-12-18": "BEL 75 - BRAD 68 (Final)",
+      "ncaamb-2031-2306-2026-12-18": "LR 76 - KSU 88 (Final)"
     },
     "ncaawb": {
       "ncaawb-2619-48-2026-12-17": "DEL 51 - STBK 65 (Final)",
@@ -138,7 +147,8 @@
       "ncaawb-2437-2459-2026-12-18": "OMA 61 - NIU 58 (Final)",
       "ncaawb-2016-249-2026-12-18": "ALCN 48 - UNT 78 (Final)",
       "ncaawb-2154-2567-2026-12-18": "COPP 48 - SMU 78 (Final)",
-      "ncaawb-2440-279-2026-12-18": "NEV 55 - PAC 64 (Final)"
+      "ncaawb-2440-279-2026-12-18": "NEV 55 - PAC 64 (Final)",
+      "ncaawb-2057-238-2026-12-18": "BEL 52 - VAN 85 (Final)"
     },
     "mls": {},
     "nwsl": {},
