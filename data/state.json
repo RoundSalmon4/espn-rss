@@ -96,7 +96,11 @@
       "ncaamb-2154-2603-2026-12-19": "COPP 56 - JOES 72 (Final)",
       "ncaamb-2000-56-2026-12-19": "ACU 84 - STET 87 (Final)",
       "ncaamb-195-2084-2026-12-19": "BUF 73 - OHIO 79 (Final)",
-      "ncaamb-189-2006-2026-12-19": "BGSU 77 - AKR 91 (Final)"
+      "ncaamb-189-2006-2026-12-19": "BGSU 77 - AKR 91 (Final)",
+      "ncaamb-338-58-2026-12-19": "KENN 90 - USF 82 (Final)",
+      "ncaamb-2640-326-2026-12-19": "TXSO 55 - TXST 102 (Final)",
+      "ncaamb-213-322-2026-12-19": "LAF 45 - PSU 68 (Final)",
+      "ncaamb-2630-3134-2026-12-19": "CHCC 35 - UTM 125 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-331-2026-12-18": "EWU 76 - CHST 49 (Final)",
@@ -170,7 +174,13 @@
       "ncaawb-2540-2638-2026-12-19": "UCSB 43 - UTEP 46 (Final)",
       "ncaawb-2514-314-2026-12-19": "IONA 83 - QUIN 74 (Final)",
       "ncaawb-2453-2511-2026-12-19": "UNA 71 - QUC 75 (Final)",
-      "ncaawb-2247-2653-2026-12-19": "TROY 88 - GAST 84 (Final)"
+      "ncaawb-2247-2653-2026-12-19": "TROY 88 - GAST 84 (Final)",
+      "ncaawb-127-2250-2026-12-19": "GONZ 68 - MSU 80 (Final)",
+      "ncaawb-2226-2454-2026-12-19": "UNF 63 - FAU 67 (Final)",
+      "ncaawb-2572-295-2026-12-19": "USM 65 - ODU 75 (Final)",
+      "ncaawb-2032-290-2026-12-19": "ARST 85 - GASO 71 (Final)",
+      "ncaawb-2198-288-2026-12-19": "EKU 70 - LIP 60 (Final)",
+      "ncaawb-276-6-2026-12-19": "MRSH 64 - USA 45 (Final)"
     },
     "mls": {
       "mls-189-9727-2026-12-18": "NE 0 - VAN 1 (Final)"
@@ -235,7 +245,8 @@
       "serie-a-112-4057-2026-12-18": "LAZ 6 - FRO 2 (Final)",
       "serie-a-110-113-2026-12-18": "INT 5 - LEC 1 (Final)",
       "serie-a-115-3997-2026-12-19": "PAR 1 - SAS 4 (Final)",
-      "serie-a-103-2572-2026-12-19": "COMO 1 - MIL 1 (Final)"
+      "serie-a-103-2572-2026-12-19": "COMO 1 - MIL 1 (Final)",
+      "serie-a-104-111-2026-12-19": "JUV 3 - ROMA 0 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
