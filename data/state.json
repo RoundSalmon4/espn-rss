@@ -25,7 +25,8 @@
       "nhl-25-30-2026-12-18": "ANA 2 - MIN 3 (Final)",
       "nhl-17-7-2026-12-18": "CAR 4 - COL 3 (Final)",
       "nhl-12-37-2026-12-18": "NYI 3 - VGK 2 (Final)",
-      "nhl-1-11-2026-12-19": "BOS 2 - NJ 5 (Final)"
+      "nhl-1-11-2026-12-19": "BOS 2 - NJ 5 (Final)",
+      "nhl-26-3-2026-12-19": "CGY 1 - FLA 4 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -77,7 +78,12 @@
       "ncaamb-183-2507-2026-12-19": "PROV 60 - SYR 80 (Final)",
       "ncaamb-144-2169-2026-12-19": "FP 68 - DSU 77 (Final)",
       "ncaamb-113-284-2026-12-19": "STO 57 - MASS 69 (Final)",
-      "ncaamb-193-2050-2026-12-19": "BALL 54 - M-OH 85 (Final)"
+      "ncaamb-193-2050-2026-12-19": "BALL 54 - M-OH 85 (Final)",
+      "ncaamb-282-93-2026-12-19": "MUR 99 - INST 72 (Final)",
+      "ncaamb-219-2405-2026-12-19": "MONM 59 - PENN 73 (Final)",
+      "ncaamb-111-227-2026-12-19": "URI 87 - NE 76 (Final)",
+      "ncaamb-120-2579-2026-12-19": "SC 75 - MD 66 (Final)",
+      "ncaamb-2635-2643-2026-12-19": "TNTC 109 - CIT 57 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-331-2026-12-18": "EWU 76 - CHST 49 (Final)",
@@ -124,7 +130,9 @@
       "ncaawb-2473-2711-2026-12-19": "OAK 53 - WMU 70 (Final)",
       "ncaawb-2168-2509-2026-12-19": "PUR 61 - DAY 73 (Final)",
       "ncaawb-43-98-2026-12-19": "WKU 63 - YALE 73 (Final)",
-      "ncaawb-116-315-2026-12-19": "NIA 64 - MSM 70 (Final)"
+      "ncaawb-116-315-2026-12-19": "NIA 64 - MSM 70 (Final)",
+      "ncaawb-2550-2681-2026-12-19": "WAG 28 - HALL 97 (Final)",
+      "ncaawb-309-324-2026-12-19": "CCU 71 - UL 66 (Final)"
     },
     "mls": {
       "mls-189-9727-2026-12-18": "NE 0 - VAN 1 (Final)"
@@ -142,7 +150,8 @@
     "ncaaf": {
       "ncaaf-2226-41-2026-12-18": "CONN 42 - FAU 17 (Final)",
       "ncaaf-2132-333-2026-12-18": "CIN 27 - ALA 37 (Final)",
-      "ncaaf-252-84-2026-12-18": "IU 21 - BYU 31 (Final)"
+      "ncaaf-252-84-2026-12-18": "IU 21 - BYU 31 (Final)",
+      "ncaaf-2294-2633-2026-12-19": "IOWA 25 - TENN 24 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
