@@ -3,7 +3,9 @@
     "nba": {
       "nba-20-6-2026-12-17": "DAL 108 - PHI 111 (Final)",
       "nba-11-22-2026-12-17": "POR 108 - IND 100 (Final)",
-      "nba-1-7-2026-12-17": "ATL 122 - DEN 115 (Final)"
+      "nba-1-7-2026-12-17": "ATL 122 - DEN 115 (Final)",
+      "nba-25-30-2026-12-18": "OKC 109 - CHA 121 (Final)",
+      "nba-18-27-2026-12-18": "NY 105 - WSH 108 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -58,7 +60,10 @@
       "ncaamb-2450-3229-2026-12-18": "VUL 72 - NORF 124 (Final)",
       "ncaamb-2325-2808-2026-12-18": "DVU 64 - LAS 89 (Final)",
       "ncaamb-107554-2083-2026-12-18": "IMCU 45 - BUCK 101 (Final)",
-      "ncaamb-161-2352-2026-12-18": "FDU 68 - L-MD 60 (Final)"
+      "ncaamb-161-2352-2026-12-18": "FDU 68 - L-MD 60 (Final)",
+      "ncaamb-2565-2674-2026-12-18": "SIUE 70 - VAL 74 (Final)",
+      "ncaamb-131625-2711-2026-12-18": "GLCC 50 - WMU 94 (Final)",
+      "ncaamb-232-2458-2026-12-18": "UNCO 80 - COFC 87 (Final)"
     },
     "ncaawb": {
       "ncaawb-2619-48-2026-12-17": "DEL 51 - STBK 65 (Final)",
@@ -113,7 +118,8 @@
       "ncaawb-2568-2630-2026-12-18": "SAR 67 - UTM 75 (Final)",
       "ncaawb-2199-2870-2026-12-18": "EMU 61 - PFW 71 (Final)",
       "ncaawb-2181-339-2026-12-18": "EVAN 45 - DRKE 65 (Final)",
-      "ncaawb-2368-2529-2026-12-18": "MRST 40 - SHU 46 (Final)"
+      "ncaawb-2368-2529-2026-12-18": "MRST 40 - SHU 46 (Final)",
+      "ncaawb-2437-2459-2026-12-18": "OMA 61 - NIU 58 (Final)"
     },
     "mls": {},
     "nwsl": {},
