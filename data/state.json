@@ -9,7 +9,10 @@
       "nba-28-9-2026-12-18": "GS 112 - TOR 115 (Final)",
       "nba-2-26-2026-12-18": "UTAH 129 - BOS 144 (Final)",
       "nba-17-19-2026-12-18": "ORL 101 - BKN 97 (Final)",
-      "nba-5-8-2026-12-18": "CLE 109 - DET 118 (Final)"
+      "nba-5-8-2026-12-18": "CLE 109 - DET 118 (Final)",
+      "nba-10-29-2026-12-18": "HOU 131 - MEM 104 (Final)",
+      "nba-15-21-2026-12-18": "PHX 119 - MIL 113 (Final)",
+      "nba-23-3-2026-12-18": "SAC 123 - NO 112 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -25,7 +28,8 @@
       "nhl-14-4-2026-12-18": "CHI 5 - OTT 1 (Final)",
       "nhl-13-27-2026-12-18": "NSH 5 - NYR 1 (Final)",
       "nhl-15-5-2026-12-18": "DET 2 - PHI 5 (Final)",
-      "nhl-124292-16-2026-12-18": "SEA 4 - PIT 5 (Final)"
+      "nhl-124292-16-2026-12-18": "SEA 4 - PIT 5 (Final)",
+      "nhl-10-2-2026-12-18": "MTL 3 - BUF 4 (Final)"
     },
     "nfl": {
       "nfl-24-25-2026-12-17": "SF 31 - LAC 21 (Final)"
@@ -133,7 +137,8 @@
       "ncaawb-2368-2529-2026-12-18": "MRST 40 - SHU 46 (Final)",
       "ncaawb-2437-2459-2026-12-18": "OMA 61 - NIU 58 (Final)",
       "ncaawb-2016-249-2026-12-18": "ALCN 48 - UNT 78 (Final)",
-      "ncaawb-2154-2567-2026-12-18": "COPP 48 - SMU 78 (Final)"
+      "ncaawb-2154-2567-2026-12-18": "COPP 48 - SMU 78 (Final)",
+      "ncaawb-2440-279-2026-12-18": "NEV 55 - PAC 64 (Final)"
     },
     "mls": {},
     "nwsl": {},
