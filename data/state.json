@@ -105,7 +105,9 @@
       "mls-189-9727-2026-12-18": "NE 0 - VAN 1 (Final)"
     },
     "nwsl": {},
-    "premier-league": {},
+    "premier-league": {
+      "premier-league-337-361-2026-12-19": "NEW 4 - BRE 1 (Final)"
+    },
     "champions-league": {},
     "europa-league": {},
     "ncaaf": {
@@ -127,7 +129,12 @@
     "pga": {},
     "lpga": {},
     "efl-championship": {
-      "efl-championship-383-398-2026-12-18": "SHU 0 - WBA 2 (Final)"
+      "efl-championship-383-398-2026-12-18": "SHU 0 - WBA 2 (Final)",
+      "efl-championship-371-392-2026-12-19": "WHU 2 - BIR 0 (Final)",
+      "efl-championship-333-347-2026-12-19": "CAR 4 - BRC 1 (Final)",
+      "efl-championship-372-391-2026-12-19": "CHA 1 - MIL 1 (Final)",
+      "efl-championship-318-394-2026-12-19": "PNE 1 - SWA 1 (Final)",
+      "efl-championship-358-395-2026-12-19": "BOL 2 - WAT 3 (Final)"
     },
     "la-liga": {},
     "bundesliga": {
