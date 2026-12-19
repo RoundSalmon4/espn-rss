@@ -69,7 +69,8 @@
       "ncaamb-167-300-2026-12-18": "UNM 79 - UCI 88 (Final)",
       "ncaamb-23-24-2026-12-18": "SJSU 55 - STAN 61 (Final)",
       "ncaamb-2582-279-2026-12-18": "SOU 83 - PAC 88 (Final)",
-      "ncaamb-179-2385-2026-12-19": "MERC 67 - SBU 64 (Final)"
+      "ncaamb-179-2385-2026-12-19": "MERC 67 - SBU 64 (Final)",
+      "ncaamb-2130-233-2026-12-19": "CHST 53 - SDAK 71 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-331-2026-12-18": "EWU 76 - CHST 49 (Final)",
@@ -106,7 +107,8 @@
       "ncaawb-2229-2428-2026-12-19": "NCCU 44 - FIU 64 (Final)",
       "ncaawb-2309-2565-2026-12-19": "KENT 65 - SIUE 67 (Final)",
       "ncaawb-2097-2908-2026-12-19": "UPST 62 - CAM 44 (Final)",
-      "ncaawb-2086-2750-2026-12-19": "WRST 58 - BTLR 97 (Final)"
+      "ncaawb-2086-2750-2026-12-19": "WRST 58 - BTLR 97 (Final)",
+      "ncaawb-2241-2747-2026-12-19": "GWEB 47 - WOF 62 (Final)"
     },
     "mls": {
       "mls-189-9727-2026-12-18": "NE 0 - VAN 1 (Final)"
@@ -116,7 +118,8 @@
       "premier-league-337-361-2026-12-19": "NEW 4 - BRE 1 (Final)",
       "premier-league-349-388-2026-12-19": "COV 1 - BOU 1 (Final)",
       "premier-league-306-382-2026-12-19": "HUL 1 - MNC 2 (Final)",
-      "premier-league-357-370-2026-12-19": "FUL 0 - LEE 3 (Final)"
+      "premier-league-357-370-2026-12-19": "FUL 0 - LEE 3 (Final)",
+      "premier-league-364-367-2026-12-19": "TOT 1 - LIV 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
@@ -154,14 +157,16 @@
     },
     "la-liga": {
       "la-liga-243-87-2026-12-19": "RAC 0 - SEV 4 (Final)",
-      "la-liga-88-94-2026-12-19": "ESP 2 - VAL 0 (Final)"
+      "la-liga-88-94-2026-12-19": "ESP 2 - VAL 0 (Final)",
+      "la-liga-102-97-2026-12-19": "VIL 3 - OSA 1 (Final)"
     },
     "bundesliga": {
       "bundesliga-132-137-2026-12-18": "SVW 0 - MUN 2 (Final)",
       "bundesliga-125-131-2026-12-19": "SGE 1 - B04 4 (Final)",
       "bundesliga-3307-3841-2026-12-19": "SCP 2 - FCA 3 (Final)",
       "bundesliga-122-2950-2026-12-19": "KOE 2 - M05 2 (Final)",
-      "bundesliga-10388-127-2026-12-19": "HSV 1 - ELV 1 (Final)"
+      "bundesliga-10388-127-2026-12-19": "HSV 1 - ELV 1 (Final)",
+      "bundesliga-11420-124-2026-12-19": "DOR 0 - RBL 2 (Final)"
     },
     "serie-a": {
       "serie-a-112-4057-2026-12-18": "LAZ 6 - FRO 2 (Final)",
