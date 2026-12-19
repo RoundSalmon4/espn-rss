@@ -91,7 +91,8 @@
       "ncaamb-2031-2306-2026-12-18": "LR 76 - KSU 88 (Final)",
       "ncaamb-149-2492-2026-12-18": "PEPP 71 - MONT 64 (Final)",
       "ncaamb-2005-2011-2026-12-18": "ALST 81 - AF 114 (Final)",
-      "ncaamb-3218-70-2026-12-18": "NWIC 52 - IDHO 104 (Final)"
+      "ncaamb-3218-70-2026-12-18": "NWIC 52 - IDHO 104 (Final)",
+      "ncaamb-2540-2692-2026-12-18": "WEB 79 - UCSB 103 (Final)"
     },
     "ncaawb": {
       "ncaawb-2619-48-2026-12-17": "DEL 51 - STBK 65 (Final)",
@@ -154,9 +155,12 @@
       "ncaawb-2057-238-2026-12-18": "BEL 52 - VAN 85 (Final)",
       "ncaawb-2239-253-2026-12-18": "CSUF 67 - SUU 73 (Final)",
       "ncaawb-2005-2492-2026-12-18": "AF 55 - PEPP 68 (Final)",
-      "ncaawb-2502-2547-2026-12-18": "PRST 70 - SEA 99 (Final)"
+      "ncaawb-2502-2547-2026-12-18": "PRST 70 - SEA 99 (Final)",
+      "ncaawb-167-300-2026-12-18": "UCI 62 - UNM 69 (Final)"
     },
-    "mls": {},
+    "mls": {
+      "mls-189-9727-2026-12-18": "NE 0 - VAN 1 (Final)"
+    },
     "nwsl": {},
     "premier-league": {},
     "champions-league": {},
