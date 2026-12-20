@@ -117,7 +117,8 @@
       "ncaamb-116-3164-2026-12-20": "CPC 37 - MSM 122 (Final)",
       "ncaamb-2142-2561-2026-12-20": "SIE 82 - COLG 102 (Final)",
       "ncaamb-164-349-2026-12-20": "ARMY 54 - RUTG 85 (Final)",
-      "ncaamb-103-2441-2026-12-20": "NHVN 46 - BC 82 (Final)"
+      "ncaamb-103-2441-2026-12-20": "NHVN 46 - BC 82 (Final)",
+      "ncaamb-104-2349-2026-12-20": "BU 84 - UML 61 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-325-2026-12-19": "CLE 65 - CHST 58 (Final)",
@@ -212,7 +213,11 @@
       "ncaawb-152-2426-2026-12-20": "NAVY 57 - NCSU 96 (Final)",
       "ncaawb-232-257-2026-12-20": "RICH 63 - COFC 52 (Final)",
       "ncaawb-213-2230-2026-12-20": "FOR 66 - PSU 68 (Final)",
-      "ncaawb-2127-57-2026-12-20": "CHSO 47 - FLA 98 (Final)"
+      "ncaawb-2127-57-2026-12-20": "CHSO 47 - FLA 98 (Final)",
+      "ncaawb-2535-2630-2026-12-20": "UTM 48 - SAM 102 (Final)",
+      "ncaawb-2117-2815-2026-12-20": "CMU 35 - LIN 62 (Final)",
+      "ncaawb-2287-2674-2026-12-20": "VAL 71 - ILST 81 (Final)",
+      "ncaawb-2115-227-2026-12-20": "CCSU 42 - URI 101 (Final)"
     },
     "mls": {},
     "nwsl": {},
