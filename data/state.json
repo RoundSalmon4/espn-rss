@@ -15,7 +15,8 @@
       "nba-24-4-2026-12-18": "CHI 111 - SA 107 (Final)",
       "nba-22-30-2026-12-19": "POR 119 - CHA 108 (Final)",
       "nba-1-19-2026-12-19": "ORL 91 - ATL 99 (Final)",
-      "nba-4-6-2026-12-19": "CHI 107 - DAL 128 (Final)"
+      "nba-4-6-2026-12-19": "CHI 107 - DAL 128 (Final)",
+      "nba-13-7-2026-12-19": "LAL 114 - DEN 106 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -38,7 +39,8 @@
       "nhl-29-8-2026-12-19": "LA 5 - CBJ 6 (Final)"
     },
     "nfl": {
-      "nfl-21-26-2026-12-19": "SEA 25 - PHI 17 (Final)"
+      "nfl-21-26-2026-12-19": "SEA 25 - PHI 17 (Final)",
+      "nfl-2-3-2026-12-19": "CHI 28 - BUF 34 (Final)"
     },
     "ncaamb": {
       "ncaamb-130195-2754-2026-12-18": "PSSH 56 - YSU 127 (Final)",
@@ -165,7 +167,9 @@
       "ncaamb-198-2110-2026-12-19": "CARK 96 - ORU 93 (Final)",
       "ncaamb-2501-2751-2026-12-19": "WYO 63 - PORT 59 (Final)",
       "ncaamb-2599-305-2026-12-19": "DEP 61 - SJU 72 (Final)",
-      "ncaamb-2351-2934-2026-12-19": "CSUB 73 - LMU 59 (Final)"
+      "ncaamb-2351-2934-2026-12-19": "CSUB 73 - LMU 59 (Final)",
+      "ncaamb-202-328-2026-12-19": "USU 80 - TLSA 69 (Final)",
+      "ncaamb-2132-228-2026-12-19": "CLEM 50 - CIN 63 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-331-2026-12-18": "EWU 76 - CHST 49 (Final)",
