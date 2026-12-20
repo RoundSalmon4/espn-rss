@@ -30,7 +30,10 @@
       "nhl-1-11-2026-12-19": "BOS 2 - NJ 5 (Final)",
       "nhl-26-3-2026-12-19": "CGY 1 - FLA 4 (Final)",
       "nhl-129764-6-2026-12-19": "UTA 2 - EDM 3 (Final)",
-      "nhl-19-23-2026-12-19": "STL 5 - WSH 2 (Final)"
+      "nhl-19-23-2026-12-19": "STL 5 - WSH 2 (Final)",
+      "nhl-20-21-2026-12-19": "TB 5 - TOR 1 (Final)",
+      "nhl-10-30-2026-12-19": "MTL 4 - MIN 3 (Final)",
+      "nhl-28-9-2026-12-19": "DAL 2 - WPG 4 (Final)"
     },
     "nfl": {
       "nfl-21-26-2026-12-19": "SEA 25 - PHI 17 (Final)"
@@ -331,7 +334,8 @@
     "ncaah": {
       "ncaah-2043-298-2026-12-18": "AKFB 1 - AUSD 2 (Final)",
       "ncaah-159-261-2026-12-19": "DART 4 - UVM 2 (Final)",
-      "ncaah-311-349-2026-12-19": "ARMY 4 - ME 4 (Final)"
+      "ncaah-311-349-2026-12-19": "ARMY 4 - ME 4 (Final)",
+      "ncaah-2043-298-2026-12-19": "AKFB 3 - AUSD 5 (Final)"
     },
     "ncaawh": {},
     "nbl": {
