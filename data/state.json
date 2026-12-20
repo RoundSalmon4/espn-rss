@@ -28,7 +28,9 @@
       "nfl-10-11-2026-12-20": "IND 14 - TEN 20 (Final)",
       "nfl-29-4-2026-12-20": "CIN 20 - CAR 45 (Final)",
       "nfl-19-5-2026-12-20": "CLE 13 - NYG 21 (Final)",
-      "nfl-1-28-2026-12-20": "ATL 22 - WSH 21 (Final)"
+      "nfl-1-28-2026-12-20": "ATL 22 - WSH 21 (Final)",
+      "nfl-18-27-2026-12-20": "NO 32 - TB 20 (Final)",
+      "nfl-30-34-2026-12-20": "JAX 16 - HOU 10 (Final)"
     },
     "ncaamb": {
       "ncaamb-179-2385-2026-12-19": "MERC 67 - SBU 64 (Final)",
@@ -128,7 +130,14 @@
       "ncaamb-160-2363-2026-12-20": "MAN 64 - UNH 55 (Final)",
       "ncaamb-197-77-2026-12-20": "NU 71 - OKST 96 (Final)",
       "ncaamb-248-52-2026-12-20": "HOU 81 - FSU 70 (Final)",
-      "ncaamb-2803-48-2026-12-20": "DEL 94 - BRY 99 (Final)"
+      "ncaamb-2803-48-2026-12-20": "DEL 94 - BRY 99 (Final)",
+      "ncaamb-159-2529-2026-12-20": "SHU 63 - DART 89 (Final)",
+      "ncaamb-135-2016-2026-12-20": "ALCN 59 - MINN 113 (Final)",
+      "ncaamb-2449-304-2026-12-20": "IDST 68 - NDSU 89 (Final)",
+      "ncaamb-2062-2754-2026-12-20": "BCWV 71 - YSU 104 (Final)",
+      "ncaamb-2523-261-2026-12-20": "UVM 74 - RMU 43 (Final)",
+      "ncaamb-2115-2230-2026-12-20": "CCSU 57 - FOR 75 (Final)",
+      "ncaamb-2241-61-2026-12-20": "GWEB 50 - UGA 71 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-325-2026-12-19": "CLE 65 - CHST 58 (Final)",
@@ -238,7 +247,15 @@
       "ncaawb-2534-2724-2026-12-20": "WICH 43 - SHSU 63 (Final)",
       "ncaawb-52-84-2026-12-20": "FSU 52 - IU 80 (Final)",
       "ncaawb-236-333-2026-12-20": "UTC 71 - ALA 70 (Final)",
-      "ncaawb-145-218-2026-12-20": "TEM 59 - MISS 69 (Final)"
+      "ncaawb-145-218-2026-12-20": "TEM 59 - MISS 69 (Final)",
+      "ncaawb-2116-277-2026-12-20": "WVU 79 - UCF 68 (Final)",
+      "ncaawb-2754-28-2026-12-20": "UCSD 62 - YSU 76 (Final)",
+      "ncaawb-2199-5793-2026-12-20": "DFC 47 - EMU 95 (Final)",
+      "ncaawb-2506-55-2026-12-20": "PRES 65 - JXST 82 (Final)",
+      "ncaawb-2344-56-2026-12-20": "LONG 65 - STET 42 (Final)",
+      "ncaawb-2005-2239-2026-12-20": "AF 51 - CSUF 57 (Final)",
+      "ncaawb-2390-2415-2026-12-20": "MORG 45 - MIA 100 (Final)",
+      "ncaawb-2350-88-2026-12-20": "LUC 70 - USI 83 (Final)"
     },
     "mls": {},
     "nwsl": {},
