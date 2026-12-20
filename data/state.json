@@ -29,7 +29,9 @@
       "nhl-26-3-2026-12-19": "CGY 1 - FLA 4 (Final)",
       "nhl-129764-6-2026-12-19": "UTA 2 - EDM 3 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-21-26-2026-12-19": "SEA 25 - PHI 17 (Final)"
+    },
     "ncaamb": {
       "ncaamb-130195-2754-2026-12-18": "PSSH 56 - YSU 127 (Final)",
       "ncaamb-2029-3134-2026-12-18": "CHCC 56 - UAPB 109 (Final)",
@@ -136,7 +138,9 @@
       "ncaamb-295-6-2026-12-19": "ODU 84 - USA 56 (Final)",
       "ncaamb-2447-2916-2026-12-19": "NICH 64 - UIW 62 (Final)",
       "ncaamb-107-2628-2026-12-19": "HC 67 - TCU 90 (Final)",
-      "ncaamb-2535-2747-2026-12-19": "WOF 74 - SAM 72 (Final)"
+      "ncaamb-2535-2747-2026-12-19": "WOF 74 - SAM 72 (Final)",
+      "ncaamb-127-2250-2026-12-19": "GONZ 74 - MSU 76 (Final)",
+      "ncaamb-2546-288-2026-12-19": "SEMO 84 - LIP 81 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-331-2026-12-18": "EWU 76 - CHST 49 (Final)",
