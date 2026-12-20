@@ -118,7 +118,9 @@
       "ncaamb-2142-2561-2026-12-20": "SIE 82 - COLG 102 (Final)",
       "ncaamb-164-349-2026-12-20": "ARMY 54 - RUTG 85 (Final)",
       "ncaamb-103-2441-2026-12-20": "NHVN 46 - BC 82 (Final)",
-      "ncaamb-104-2349-2026-12-20": "BU 84 - UML 61 (Final)"
+      "ncaamb-104-2349-2026-12-20": "BU 84 - UML 61 (Final)",
+      "ncaamb-160-2363-2026-12-20": "MAN 64 - UNH 55 (Final)",
+      "ncaamb-197-77-2026-12-20": "NU 71 - OKST 96 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-325-2026-12-19": "CLE 65 - CHST 58 (Final)",
@@ -217,7 +219,17 @@
       "ncaawb-2535-2630-2026-12-20": "UTM 48 - SAM 102 (Final)",
       "ncaawb-2117-2815-2026-12-20": "CMU 35 - LIN 62 (Final)",
       "ncaawb-2287-2674-2026-12-20": "VAL 71 - ILST 81 (Final)",
-      "ncaawb-2115-227-2026-12-20": "CCSU 42 - URI 101 (Final)"
+      "ncaawb-2115-227-2026-12-20": "CCSU 42 - URI 101 (Final)",
+      "ncaawb-41-99-2026-12-20": "CONN 73 - LSU 83 (Final)",
+      "ncaawb-2210-2430-2026-12-20": "UNCG 76 - ELON 71 (Final)",
+      "ncaawb-2352-2729-2026-12-20": "W&M 64 - L-MD 33 (Final)",
+      "ncaawb-222-2507-2026-12-20": "VILL 62 - PROV 50 (Final)",
+      "ncaawb-2244-2379-2026-12-20": "UMES 37 - GMU 62 (Final)",
+      "ncaawb-2166-344-2026-12-20": "MSST 72 - DAV 60 (Final)",
+      "ncaawb-172-2405-2026-12-20": "COR 54 - MONM 73 (Final)",
+      "ncaawb-2534-2724-2026-12-20": "WICH 43 - SHSU 63 (Final)",
+      "ncaawb-52-84-2026-12-20": "FSU 52 - IU 80 (Final)",
+      "ncaawb-236-333-2026-12-20": "UTC 71 - ALA 70 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -282,7 +294,8 @@
       "bundesliga-10388-127-2026-12-19": "HSV 1 - ELV 1 (Final)",
       "bundesliga-11420-124-2026-12-19": "DOR 0 - RBL 2 (Final)",
       "bundesliga-126-134-2026-12-20": "VFB 1 - SCF 2 (Final)",
-      "bundesliga-598-7911-2026-12-20": "TSG 5 - FCU 1 (Final)"
+      "bundesliga-598-7911-2026-12-20": "TSG 5 - FCU 1 (Final)",
+      "bundesliga-133-268-2026-12-20": "BMG 1 - S04 2 (Final)"
     },
     "serie-a": {
       "serie-a-115-3997-2026-12-19": "PAR 1 - SAS 4 (Final)",
