@@ -261,7 +261,13 @@
       "ncaawb-2350-88-2026-12-20": "LUC 70 - USI 83 (Final)",
       "ncaawb-2193-2429-2026-12-20": "CLT 54 - ETSU 64 (Final)",
       "ncaawb-2752-46-2026-12-20": "XAV 65 - GTWN 57 (Final)",
-      "ncaawb-2641-38-2026-12-20": "COLO 66 - TTU 78 (Final)"
+      "ncaawb-2641-38-2026-12-20": "COLO 66 - TTU 78 (Final)",
+      "ncaawb-2335-265-2026-12-20": "WSU 62 - LIB 65 (Final)",
+      "ncaawb-2226-2309-2026-12-20": "KENT 63 - FAU 101 (Final)",
+      "ncaawb-2655-326-2026-12-20": "TXST 65 - TULN 61 (Final)",
+      "ncaawb-2677-270-2026-12-20": "VTBO 51 - MILW 66 (Final)",
+      "ncaawb-2460-339-2026-12-20": "EVAN 40 - UNI 85 (Final)",
+      "ncaawb-242-2504-2026-12-20": "PV 47 - RICE 84 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -317,7 +323,8 @@
       "la-liga-101-99-2026-12-20": "MCF 2 - RAY 3 (Final)",
       "la-liga-1068-85-2026-12-20": "ATM 2 - CEL 0 (Final)",
       "la-liga-3751-96-2026-12-20": "ELC 0 - ALA 2 (Final)",
-      "la-liga-1538-2922-2026-12-20": "LEV 0 - GET 1 (Final)"
+      "la-liga-1538-2922-2026-12-20": "LEV 0 - GET 1 (Final)",
+      "la-liga-86-90-2026-12-20": "RMA 3 - DEP 0 (Final)"
     },
     "bundesliga": {
       "bundesliga-125-131-2026-12-19": "SGE 1 - B04 4 (Final)",
@@ -336,7 +343,8 @@
       "serie-a-107-109-2026-12-20": "BOL 3 - FIO 1 (Final)",
       "serie-a-239-2925-2026-12-20": "CAG 0 - TOR 1 (Final)",
       "serie-a-17530-4007-2026-12-20": "MON 2 - VEN 1 (Final)",
-      "serie-a-118-3263-2026-12-20": "UDI 2 - GEN 0 (Final)"
+      "serie-a-118-3263-2026-12-20": "UDI 2 - GEN 0 (Final)",
+      "serie-a-105-114-2026-12-20": "NAP 2 - ATA 2 (Final)"
     },
     "ligue-1": {},
     "ncaah": {
