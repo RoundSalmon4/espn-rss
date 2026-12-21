@@ -91,7 +91,10 @@
       "ncaamb-2026-2755-2026-12-21": "APP 62 - GRAM 68 (Final)",
       "ncaamb-2771-311-2026-12-21": "MRMK 72 - ME 56 (Final)",
       "ncaamb-245-2454-2026-12-21": "UNF 73 - TA&M 95 (Final)",
-      "ncaamb-2330-87-2026-12-21": "LEM 66 - ND 81 (Final)"
+      "ncaamb-2330-87-2026-12-21": "LEM 66 - ND 81 (Final)",
+      "ncaamb-2623-82-2026-12-21": "UIC 71 - MOST 49 (Final)",
+      "ncaamb-2427-5-2026-12-21": "UNCA 55 - UAB 65 (Final)",
+      "ncaamb-134253-239-2026-12-21": "COFO 49 - BAY 83 (Final)"
     },
     "ncaawb": {
       "ncaawb-325-331-2026-12-20": "CLE 39 - EWU 54 (Final)",
@@ -204,7 +207,10 @@
       "ncaawb-2011-61-2026-12-21": "ALST 28 - UGA 54 (Final)",
       "ncaawb-2413-2633-2026-12-21": "MORE 55 - TENN 127 (Final)",
       "ncaawb-201-2433-2026-12-21": "ULM 49 - OU 96 (Final)",
-      "ncaawb-2065-2344-2026-12-21": "LONG 59 - BCU 65 (Final)"
+      "ncaawb-2065-2344-2026-12-21": "LONG 59 - BCU 65 (Final)",
+      "ncaawb-254-9-2026-12-21": "UTAH 56 - ASU 63 (Final)",
+      "ncaawb-111960-3101-2026-12-21": "LSIU 46 - UTU 107 (Final)",
+      "ncaawb-324-333-2026-12-21": "CCU 52 - ALA 89 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -239,7 +245,8 @@
       "la-liga-1068-85-2026-12-20": "ATM 2 - CEL 0 (Final)",
       "la-liga-3751-96-2026-12-20": "ELC 0 - ALA 2 (Final)",
       "la-liga-1538-2922-2026-12-20": "LEV 0 - GET 1 (Final)",
-      "la-liga-86-90-2026-12-20": "RMA 3 - DEP 0 (Final)"
+      "la-liga-86-90-2026-12-20": "RMA 3 - DEP 0 (Final)",
+      "la-liga-244-93-2026-12-21": "BET 1 - ATH 2 (Final)"
     },
     "bundesliga": {
       "bundesliga-126-134-2026-12-20": "VFB 1 - SCF 2 (Final)",
