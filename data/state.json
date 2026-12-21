@@ -77,7 +77,10 @@
       "ncaamb-2350-2440-2026-12-20": "NEV 89 - LUC 86 (Final)",
       "ncaamb-2638-47-2026-12-20": "HOW 67 - UTEP 80 (Final)",
       "ncaamb-300-62-2026-12-20": "UCI 72 - HAW 70 (Final)",
-      "ncaamb-113-2660-2026-12-21": "MBOS 51 - MASS 105 (Final)"
+      "ncaamb-113-2660-2026-12-21": "MBOS 51 - MASS 105 (Final)",
+      "ncaamb-108942-2430-2026-12-21": "CU 61 - UNCG 97 (Final)",
+      "ncaamb-2648-2737-2026-12-21": "TOCC 58 - WIN 105 (Final)",
+      "ncaamb-2443-2916-2026-12-21": "NOLA 62 - UIW 68 (Final)"
     },
     "ncaawb": {
       "ncaawb-325-331-2026-12-20": "CLE 39 - EWU 54 (Final)",
@@ -167,7 +170,11 @@
       "ncaawb-2514-2561-2026-12-21": "QUIN 88 - SIE 61 (Final)",
       "ncaawb-218-2449-2026-12-21": "TEM 67 - NDSU 63 (Final)",
       "ncaawb-119-56-2026-12-21": "TOW 69 - STET 61 (Final)",
-      "ncaawb-2529-2612-2026-12-21": "SPU 40 - SHU 47 (Final)"
+      "ncaawb-2529-2612-2026-12-21": "SPU 40 - SHU 47 (Final)",
+      "ncaawb-130-2174-2026-12-21": "DETM 44 - MICH 81 (Final)",
+      "ncaawb-2515-259-2026-12-21": "RAD 46 - VT 89 (Final)",
+      "ncaawb-112102-2717-2026-12-21": "CCSC 37 - WCU 86 (Final)",
+      "ncaawb-2378-44-2026-12-21": "AMER 57 - UMBC 66 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -179,7 +186,9 @@
     },
     "champions-league": {},
     "europa-league": {},
-    "ncaaf": {},
+    "ncaaf": {
+      "ncaaf-2026-2393-2026-12-21": "APP 45 - MTSU 10 (Final)"
+    },
     "ncaab": {},
     "ncaasoftball": {},
     "lacrosse": {},
