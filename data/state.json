@@ -34,7 +34,8 @@
       "nfl-1-28-2026-12-20": "ATL 22 - WSH 21 (Final)",
       "nfl-18-27-2026-12-20": "NO 32 - TB 20 (Final)",
       "nfl-30-34-2026-12-20": "JAX 16 - HOU 10 (Final)",
-      "nfl-23-33-2026-12-20": "BAL 13 - PIT 13 (Final)"
+      "nfl-23-33-2026-12-20": "BAL 13 - PIT 13 (Final)",
+      "nfl-20-22-2026-12-20": "NYJ 35 - ARI 14 (Final)"
     },
     "ncaamb": {
       "ncaamb-179-2385-2026-12-19": "MERC 67 - SBU 64 (Final)",
@@ -152,7 +153,9 @@
       "ncaamb-158-161-2026-12-20": "FDU 57 - NEB 99 (Final)",
       "ncaamb-2368-2633-2026-12-20": "MRST 33 - TENN 62 (Final)",
       "ncaamb-2065-249-2026-12-20": "BCU 66 - UNT 62 (Final)",
-      "ncaamb-108-94-2026-12-20": "NKU 66 - HARV 58 (Final)"
+      "ncaamb-108-94-2026-12-20": "NKU 66 - HARV 58 (Final)",
+      "ncaamb-2483-2502-2026-12-20": "PRST 76 - ORE 86 (Final)",
+      "ncaamb-2239-3101-2026-12-20": "UTU 74 - CSUF 96 (Final)"
     },
     "ncaawb": {
       "ncaawb-2130-325-2026-12-19": "CLE 65 - CHST 58 (Final)",
@@ -299,7 +302,9 @@
       "ncaawb-2351-47-2026-12-20": "HOW 63 - LMU 66 (Final)",
       "ncaawb-21-85-2026-12-20": "SDSU 67 - IUIN 56 (Final)",
       "ncaawb-2567-2636-2026-12-20": "UTSA 46 - SMU 36 (Final)",
-      "ncaawb-161-2325-2026-12-20": "LAS 52 - FDU 38 (Final)"
+      "ncaawb-161-2325-2026-12-20": "LAS 52 - FDU 38 (Final)",
+      "ncaawb-2502-264-2026-12-20": "PRST 36 - WASH 91 (Final)",
+      "ncaawb-278-357-2026-12-20": "AMCC 53 - FRES 78 (Final)"
     },
     "mls": {},
     "nwsl": {},
