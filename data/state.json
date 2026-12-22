@@ -108,7 +108,10 @@
       "ncaamb-242-2640-2026-12-22": "TXSO 83 - RICE 79 (Final)",
       "ncaamb-2197-3107-2026-12-22": "EAWE 42 - EIU 112 (Final)",
       "ncaamb-147-2465-2026-12-22": "NWWA 50 - MTST 115 (Final)",
-      "ncaamb-134743-2239-2026-12-22": "GRCU 44 - CSUF 108 (Final)"
+      "ncaamb-134743-2239-2026-12-22": "GRCU 44 - CSUF 108 (Final)",
+      "ncaamb-2154-256-2026-12-22": "COPP 57 - JMU 70 (Final)",
+      "ncaamb-2296-2348-2026-12-22": "JKST 52 - LT 65 (Final)",
+      "ncaamb-155-38-2026-12-22": "UND 58 - COLO 106 (Final)"
     },
     "ncaawb": {
       "ncaawb-2066-2598-2026-12-21": "BING 90 - SFPA 19 (Final)",
@@ -188,7 +191,10 @@
       "ncaawb-195-2166-2026-12-22": "DAV 73 - OHIO 76 (Final)",
       "ncaawb-2565-2595-2026-12-22": "SFIL 44 - SIUE 90 (Final)",
       "ncaawb-2057-71-2026-12-22": "BRAD 58 - BEL 55 (Final)",
-      "ncaawb-2046-2623-2026-12-22": "APSU 52 - MOST 79 (Final)"
+      "ncaawb-2046-2623-2026-12-22": "APSU 52 - MOST 79 (Final)",
+      "ncaawb-2458-249-2026-12-22": "UNT 51 - UNCO 63 (Final)",
+      "ncaawb-2172-2751-2026-12-22": "WYO 58 - DEN 90 (Final)",
+      "ncaawb-25-253-2026-12-22": "SUU 61 - CAL 90 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -199,7 +205,8 @@
     "europa-league": {},
     "ncaaf": {
       "ncaaf-2026-2393-2026-12-21": "APP 45 - MTSU 10 (Final)",
-      "ncaaf-2711-326-2026-12-21": "WMU 17 - TXST 65 (Final)"
+      "ncaaf-2711-326-2026-12-21": "WMU 17 - TXST 65 (Final)",
+      "ncaaf-193-48-2026-12-22": "DEL 9 - M-OH 28 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
