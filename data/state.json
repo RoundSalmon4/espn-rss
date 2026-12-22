@@ -28,7 +28,8 @@
       "nhl-25-6-2026-12-20": "ANA 2 - EDM 3 (Final)",
       "nhl-124292-17-2026-12-20": "SEA 4 - COL 5 (Final)",
       "nhl-21-23-2026-12-21": "WSH 3 - TOR 0 (Final)",
-      "nhl-15-29-2026-12-21": "CBJ 4 - PHI 3 (Final)"
+      "nhl-15-29-2026-12-21": "CBJ 4 - PHI 3 (Final)",
+      "nhl-19-26-2026-12-21": "STL 7 - FLA 5 (Final)"
     },
     "nfl": {
       "nfl-15-9-2026-12-20": "MIA 7 - GB 28 (Final)",
@@ -127,7 +128,11 @@
       "ncaamb-2492-2514-2026-12-21": "QUIN 63 - PEPP 88 (Final)",
       "ncaamb-172-2405-2026-12-21": "COR 66 - MONM 70 (Final)",
       "ncaamb-2460-71-2026-12-21": "BRAD 66 - UNI 69 (Final)",
-      "ncaamb-2511-2698-2026-12-21": "QUC 92 - WGA 98 (Final)"
+      "ncaamb-2511-2698-2026-12-21": "QUC 92 - WGA 98 (Final)",
+      "ncaamb-134850-88-2026-12-21": "WSUL 62 - USI 107 (Final)",
+      "ncaamb-2453-2697-2026-12-21": "UWF 77 - UNA 87 (Final)",
+      "ncaamb-2377-2837-2026-12-21": "MCN 78 - ETAM 69 (Final)",
+      "ncaamb-2466-2545-2026-12-21": "SELA 55 - NWST 81 (Final)"
     },
     "ncaawb": {
       "ncaawb-325-331-2026-12-20": "CLE 39 - EWU 54 (Final)",
@@ -260,7 +265,9 @@
       "ncaawb-2368-314-2026-12-21": "IONA 61 - MRST 46 (Final)",
       "ncaawb-2217-2771-2026-12-21": "MRMK 59 - FAIR 117 (Final)",
       "ncaawb-2453-2697-2026-12-21": "UNA 60 - UWF 41 (Final)",
-      "ncaawb-189-2870-2026-12-21": "BGSU 79 - PFW 70 (Final)"
+      "ncaawb-189-2870-2026-12-21": "BGSU 79 - PFW 70 (Final)",
+      "ncaawb-2348-3079-2026-12-21": "CNTB 37 - LT 93 (Final)",
+      "ncaawb-2320-2466-2026-12-21": "NWST 68 - LAM 71 (Final)"
     },
     "mls": {},
     "nwsl": {},
