@@ -11,7 +11,8 @@
       "nba-16-21-2026-12-21": "PHX 119 - MIN 113 (Final)",
       "nba-11-13-2026-12-21": "IND 108 - LAL 109 (Final)",
       "nba-12-7-2026-12-21": "DEN 126 - LAC 88 (Final)",
-      "nba-27-28-2026-12-22": "TOR 102 - WSH 109 (Final)"
+      "nba-27-28-2026-12-22": "TOR 102 - WSH 109 (Final)",
+      "nba-25-8-2026-12-22": "DET 127 - OKC 117 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -26,7 +27,9 @@
       "nhl-21-5-2026-12-22": "TOR 3 - DET 6 (Final)",
       "nhl-1-12-2026-12-22": "BOS 2 - NYI 5 (Final)",
       "nhl-11-13-2026-12-22": "NJ 2 - NYR 3 (Final)",
-      "nhl-19-20-2026-12-22": "STL 2 - TB 1 (Final)"
+      "nhl-19-20-2026-12-22": "STL 2 - TB 1 (Final)",
+      "nhl-3-9-2026-12-22": "CGY 2 - DAL 5 (Final)",
+      "nhl-30-8-2026-12-22": "LA 9 - MIN 3 (Final)"
     },
     "nfl": {
       "nfl-12-17-2026-12-21": "NE 23 - KC 20 (Final)"
@@ -163,7 +166,14 @@
       "ncaamb-198-3079-2026-12-22": "CNTB 57 - ORU 105 (Final)",
       "ncaamb-142-2130-2026-12-22": "CHST 48 - MIZ 71 (Final)",
       "ncaamb-2253-2378-2026-12-22": "UMBC 54 - GCU 94 (Final)",
-      "ncaamb-2099-305-2026-12-22": "CAN 44 - DEP 81 (Final)"
+      "ncaamb-2099-305-2026-12-22": "CAN 44 - DEP 81 (Final)",
+      "ncaamb-275-2870-2026-12-22": "PFW 40 - WIS 71 (Final)",
+      "ncaamb-24-2900-2026-12-22": "STMN 59 - STAN 72 (Final)",
+      "ncaamb-2277-2628-2026-12-22": "HCU 79 - TCU 99 (Final)",
+      "ncaamb-2031-235-2026-12-22": "LR 67 - MEM 102 (Final)",
+      "ncaamb-2032-3168-2026-12-22": "CRC 50 - ARST 101 (Final)",
+      "ncaamb-2-2329-2026-12-22": "LEH 59 - AUB 90 (Final)",
+      "ncaamb-201-2567-2026-12-22": "OU 51 - SMU 73 (Final)"
     },
     "ncaawb": {
       "ncaawb-2066-2598-2026-12-21": "BING 90 - SFPA 19 (Final)",
