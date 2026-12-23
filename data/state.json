@@ -126,7 +126,12 @@
       "ncaamb-2305-282-2026-12-22": "INST 61 - KU 91 (Final)",
       "ncaamb-2429-2448-2026-12-22": "NCAT 70 - CLT 89 (Final)",
       "ncaamb-111-25-2026-12-22": "NE 57 - CAL 73 (Final)",
-      "ncaamb-2351-2751-2026-12-22": "WYO 67 - LMU 71 (Final)"
+      "ncaamb-2351-2751-2026-12-22": "WYO 67 - LMU 71 (Final)",
+      "ncaamb-2182-2450-2026-12-22": "NORF 73 - DREX 77 (Final)",
+      "ncaamb-309-99-2026-12-22": "UL 66 - LSU 83 (Final)",
+      "ncaamb-112358-21-2026-12-22": "LIU 49 - SDSU 86 (Final)",
+      "ncaamb-219-44-2026-12-22": "AMER 57 - PENN 73 (Final)",
+      "ncaamb-2717-2747-2026-12-22": "WCU 84 - WOF 72 (Final)"
     },
     "ncaawb": {
       "ncaawb-2066-2598-2026-12-21": "BING 90 - SFPA 19 (Final)",
@@ -215,7 +220,8 @@
       "ncaawb-2608-68-2026-12-22": "SMC 71 - BOIS 87 (Final)",
       "ncaawb-279-357-2026-12-22": "AMCC 47 - PAC 72 (Final)",
       "ncaawb-2351-2440-2026-12-22": "LMU 71 - NEV 76 (Final)",
-      "ncaawb-2032-88-2026-12-22": "USI 70 - ARST 58 (Final)"
+      "ncaawb-2032-88-2026-12-22": "USI 70 - ARST 58 (Final)",
+      "ncaawb-156-2086-2026-12-22": "BTLR 78 - CREI 71 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -227,7 +233,8 @@
     "ncaaf": {
       "ncaaf-2026-2393-2026-12-21": "APP 45 - MTSU 10 (Final)",
       "ncaaf-2711-326-2026-12-21": "WMU 17 - TXST 65 (Final)",
-      "ncaaf-193-48-2026-12-22": "DEL 9 - M-OH 28 (Final)"
+      "ncaaf-193-48-2026-12-22": "DEL 9 - M-OH 28 (Final)",
+      "ncaaf-2649-290-2026-12-22": "TOL 13 - GASO 21 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
