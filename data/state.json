@@ -20,7 +20,9 @@
     "wnba": {},
     "mlb": {},
     "nhl": {},
-    "nfl": {},
+    "nfl": {
+      "nfl-21-34-2026-12-24": "HOU 17 - PHI 13 (Final)"
+    },
     "ncaamb": {
       "ncaamb-2681-2885-2026-12-23": "NJIT 69 - WAG 71 (Final)",
       "ncaamb-195-2523-2026-12-23": "OHIO 92 - RMU 74 (Final)",
