@@ -19,7 +19,9 @@
     "ncaawb": {},
     "mls": {},
     "nwsl": {},
-    "premier-league": {},
+    "premier-league": {
+      "premier-league-357-362-2026-12-26": "LEE 0 - AVL 2 (Final)"
+    },
     "champions-league": {},
     "europa-league": {},
     "ncaaf": {},
@@ -36,7 +38,10 @@
     "nascar": {},
     "pga": {},
     "lpga": {},
-    "efl-championship": {},
+    "efl-championship": {
+      "efl-championship-358-379-2026-12-26": "BUR 1 - BOL 2 (Final)",
+      "efl-championship-369-398-2026-12-26": "MID 0 - SHU 1 (Final)"
+    },
     "la-liga": {},
     "bundesliga": {},
     "serie-a": {},
