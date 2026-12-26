@@ -10,7 +10,6 @@
     "mlb": {},
     "nhl": {},
     "nfl": {
-      "nfl-21-34-2026-12-24": "HOU 17 - PHI 13 (Final)",
       "nfl-3-9-2026-12-25": "GB 19 - CHI 21 (Final)",
       "nfl-2-7-2026-12-25": "BUF 24 - DEN 20 (Final)",
       "nfl-14-26-2026-12-25": "LAR 13 - SEA 20 (Final)"
@@ -22,10 +21,7 @@
     "premier-league": {},
     "champions-league": {},
     "europa-league": {},
-    "ncaaf": {
-      "ncaaf-2655-2751-2026-12-24": "WYO 34 - TULN 26 (Final)",
-      "ncaaf-21-2439-2026-12-24": "SDSU 25 - UNLV 47 (Final)"
-    },
+    "ncaaf": {},
     "ncaab": {},
     "ncaasoftball": {},
     "lacrosse": {},
@@ -47,7 +43,6 @@
     "ncaah": {},
     "ncaawh": {},
     "nbl": {
-      "nbl-1-7-2026-12-24": "PER 96 - ADL 103 (Final)",
       "nbl-4-9-2026-12-25": "HWK 98 - SYD 97 (Final)"
     },
     "cfl": {},
