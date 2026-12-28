@@ -1,14 +1,6 @@
 {
   "published": {
     "nba": {
-      "nba-22-27-2026-12-26": "POR 113 - WSH 123 (Final)",
-      "nba-1-30-2026-12-26": "CHA 111 - ATL 107 (Final)",
-      "nba-11-26-2026-12-26": "IND 118 - UTAH 114 (Final)",
-      "nba-17-3-2026-12-26": "NO 110 - BKN 113 (Final)",
-      "nba-19-28-2026-12-26": "TOR 84 - ORL 94 (Final)",
-      "nba-4-8-2026-12-26": "DET 115 - CHI 106 (Final)",
-      "nba-21-6-2026-12-26": "PHX 109 - DAL 117 (Final)",
-      "nba-12-29-2026-12-26": "MEM 122 - LAC 100 (Final)",
       "nba-10-25-2026-12-27": "OKC 119 - HOU 102 (Final)",
       "nba-27-5-2026-12-27": "WSH 104 - CLE 123 (Final)",
       "nba-15-19-2026-12-27": "MIL 92 - ORL 113 (Final)",
@@ -25,17 +17,6 @@
     "wnba": {},
     "mlb": {},
     "nhl": {
-      "nhl-20-26-2026-12-26": "TB 1 - FLA 4 (Final)",
-      "nhl-11-2-2026-12-26": "NJ 1 - BUF 5 (Final)",
-      "nhl-1-12-2026-12-26": "NYI 2 - BOS 5 (Final)",
-      "nhl-16-7-2026-12-26": "PIT 2 - CAR 8 (Final)",
-      "nhl-27-5-2026-12-26": "DET 1 - NSH 3 (Final)",
-      "nhl-28-30-2026-12-26": "WPG 3 - MIN 2 (Final)",
-      "nhl-10-21-2026-12-26": "TOR 2 - MTL 3 (Final)",
-      "nhl-23-29-2026-12-26": "CBJ 4 - WSH 6 (Final)",
-      "nhl-22-3-2026-12-26": "VAN 1 - CGY 2 (Final)",
-      "nhl-129764-8-2026-12-26": "UTA 0 - LA 4 (Final)",
-      "nhl-18-37-2026-12-26": "VGK 3 - SJ 4 (Final)",
       "nhl-15-4-2026-12-27": "PHI 1 - CHI 3 (Final)",
       "nhl-13-19-2026-12-27": "NYR 4 - STL 2 (Final)",
       "nhl-29-6-2026-12-27": "EDM 4 - CBJ 3 (Final)",
@@ -45,8 +26,6 @@
       "nhl-17-25-2026-12-27": "COL 3 - ANA 4 (Final)"
     },
     "nfl": {
-      "nfl-11-4-2026-12-26": "CIN 41 - IND 23 (Final)",
-      "nfl-16-28-2026-12-26": "WSH 17 - MIN 10 (Final)",
       "nfl-17-20-2026-12-27": "NE 0 - NYJ 34 (Final)",
       "nfl-1-27-2026-12-27": "TB 26 - ATL 9 (Final)",
       "nfl-15-24-2026-12-27": "LAC 22 - MIA 20 (Final)",
@@ -70,26 +49,13 @@
     "mls": {},
     "nwsl": {},
     "premier-league": {
-      "premier-league-357-362-2026-12-26": "LEE 0 - AVL 2 (Final)",
-      "premier-league-366-368-2026-12-26": "SUN 2 - EVE 0 (Final)",
-      "premier-league-331-370-2026-12-26": "BHA 4 - FUL 0 (Final)",
-      "premier-league-337-373-2026-12-26": "BRE 0 - IPS 0 (Final)",
-      "premier-league-349-367-2026-12-26": "BOU 0 - TOT 1 (Final)",
-      "premier-league-306-364-2026-12-26": "LIV 1 - HUL 1 (Final)",
-      "premier-league-361-382-2026-12-26": "MNC 2 - NEW 1 (Final)",
       "premier-league-363-388-2026-12-27": "CHE 3 - COV 1 (Final)",
       "premier-league-360-393-2026-12-27": "NFO 0 - MAN 2 (Final)",
       "premier-league-359-384-2026-12-27": "ARS 1 - CRY 1 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
-    "ncaaf": {
-      "ncaaf-258-77-2026-12-26": "UVA 14 - NU 20 (Final)",
-      "ncaaf-221-256-2026-12-26": "JMU 31 - PITT 17 (Final)",
-      "ncaaf-153-356-2026-12-26": "ILL 35 - UNC 14 (Final)",
-      "ncaaf-2117-276-2026-12-26": "MRSH 41 - CMU 24 (Final)",
-      "ncaaf-135-2116-2026-12-26": "MINN 3 - UCF 24 (Final)"
-    },
+    "ncaaf": {},
     "ncaab": {},
     "ncaasoftball": {},
     "lacrosse": {},
@@ -103,20 +69,7 @@
     "nascar": {},
     "pga": {},
     "lpga": {},
-    "efl-championship": {
-      "efl-championship-358-379-2026-12-26": "BUR 1 - BOL 2 (Final)",
-      "efl-championship-369-398-2026-12-26": "MID 0 - SHU 1 (Final)",
-      "efl-championship-365-392-2026-12-26": "BIR 2 - BLK 0 (Final)",
-      "efl-championship-347-391-2026-12-26": "MIL 1 - CAR 0 (Final)",
-      "efl-championship-372-376-2026-12-26": "SOU 1 - CHA 2 (Final)",
-      "efl-championship-314-383-2026-12-26": "WBA 0 - LCN 0 (Final)",
-      "efl-championship-385-395-2026-12-26": "WAT 4 - POR 4 (Final)",
-      "efl-championship-374-394-2026-12-26": "DER 1 - PNE 1 (Final)",
-      "efl-championship-333-334-2026-12-26": "BRC 1 - QPR 1 (Final)",
-      "efl-championship-336-352-2026-12-26": "WXM 2 - STK 1 (Final)",
-      "efl-championship-371-381-2026-12-26": "NOR 1 - WHU 1 (Final)",
-      "efl-championship-318-380-2026-12-26": "SWA 2 - WOL 2 (Final)"
-    },
+    "efl-championship": {},
     "la-liga": {},
     "bundesliga": {},
     "serie-a": {},
@@ -124,8 +77,6 @@
     "ncaah": {},
     "ncaawh": {},
     "nbl": {
-      "nbl-10-8-2026-12-26": "PNX 98 - TAS 92 (Final)",
-      "nbl-4-6-2026-12-26": "NZL 94 - HWK 105 (Final)",
       "nbl-2-3-2026-12-27": "CNS 88 - BRI 104 (Final)"
     },
     "cfl": {},
