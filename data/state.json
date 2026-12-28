@@ -64,7 +64,8 @@
       "ncaawb-232-259-2026-12-28": "COFC 52 - VT 88 (Final)",
       "ncaawb-2415-295-2026-12-28": "MORG 53 - ODU 69 (Final)",
       "ncaawb-2309-96-2026-12-28": "KENT 42 - UK 81 (Final)",
-      "ncaawb-2182-2885-2026-12-28": "NJIT 47 - DREX 69 (Final)"
+      "ncaawb-2182-2885-2026-12-28": "NJIT 47 - DREX 69 (Final)",
+      "ncaawb-290-61-2026-12-28": "GASO 44 - UGA 82 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -96,7 +97,9 @@
     "bundesliga": {},
     "serie-a": {},
     "ligue-1": {},
-    "ncaah": {},
+    "ncaah": {
+      "ncaah-2222-2779-2026-12-28": "FRST 3 - USL 1 (Final)"
+    },
     "ncaawh": {},
     "nbl": {
       "nbl-2-3-2026-12-27": "CNS 88 - BRI 104 (Final)"
