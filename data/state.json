@@ -49,7 +49,9 @@
       "ncaamb-526-53-2026-12-28": "FIT 55 - FGCU 78 (Final)",
       "ncaamb-123362-294-2026-12-28": "UFTL 60 - JAX 102 (Final)",
       "ncaamb-128531-179-2026-12-28": "RWC 41 - SBU 88 (Final)",
-      "ncaamb-128256-2755-2026-12-28": "CBS 70 - GRAM 77 (Final)"
+      "ncaamb-128256-2755-2026-12-28": "CBS 70 - GRAM 77 (Final)",
+      "ncaamb-2573-2582-2026-12-28": "SUNO 67 - SOU 89 (Final)",
+      "ncaamb-2737-571-2026-12-28": "MRRS 84 - WIN 104 (Final)"
     },
     "ncaawb": {
       "ncaawb-145-2400-2026-12-27": "MVSU 51 - MISS 94 (Final)",
@@ -73,7 +75,9 @@
     },
     "champions-league": {},
     "europa-league": {},
-    "ncaaf": {},
+    "ncaaf": {
+      "ncaaf-259-349-2026-12-28": "ARMY 34 - VT 18 (Final)"
+    },
     "ncaab": {},
     "ncaasoftball": {},
     "lacrosse": {},
