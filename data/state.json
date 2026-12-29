@@ -108,7 +108,10 @@
     },
     "mls": {},
     "nwsl": {},
-    "premier-league": {},
+    "premier-league": {
+      "premier-league-306-357-2026-12-29": "LEE 5 - HUL 0 (Final)",
+      "premier-league-331-367-2026-12-29": "BHA 1 - TOT 1 (Final)"
+    },
     "champions-league": {},
     "europa-league": {},
     "ncaaf": {
