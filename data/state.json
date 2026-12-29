@@ -1,18 +1,6 @@
 {
   "published": {
     "nba": {
-      "nba-10-25-2026-12-27": "OKC 119 - HOU 102 (Final)",
-      "nba-27-5-2026-12-27": "WSH 104 - CLE 123 (Final)",
-      "nba-15-19-2026-12-27": "MIL 92 - ORL 113 (Final)",
-      "nba-14-30-2026-12-27": "CHA 129 - MIA 123 (Final)",
-      "nba-17-18-2026-12-27": "BKN 106 - NY 115 (Final)",
-      "nba-23-26-2026-12-27": "UTAH 122 - SAC 117 (Final)",
-      "nba-1-24-2026-12-27": "ATL 96 - SA 132 (Final)",
-      "nba-22-8-2026-12-27": "POR 97 - DET 104 (Final)",
-      "nba-11-7-2026-12-27": "IND 102 - DEN 125 (Final)",
-      "nba-16-9-2026-12-27": "MIN 104 - GS 105 (Final)",
-      "nba-12-20-2026-12-27": "PHI 119 - LAC 117 (Final)",
-      "nba-13-29-2026-12-27": "MEM 98 - LAL 110 (Final)",
       "nba-28-3-2026-12-28": "NO 95 - TOR 108 (Final)",
       "nba-2-5-2026-12-28": "CLE 120 - BOS 134 (Final)",
       "nba-21-9-2026-12-28": "GS 107 - PHX 110 (Final)"
@@ -20,13 +8,6 @@
     "wnba": {},
     "mlb": {},
     "nhl": {
-      "nhl-15-4-2026-12-27": "PHI 1 - CHI 3 (Final)",
-      "nhl-13-19-2026-12-27": "NYR 4 - STL 2 (Final)",
-      "nhl-29-6-2026-12-27": "EDM 4 - CBJ 3 (Final)",
-      "nhl-10-9-2026-12-27": "DAL 2 - MTL 3 (Final)",
-      "nhl-1-11-2026-12-27": "BOS 4 - NJ 1 (Final)",
-      "nhl-12-14-2026-12-27": "OTT 1 - NYI 2 (Final)",
-      "nhl-17-25-2026-12-27": "COL 3 - ANA 4 (Final)",
       "nhl-30-37-2026-12-28": "VGK 3 - MIN 4 (Final)",
       "nhl-23-6-2026-12-28": "EDM 2 - WSH 4 (Final)",
       "nhl-20-7-2026-12-28": "TB 2 - CAR 6 (Final)",
@@ -35,22 +16,9 @@
       "nhl-18-28-2026-12-28": "SJ 5 - WPG 0 (Final)"
     },
     "nfl": {
-      "nfl-17-20-2026-12-27": "NE 0 - NYJ 34 (Final)",
-      "nfl-1-27-2026-12-27": "TB 26 - ATL 9 (Final)",
-      "nfl-15-24-2026-12-27": "LAC 22 - MIA 20 (Final)",
-      "nfl-18-22-2026-12-27": "ARI 16 - NO 41 (Final)",
-      "nfl-23-29-2026-12-27": "CAR 16 - PIT 6 (Final)",
-      "nfl-33-5-2026-12-27": "CLE 20 - BAL 23 (Final)",
-      "nfl-10-13-2026-12-27": "TEN 10 - LV 16 (Final)",
-      "nfl-12-25-2026-12-27": "SF 9 - KC 20 (Final)",
-      "nfl-30-6-2026-12-27": "JAX 30 - DAL 24 (Final)",
       "nfl-19-8-2026-12-28": "NYG 10 - DET 17 (Final)"
     },
     "ncaamb": {
-      "ncaamb-128438-2184-2026-12-27": "CLRY 77 - DUQ 100 (Final)",
-      "ncaamb-139-2880-2026-12-27": "MOBU 62 - SLU 104 (Final)",
-      "ncaamb-2534-3158-2026-12-27": "OLLU 70 - SHSU 94 (Final)",
-      "ncaamb-14632-2244-2026-12-27": "MCD 33 - GMU 93 (Final)",
       "ncaamb-2182-429-2026-12-28": "CAIR 48 - DREX 121 (Final)",
       "ncaamb-161-2879-2026-12-28": "MNHV 46 - FDU 89 (Final)",
       "ncaamb-2226-606-2026-12-28": "STFL 61 - FAU 109 (Final)",
@@ -87,8 +55,6 @@
       "ncaamb-302-594-2026-12-28": "PUC 49 - UCD 103 (Final)"
     },
     "ncaawb": {
-      "ncaawb-145-2400-2026-12-27": "MVSU 51 - MISS 94 (Final)",
-      "ncaawb-2016-99-2026-12-27": "ALCN 37 - LSU 125 (Final)",
       "ncaawb-2040-2698-2026-12-28": "AUM 51 - WGA 81 (Final)",
       "ncaawb-189-278-2026-12-28": "FRES 64 - BGSU 59 (Final)",
       "ncaawb-2252-85-2026-12-28": "GRCE 26 - IUIN 69 (Final)",
@@ -119,15 +85,12 @@
       "ncaawb-250-2697-2026-12-28": "UTA 56 - UWF 68 (Final)",
       "ncaawb-2433-8-2026-12-28": "ULM 66 - ARK 93 (Final)",
       "ncaawb-108-251-2026-12-28": "HARV 60 - TEX 76 (Final)",
-      "ncaawb-153-350-2026-12-28": "UNCW 53 - UNC 96 (Final)"
+      "ncaawb-153-350-2026-12-28": "UNCW 53 - UNC 96 (Final)",
+      "ncaawb-2541-2957-2026-12-28": "DMCA 36 - SCU 101 (Final)"
     },
     "mls": {},
     "nwsl": {},
-    "premier-league": {
-      "premier-league-363-388-2026-12-27": "CHE 3 - COV 1 (Final)",
-      "premier-league-360-393-2026-12-27": "NFO 0 - MAN 2 (Final)",
-      "premier-league-359-384-2026-12-27": "ARS 1 - CRY 1 (Final)"
-    },
+    "premier-league": {},
     "champions-league": {},
     "europa-league": {},
     "ncaaf": {
@@ -157,9 +120,7 @@
       "ncaah-110133-349-2026-12-28": "ARMY 1 - LIU 4 (Final)"
     },
     "ncaawh": {},
-    "nbl": {
-      "nbl-2-3-2026-12-27": "CNS 88 - BRI 104 (Final)"
-    },
+    "nbl": {},
     "cfl": {},
     "eur": {}
   }
