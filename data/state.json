@@ -64,7 +64,8 @@
       "ncaamb-111179-48-2026-12-29": "GCTU 56 - DEL 77 (Final)",
       "ncaamb-197-2277-2026-12-29": "HCU 52 - OKST 87 (Final)",
       "ncaamb-2885-66786-2026-12-29": "STE 70 - NJIT 102 (Final)",
-      "ncaamb-159-284-2026-12-29": "STO 55 - DART 47 (Final)"
+      "ncaamb-159-284-2026-12-29": "STO 55 - DART 47 (Final)",
+      "ncaamb-131761-195-2026-12-29": "B&SO 63 - OHIO 109 (Final)"
     },
     "ncaawb": {
       "ncaawb-2040-2698-2026-12-28": "AUM 51 - WGA 81 (Final)",
@@ -109,7 +110,8 @@
       "ncaawb-116-2368-2026-12-29": "MSM 47 - MRST 57 (Final)",
       "ncaawb-109716-2169-2026-12-29": "NDMD 45 - DSU 75 (Final)",
       "ncaawb-2130-47-2026-12-29": "HOW 76 - CHST 69 (Final)",
-      "ncaawb-161-2854-2026-12-29": "BFC 35 - FDU 103 (Final)"
+      "ncaawb-161-2854-2026-12-29": "BFC 35 - FDU 103 (Final)",
+      "ncaawb-123546-2534-2026-12-29": "UNTD 48 - SHSU 92 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -137,7 +139,17 @@
     "pga": {},
     "lpga": {},
     "efl-championship": {
-      "efl-championship-352-365-2026-12-29": "BLK 1 - WXM 0 (Final)"
+      "efl-championship-352-365-2026-12-29": "BLK 1 - WXM 0 (Final)",
+      "efl-championship-333-336-2026-12-29": "STK 3 - BRC 0 (Final)",
+      "efl-championship-314-379-2026-12-29": "LCN 0 - BUR 1 (Final)",
+      "efl-championship-374-398-2026-12-29": "SHU 2 - DER 2 (Final)",
+      "efl-championship-358-369-2026-12-29": "BOL 2 - MID 3 (Final)",
+      "efl-championship-385-391-2026-12-29": "POR 2 - MIL 4 (Final)",
+      "efl-championship-372-381-2026-12-29": "CHA 0 - NOR 1 (Final)",
+      "efl-championship-318-334-2026-12-29": "QPR 2 - SWA 2 (Final)",
+      "efl-championship-380-395-2026-12-29": "WOL 0 - WAT 0 (Final)",
+      "efl-championship-383-394-2026-12-29": "PNE 6 - WBA 0 (Final)",
+      "efl-championship-347-392-2026-12-29": "CAR 4 - BIR 3 (Final)"
     },
     "la-liga": {},
     "bundesliga": {},
