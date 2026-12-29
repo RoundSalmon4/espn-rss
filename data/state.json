@@ -110,11 +110,12 @@
       "ncaawb-116-2368-2026-12-29": "MSM 47 - MRST 57 (Final)",
       "ncaawb-109716-2169-2026-12-29": "NDMD 45 - DSU 75 (Final)",
       "ncaawb-2130-47-2026-12-29": "HOW 76 - CHST 69 (Final)",
-      "ncaawb-161-2854-2026-12-29": "BFC 35 - FDU 103 (Final)",
+      "ncaawb-161-2854-2026-12-29": "BFC 34 - FDU 103 (Final)",
       "ncaawb-123546-2534-2026-12-29": "UNTD 48 - SHSU 92 (Final)",
       "ncaawb-275-30-2026-12-29": "USC 79 - WIS 55 (Final)",
       "ncaawb-2568-2640-2026-12-29": "SAR 55 - TXSO 84 (Final)",
-      "ncaawb-2674-282-2026-12-29": "INST 59 - VAL 76 (Final)"
+      "ncaawb-2674-282-2026-12-29": "INST 59 - VAL 76 (Final)",
+      "ncaawb-119-2379-2026-12-29": "UMES 47 - TOW 66 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -127,7 +128,8 @@
     "europa-league": {},
     "ncaaf": {
       "ncaaf-259-349-2026-12-28": "ARMY 34 - VT 18 (Final)",
-      "ncaaf-12-150-2026-12-28": "DUKE 14 - ARIZ 24 (Final)"
+      "ncaaf-12-150-2026-12-28": "DUKE 14 - ARIZ 24 (Final)",
+      "ncaaf-151-2579-2026-12-29": "ECU 27 - SC 35 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
@@ -162,7 +164,8 @@
     "ligue-1": {},
     "ncaah": {
       "ncaah-2222-2779-2026-12-28": "FRST 3 - USL 1 (Final)",
-      "ncaah-110133-349-2026-12-28": "ARMY 1 - LIU 4 (Final)"
+      "ncaah-110133-349-2026-12-28": "ARMY 1 - LIU 4 (Final)",
+      "ncaah-2779-349-2026-12-29": "ARMY 3 - USL 3 (Final)"
     },
     "ncaawh": {},
     "nbl": {
