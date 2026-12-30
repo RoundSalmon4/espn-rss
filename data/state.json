@@ -5,7 +5,9 @@
       "nba-2-5-2026-12-28": "CLE 120 - BOS 134 (Final)",
       "nba-21-9-2026-12-28": "GS 107 - PHX 110 (Final)",
       "nba-16-7-2026-12-28": "MIN 113 - DEN 101 (Final)",
-      "nba-19-30-2026-12-29": "ORL 79 - CHA 102 (Final)"
+      "nba-19-30-2026-12-29": "ORL 79 - CHA 102 (Final)",
+      "nba-1-4-2026-12-29": "CHI 111 - ATL 112 (Final)",
+      "nba-11-12-2026-12-29": "LAC 118 - IND 120 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -16,7 +18,10 @@
       "nhl-2-5-2026-12-28": "DET 6 - BUF 2 (Final)",
       "nhl-26-27-2026-12-28": "NSH 2 - FLA 3 (Final)",
       "nhl-18-28-2026-12-28": "SJ 5 - WPG 0 (Final)",
-      "nhl-22-8-2026-12-28": "LA 3 - VAN 2 (Final)"
+      "nhl-22-8-2026-12-28": "LA 3 - VAN 2 (Final)",
+      "nhl-10-29-2026-12-29": "CBJ 4 - MTL 3 (Final)",
+      "nhl-14-9-2026-12-29": "DAL 2 - OTT 5 (Final)",
+      "nhl-16-7-2026-12-29": "CAR 7 - PIT 4 (Final)"
     },
     "nfl": {
       "nfl-19-8-2026-12-28": "NYG 10 - DET 17 (Final)"
@@ -168,7 +173,10 @@
       "ncaawb-171-204-2026-12-29": "ORST 53 - COLU 71 (Final)",
       "ncaawb-2176-309-2026-12-29": "DLRD 50 - UL 82 (Final)",
       "ncaawb-231-2430-2026-12-29": "FUR 59 - UNCG 61 (Final)",
-      "ncaawb-2193-2635-2026-12-29": "TNTC 47 - ETSU 73 (Final)"
+      "ncaawb-2193-2635-2026-12-29": "TNTC 47 - ETSU 73 (Final)",
+      "ncaawb-2454-2627-2026-12-29": "TAR 64 - UNF 58 (Final)",
+      "ncaawb-2033-98-2026-12-29": "ARTE 71 - WKU 82 (Final)",
+      "ncaawb-2057-2287-2026-12-29": "BEL 76 - ILST 69 (Final)"
     },
     "mls": {},
     "nwsl": {},
