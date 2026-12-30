@@ -108,7 +108,11 @@
       "ncaamb-130-2649-2026-12-30": "TOL 61 - MICH 86 (Final)",
       "ncaamb-236-2717-2026-12-30": "UTC 72 - WCU 73 (Final)",
       "ncaamb-158-2441-2026-12-30": "NHVN 53 - NEB 93 (Final)",
-      "ncaamb-24-87-2026-12-30": "STAN 49 - ND 60 (Final)"
+      "ncaamb-24-87-2026-12-30": "STAN 49 - ND 60 (Final)",
+      "ncaamb-218-242-2026-12-30": "TEM 59 - RICE 60 (Final)",
+      "ncaamb-107-349-2026-12-30": "ARMY 75 - HC 56 (Final)",
+      "ncaamb-104-2352-2026-12-30": "BU 77 - L-MD 70 (Final)",
+      "ncaamb-2710-510-2026-12-30": "CUST 76 - WIU 104 (Final)"
     },
     "ncaawb": {
       "ncaawb-195-2980-2026-12-29": "OWU 59 - OHIO 79 (Final)",
@@ -160,14 +164,20 @@
       "ncaawb-2598-48-2026-12-30": "SFPA 13 - DEL 106 (Final)",
       "ncaawb-111998-2681-2026-12-30": "NYNP 51 - WAG 72 (Final)",
       "ncaawb-2330-2374-2026-12-30": "MWD 37 - LEM 102 (Final)",
-      "ncaawb-2329-44-2026-12-30": "AMER 38 - LEH 68 (Final)"
+      "ncaawb-2329-44-2026-12-30": "AMER 38 - LEH 68 (Final)",
+      "ncaawb-2083-2142-2026-12-30": "BUCK 72 - COLG 58 (Final)"
     },
     "mls": {},
     "nwsl": {},
     "premier-league": {
       "premier-league-306-357-2026-12-29": "LEE 5 - HUL 0 (Final)",
       "premier-league-331-367-2026-12-29": "BHA 1 - TOT 1 (Final)",
-      "premier-league-368-382-2026-12-29": "MNC 0 - EVE 0 (Final)"
+      "premier-league-368-382-2026-12-29": "MNC 0 - EVE 0 (Final)",
+      "premier-league-337-388-2026-12-30": "BRE 3 - COV 1 (Final)",
+      "premier-league-349-384-2026-12-30": "BOU 2 - CRY 0 (Final)",
+      "premier-league-359-370-2026-12-30": "ARS 2 - FUL 1 (Final)",
+      "premier-league-360-366-2026-12-30": "SUN 0 - MAN 2 (Final)",
+      "premier-league-361-393-2026-12-30": "NFO 2 - NEW 2 (Final)"
     },
     "champions-league": {},
     "europa-league": {},
