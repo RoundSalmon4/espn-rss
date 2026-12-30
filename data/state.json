@@ -9,7 +9,8 @@
       "nba-1-4-2026-12-29": "CHI 111 - ATL 112 (Final)",
       "nba-11-12-2026-12-29": "LAC 118 - IND 120 (Final)",
       "nba-24-29-2026-12-29": "SA 123 - MEM 104 (Final)",
-      "nba-15-25-2026-12-29": "MIL 104 - OKC 116 (Final)"
+      "nba-15-25-2026-12-29": "MIL 104 - OKC 116 (Final)",
+      "nba-14-6-2026-12-29": "MIA 99 - DAL 115 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -26,7 +27,8 @@
       "nhl-16-7-2026-12-29": "CAR 7 - PIT 4 (Final)",
       "nhl-13-5-2026-12-29": "DET 4 - NYR 5 (Final)",
       "nhl-20-27-2026-12-29": "NSH 5 - TB 4 (Final)",
-      "nhl-37-4-2026-12-29": "VGK 5 - CHI 2 (Final)"
+      "nhl-37-4-2026-12-29": "VGK 5 - CHI 2 (Final)",
+      "nhl-18-3-2026-12-29": "SJ 1 - CGY 5 (Final)"
     },
     "nfl": {
       "nfl-19-8-2026-12-28": "NYG 10 - DET 17 (Final)"
@@ -97,7 +99,7 @@
       "ncaamb-116-2368-2026-12-29": "MRST 66 - MSM 71 (Final)",
       "ncaamb-2547-356-2026-12-29": "SEA 76 - ILL 99 (Final)",
       "ncaamb-2450-2633-2026-12-29": "NORF 62 - TENN 80 (Final)",
-      "ncaamb-161-222-2026-12-29": "FDU 59 - VILL 76 (Final)",
+      "ncaamb-161-222-2026-12-29": "FDU 59 - VILL 78 (Final)",
       "ncaamb-2275-2404-2026-12-29": "MLLY 46 - HOF 103 (Final)",
       "ncaamb-224-2439-2026-12-29": "WUUT 62 - UNLV 88 (Final)",
       "ncaamb-2514-2520-2026-12-29": "QUIN 70 - RID 61 (Final)",
@@ -125,7 +127,11 @@
       "ncaamb-130183-2253-2026-12-29": "JUS 84 - GCU 114 (Final)",
       "ncaamb-2306-2437-2026-12-29": "OMA 59 - KSU 76 (Final)",
       "ncaamb-160-66-2026-12-29": "UNH 41 - ISU 97 (Final)",
-      "ncaamb-2172-38-2026-12-29": "DEN 66 - COLO 73 (Final)"
+      "ncaamb-2172-38-2026-12-29": "DEN 66 - COLO 73 (Final)",
+      "ncaamb-152-2390-2026-12-29": "NCSU 75 - MIA 85 (Final)",
+      "ncaamb-82-93-2026-12-29": "UIC 64 - MUR 102 (Final)",
+      "ncaamb-2-2415-2026-12-29": "MORG 56 - AUB 109 (Final)",
+      "ncaamb-2294-233-2026-12-29": "SDAK 45 - IOWA 72 (Final)"
     },
     "ncaawb": {
       "ncaawb-2040-2698-2026-12-28": "AUM 51 - WGA 81 (Final)",
