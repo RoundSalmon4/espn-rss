@@ -11,7 +11,8 @@
       "nba-20-23-2026-12-29": "PHI 128 - SAC 85 (Final)",
       "nba-10-13-2026-12-29": "HOU 113 - LAL 131 (Final)",
       "nba-3-8-2026-12-30": "NO 97 - DET 115 (Final)",
-      "nba-27-28-2026-12-30": "WSH 100 - TOR 113 (Final)"
+      "nba-27-28-2026-12-30": "WSH 100 - TOR 113 (Final)",
+      "nba-2-4-2026-12-30": "BOS 115 - CHI 100 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -28,7 +29,8 @@
       "nhl-124292-15-2026-12-29": "PHI 1 - SEA 3 (Final)",
       "nhl-21-25-2026-12-29": "TOR 5 - ANA 2 (Final)",
       "nhl-12-23-2026-12-30": "WSH 4 - NYI 2 (Final)",
-      "nhl-2-26-2026-12-30": "BUF 3 - FLA 4 (Final)"
+      "nhl-2-26-2026-12-30": "BUF 3 - FLA 4 (Final)",
+      "nhl-1-6-2026-12-30": "EDM 4 - BOS 1 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -145,7 +147,9 @@
       "ncaamb-139-2230-2026-12-30": "SLU 82 - FOR 91 (Final)",
       "ncaamb-2655-5-2026-12-30": "TULN 81 - UAB 80 (Final)",
       "ncaamb-2157-2535-2026-12-30": "COV 79 - SAM 108 (Final)",
-      "ncaamb-150-59-2026-12-30": "DUKE 80 - GT 60 (Final)"
+      "ncaamb-150-59-2026-12-30": "DUKE 80 - GT 60 (Final)",
+      "ncaamb-2010-2730-2026-12-30": "WILC 78 - AAMU 75 (Final)",
+      "ncaamb-275-36-2026-12-30": "CSU 61 - WIS 69 (Final)"
     },
     "ncaawb": {
       "ncaawb-195-2980-2026-12-29": "OWU 59 - OHIO 79 (Final)",
@@ -239,7 +243,8 @@
       "ncaawb-2628-66-2026-12-30": "TCU 75 - ISU 84 (Final)",
       "ncaawb-2437-573-2026-12-30": "MMU 58 - OMA 71 (Final)",
       "ncaawb-198-590-2026-12-30": "OKWU 43 - ORU 99 (Final)",
-      "ncaawb-2032-256-2026-12-30": "JMU 73 - ARST 65 (Final)"
+      "ncaawb-2032-256-2026-12-30": "JMU 73 - ARST 65 (Final)",
+      "ncaawb-38-9-2026-12-30": "ASU 70 - COLO 54 (Final)"
     },
     "mls": {},
     "nwsl": {},
