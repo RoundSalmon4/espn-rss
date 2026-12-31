@@ -106,7 +106,8 @@
       "ncaamb-290-309-2026-12-31": "UL 74 - GASO 77 (Final)",
       "ncaamb-2534-2623-2026-12-31": "MOST 76 - SHSU 70 (Final)",
       "ncaamb-2934-3084-2026-12-31": "CSUB 64 - UVU 77 (Final)",
-      "ncaamb-2464-2692-2026-12-31": "NAU 81 - WEB 67 (Final)"
+      "ncaamb-2464-2692-2026-12-31": "NAU 81 - WEB 67 (Final)",
+      "ncaamb-2000-2454-2026-12-31": "UNF 76 - ACU 69 (Final)"
     },
     "ncaawb": {
       "ncaawb-2168-2244-2026-12-30": "DAY 70 - GMU 57 (Final)",
@@ -204,7 +205,17 @@
       "ncaawb-202-235-2026-12-31": "MEM 73 - TLSA 58 (Final)",
       "ncaawb-2464-2692-2026-12-31": "WEB 94 - NAU 90 (Final)",
       "ncaawb-245-2633-2026-12-31": "TENN 96 - TA&M 75 (Final)",
-      "ncaawb-290-309-2026-12-31": "GASO 82 - UL 74 (Final)"
+      "ncaawb-290-309-2026-12-31": "GASO 82 - UL 74 (Final)",
+      "ncaawb-16-2463-2026-12-31": "SAC 80 - CSUN 78 (Final)",
+      "ncaawb-2320-2545-2026-12-31": "SELA 63 - LAM 65 (Final)",
+      "ncaawb-233-68-2026-12-31": "SDAK 67 - BOIS 76 (Final)",
+      "ncaawb-2492-2539-2026-12-31": "SF 76 - PEPP 71 (Final)",
+      "ncaawb-2172-2541-2026-12-31": "SCU 73 - DEN 82 (Final)",
+      "ncaawb-149-2458-2026-12-31": "MONT 48 - UNCO 64 (Final)",
+      "ncaawb-3101-70-2026-12-31": "IDHO 92 - UTU 64 (Final)",
+      "ncaawb-2198-2697-2026-12-31": "UWF 45 - EKU 69 (Final)",
+      "ncaawb-160-2803-2026-12-31": "BRY 53 - UNH 50 (Final)",
+      "ncaawb-142-344-2026-12-31": "MSST 81 - MIZ 69 (Final)"
     },
     "mls": {},
     "nwsl": {},
