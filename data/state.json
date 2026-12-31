@@ -142,7 +142,8 @@
       "ncaamb-2430-2643-2026-12-30": "CIT 69 - UNCG 77 (Final)",
       "ncaamb-139-2230-2026-12-30": "SLU 82 - FOR 91 (Final)",
       "ncaamb-2655-5-2026-12-30": "TULN 81 - UAB 80 (Final)",
-      "ncaamb-2157-2535-2026-12-30": "COV 79 - SAM 108 (Final)"
+      "ncaamb-2157-2535-2026-12-30": "COV 79 - SAM 108 (Final)",
+      "ncaamb-150-59-2026-12-30": "DUKE 80 - GT 60 (Final)"
     },
     "ncaawb": {
       "ncaawb-195-2980-2026-12-29": "OWU 59 - OHIO 79 (Final)",
@@ -228,7 +229,11 @@
       "ncaawb-12-197-2026-12-30": "ARIZ 74 - OKST 89 (Final)",
       "ncaawb-2181-71-2026-12-30": "DRKE 53 - BRAD 46 (Final)",
       "ncaawb-2653-276-2026-12-30": "MRSH 73 - TROY 80 (Final)",
-      "ncaawb-249-58-2026-12-30": "USF 81 - UNT 50 (Final)"
+      "ncaawb-249-58-2026-12-30": "USF 81 - UNT 50 (Final)",
+      "ncaawb-2226-2636-2026-12-30": "UTSA 59 - FAU 48 (Final)",
+      "ncaawb-2655-2724-2026-12-30": "WICH 48 - TULN 65 (Final)",
+      "ncaawb-139-2603-2026-12-30": "JOES 72 - SLU 57 (Final)",
+      "ncaawb-225-326-2026-12-30": "BRWN 56 - TXST 68 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -293,7 +298,8 @@
       "ncaah-127-2815-2026-12-29": "LIN 1 - MSU 3 (Final)",
       "ncaah-128-275-2026-12-29": "NMI 2 - WISC 1 (Final)",
       "ncaah-2392-2815-2026-12-30": "LIN 3 - MTU 3 (Final)",
-      "ncaah-128-9-2026-12-30": "NMI 0 - ASU 2 (Final)"
+      "ncaah-128-9-2026-12-30": "NMI 0 - ASU 2 (Final)",
+      "ncaah-127-2711-2026-12-30": "WMU 2 - MSU 3 (Final)"
     },
     "ncaawh": {},
     "nbl": {
