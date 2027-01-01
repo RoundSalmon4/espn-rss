@@ -12,7 +12,9 @@
       "nba-12-5-2026-12-31": "LAC 123 - CLE 135 (Final)",
       "nba-11-19-2026-12-31": "ORL 135 - IND 110 (Final)",
       "nba-16-7-2026-12-31": "DEN 123 - MIN 114 (Final)",
-      "nba-17-23-2026-12-31": "BKN 129 - SAC 105 (Final)"
+      "nba-17-23-2026-12-31": "BKN 129 - SAC 105 (Final)",
+      "nba-13-3-2026-12-31": "LAL 116 - NO 111 (Final)",
+      "nba-14-25-2026-12-31": "MIA 109 - OKC 114 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -27,7 +29,8 @@
       "nhl-10-20-2026-12-31": "MTL 4 - TB 1 (Final)",
       "nhl-23-29-2026-12-31": "WSH 8 - CBJ 3 (Final)",
       "nhl-19-37-2026-12-31": "STL 4 - VGK 2 (Final)",
-      "nhl-129764-17-2026-12-31": "COL 1 - UTA 2 (Final)"
+      "nhl-129764-17-2026-12-31": "COL 1 - UTA 2 (Final)",
+      "nhl-28-3-2026-12-31": "WPG 2 - CGY 5 (Final)"
     },
     "nfl": {},
     "ncaamb": {
@@ -124,7 +127,8 @@
       "ncaamb-338-98-2026-12-31": "WKU 65 - KENN 61 (Final)",
       "ncaamb-2226-2429-2026-12-31": "CLT 77 - FAU 82 (Final)",
       "ncaamb-2086-41-2026-12-31": "CONN 72 - BTLR 60 (Final)",
-      "ncaamb-172-2250-2026-12-31": "COR 66 - GONZ 112 (Final)"
+      "ncaamb-172-2250-2026-12-31": "COR 66 - GONZ 112 (Final)",
+      "ncaamb-249-2724-2026-12-31": "UNT 78 - WICH 80 (Final)"
     },
     "ncaawb": {
       "ncaawb-2168-2244-2026-12-30": "DAY 70 - GMU 57 (Final)",
@@ -253,7 +257,10 @@
       "ncaawb-2026-2572-2026-12-31": "APP 63 - USM 73 (Final)",
       "ncaawb-2348-324-2026-12-31": "CCU 43 - LT 48 (Final)",
       "ncaawb-2247-6-2026-12-31": "GAST 67 - USA 76 (Final)",
-      "ncaawb-150-258-2026-12-31": "DUKE 90 - UVA 88 (Final)"
+      "ncaawb-150-258-2026-12-31": "DUKE 90 - UVA 88 (Final)",
+      "ncaawb-145-201-2026-12-31": "OU 77 - MISS 85 (Final)",
+      "ncaawb-2934-3084-2026-12-31": "UVU 65 - CSUB 66 (Final)",
+      "ncaawb-253-331-2026-12-31": "EWU 68 - SUU 61 (Final)"
     },
     "mls": {},
     "nwsl": {},
