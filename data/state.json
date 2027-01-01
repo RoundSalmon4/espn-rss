@@ -14,7 +14,8 @@
       "nba-16-7-2026-12-31": "DEN 123 - MIN 114 (Final)",
       "nba-17-23-2026-12-31": "BKN 129 - SAC 105 (Final)",
       "nba-13-3-2026-12-31": "LAL 116 - NO 111 (Final)",
-      "nba-14-25-2026-12-31": "MIA 109 - OKC 114 (Final)"
+      "nba-14-25-2026-12-31": "MIA 109 - OKC 114 (Final)",
+      "nba-18-21-2026-12-31": "NY 102 - PHX 121 (Final)"
     },
     "wnba": {},
     "mlb": {},
@@ -32,7 +33,9 @@
       "nhl-129764-17-2026-12-31": "COL 1 - UTA 2 (Final)",
       "nhl-28-3-2026-12-31": "WPG 2 - CGY 5 (Final)"
     },
-    "nfl": {},
+    "nfl": {
+      "nfl-33-4-2026-12-31": "BAL 30 - CIN 37 (Final)"
+    },
     "ncaamb": {
       "ncaamb-130-2649-2026-12-30": "TOL 61 - MICH 86 (Final)",
       "ncaamb-236-2717-2026-12-30": "UTC 72 - WCU 73 (Final)",
