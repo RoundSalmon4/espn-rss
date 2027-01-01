@@ -172,7 +172,9 @@
     "nascar": {},
     "pga": {},
     "lpga": {},
-    "efl-championship": {},
+    "efl-championship": {
+      "efl-championship-380-391-2027-01-01": "WOL 0 - MIL 2 (Final)"
+    },
     "la-liga": {},
     "bundesliga": {},
     "serie-a": {},
