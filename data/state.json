@@ -109,7 +109,11 @@
       "ncaamb-2934-3084-2026-12-31": "CSUB 64 - UVU 77 (Final)",
       "ncaamb-2464-2692-2026-12-31": "NAU 81 - WEB 67 (Final)",
       "ncaamb-2000-2454-2026-12-31": "UNF 76 - ACU 69 (Final)",
-      "ncaamb-2197-2546-2026-12-31": "SEMO 88 - EIU 64 (Final)"
+      "ncaamb-2197-2546-2026-12-31": "SEMO 88 - EIU 64 (Final)",
+      "ncaamb-156-269-2026-12-31": "MARQ 81 - CREI 91 (Final)",
+      "ncaamb-253-331-2026-12-31": "SUU 84 - EWU 93 (Final)",
+      "ncaamb-109670-21-2026-12-31": "LPU 67 - SDSU 99 (Final)",
+      "ncaamb-2393-55-2026-12-31": "MTSU 61 - JXST 62 (Final)"
     },
     "ncaawb": {
       "ncaawb-2168-2244-2026-12-30": "DAY 70 - GMU 57 (Final)",
@@ -219,7 +223,13 @@
       "ncaawb-160-2803-2026-12-31": "BRY 53 - UNH 50 (Final)",
       "ncaawb-142-344-2026-12-31": "MSST 81 - MIZ 69 (Final)",
       "ncaawb-2239-28-2026-12-31": "CSUF 69 - UCSD 84 (Final)",
-      "ncaawb-2608-301-2026-12-31": "SMC 30 - USD 62 (Final)"
+      "ncaawb-2608-301-2026-12-31": "SMC 30 - USD 62 (Final)",
+      "ncaawb-25-87-2026-12-31": "CAL 75 - ND 83 (Final)",
+      "ncaawb-2752-41-2026-12-31": "CONN 94 - XAV 44 (Final)",
+      "ncaawb-299-300-2026-12-31": "LBSU 30 - UCI 64 (Final)",
+      "ncaawb-2540-2856-2026-12-31": "CBU 59 - UCSB 67 (Final)",
+      "ncaawb-2501-279-2026-12-31": "PORT 70 - PAC 49 (Final)",
+      "ncaawb-147-2502-2026-12-31": "MTST 95 - PRST 49 (Final)"
     },
     "mls": {},
     "nwsl": {},
@@ -239,7 +249,8 @@
       "ncaaf-213-96-2026-12-30": "PSU 27 - UK 20 (Final)",
       "ncaaf-2390-254-2026-12-30": "MIA 18 - UTAH 35 (Final)",
       "ncaaf-158-57-2026-12-31": "FLA 18 - NEB 22 (Final)",
-      "ncaaf-2567-26-2026-12-31": "SMU 0 - UCLA 30 (Final)"
+      "ncaaf-2567-26-2026-12-31": "SMU 0 - UCLA 30 (Final)",
+      "ncaaf-145-30-2026-12-31": "USC 24 - MISS 35 (Final)"
     },
     "ncaab": {},
     "ncaasoftball": {},
